@@ -1,0 +1,2 @@
+If you are new to the Coordinate Plane system, have a look at this first Program before you begin:
+[Display Mouse Coordinates Onscreen](https://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732)
