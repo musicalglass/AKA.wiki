@@ -53,6 +53,16 @@ https://www.khanacademy.org/cs/color-gradient/1191829465
 
 https://www.khanacademy.org/cs/gradient-background/1193558718
 
+## Examples
+
+https://www.khanacademy.org/cs/bezier-smile/1204918778
+
+https://www.khanacademy.org/cs/hexaflexastar/1199984198
+
+https://www.khanacademy.org/cs/hexaflexablades/1200127198
+
+https://www.khanacademy.org/cs/hexaflexaflake/1199900936
+
 ## Advanced
 
 https://www.khanacademy.org/cs/say-ya-want-a-revolution/1236166801
@@ -65,13 +75,4 @@ https://www.khanacademy.org/cs/fun-with-for-loops2/1246491046
 
 https://www.khanacademy.org/cs/kpt-sphere-using-sin-cos/1174480592
 
-## Examples
-
-https://www.khanacademy.org/cs/bezier-smile/1204918778
-
-https://www.khanacademy.org/cs/hexaflexastar/1199984198
-
-https://www.khanacademy.org/cs/hexaflexablades/1200127198
-
-https://www.khanacademy.org/cs/hexaflexaflake/1199900936
 
