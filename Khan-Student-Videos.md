@@ -1,0 +1,17 @@
+## Khan Student JavaScript Videos
+
+https://www.youtube.com/watch?v=1BvbOdxEst8
+
+https://www.youtube.com/watch?v=2XfP-24CPoo
+
+https://www.youtube.com/watch?v=9kC4qZELaK4
+
+## Other Khan Student Videos
+
+https://www.youtube.com/watch?v=ps_X0kpIT9E
+
+https://www.youtube.com/watch?v=HNnfs1TafN8
+
+https://www.youtube.com/watch?v=Gls07s0dr3o
+
+https://www.youtube.com/watch?v=epy2Ee8RQAE
