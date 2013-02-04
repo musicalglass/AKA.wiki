@@ -2,7 +2,7 @@
 
 [Javascript Lesson 1: Introduction](https://www.youtube.com/watch?v=1BvbOdxEst8)
 
-https://www.youtube.com/watch?v=2XfP-24CPoo
+[Javascript Lesson 2: More Text](https://www.youtube.com/watch?v=2XfP-24CPoo)
 
 https://www.youtube.com/watch?v=9kC4qZELaK4
 
