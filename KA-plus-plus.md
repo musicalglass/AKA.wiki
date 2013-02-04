@@ -1,5 +1,5 @@
 ## $ - Team KA++ - $
-We Are Team KA++, <br>A Team of people who help other Khan users when needed. <br>We are also a team of people who create mini films for other users!
+**We Are Team KA++**, <br>A Team of people who help other Khan users when needed. <br>We are also a team of people who create mini films for other users!
 
 ### $ - Program Of The Week - $
 [Battle Zone Version 17 ](http://www.khanacademy.org/cs/battle-zone-version-17/1205989639)
