@@ -7,7 +7,7 @@
 [Javascript Lesson 3: More Text and Drawing](https://www.youtube.com/watch?v=9kC4qZELaK4)
 
 ## Other Khan Student Videos
-
+###David Elijah de Siqueira Campos McLaughlin (Age 10)
 [Super Chummies Episode 2: Zion the Hero](https://www.youtube.com/watch?v=ps_X0kpIT9E)
 
 [Ball World Episode 7: Johnny for President](https://www.youtube.com/watch?v=HNnfs1TafN8)
