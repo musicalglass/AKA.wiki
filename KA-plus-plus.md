@@ -1,4 +1,4 @@
-## $ - Members And Directors Of KA++ - $
+## $ - Members & Directors of KA++ - $
 derryobrien
 
 minecrafter
