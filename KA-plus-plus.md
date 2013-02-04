@@ -35,3 +35,21 @@ DillingerLee
 Yhoko Mazuya
 
 julijana.seketa
+
+### $ - Challenge - $
+
+The Team KA++ Challenge right now is to create a game from scratch. <br>
+The best one will win, post your entries in the [Team KA++](http://www.khanacademy.org/cs/team-ka/1318450911) Spin-Offs with the game title then: (contest entry). Only One Contest entry per person!
+
+### $ - We Are Recruiting! - $
+
+**From Now Onwards We Are Recruiting People For The Board Of Directors and Normal Members**
+
+Here is how to get into the Board of Directors:<br>
+1. Create an animated game at least 90% done<br>
+2. tell me your speciality in programming<br>
+3. be a team sort of person!
+
+Here is how to get into KA++ as a member:<br>
+1. Create a animated game at least 50% done<br>
+2. be a team person!
