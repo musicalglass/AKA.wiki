@@ -10,7 +10,7 @@
 
 [Super Chummies Episode 2: Zion the Hero](https://www.youtube.com/watch?v=ps_X0kpIT9E)
 
-https://www.youtube.com/watch?v=HNnfs1TafN8
+[Ball World Episode 7: Johnny for President](https://www.youtube.com/watch?v=HNnfs1TafN8)
 
 https://www.youtube.com/watch?v=Gls07s0dr3o
 
