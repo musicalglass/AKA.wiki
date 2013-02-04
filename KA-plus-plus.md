@@ -8,7 +8,7 @@ We Are Team KA++, <br>A Team of people who help other Khan users when needed. <b
 Team KA+ Has Now Been Updated To A Name Of Team KA++ After Confusion Of Another Team Being Named Similar
 
 ### $ - Team KA++ Logo Created! - $
-Thank-you to minecrafter for making our official logo
+Thank-you to minecrafter for making our official [Team KA++ Logo](http://www.khanacademy.org/cs/team-kalogo-wip-work-in-progress/1332263607)
 
 ###  $ - Members & Directors of KA++ - $
 derryobrien
