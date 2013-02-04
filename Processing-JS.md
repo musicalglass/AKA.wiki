@@ -90,6 +90,8 @@
 
 <h2>Programming Basics</h2>
 
+[Random Numbers](https://www.khanacademy.org/cs/random-numbers/1347127741)
+
 <p>Function - 
 <a href="http://www.khanacademy.org/cs/function/1321507906">http://www.khanacademy.org/cs/function/1321507906</a></p>
 
