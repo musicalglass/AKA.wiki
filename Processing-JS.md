@@ -1,3 +1,5 @@
+##JavaScript Programs using Processing-JS Graphics Library
+
 <p>If you are new to Graphing Coordinates, you might want to have a quick look at this first one before you begin:</p>
 
 <p>Display Mouse Coordinates Onscreen - 
@@ -5,7 +7,7 @@
 
 If you are interested in doing Artwork First, check out [Drawing & Graphics](https://github.com/musicalglass/AKA/wiki/Drawing-&-Graphics)
 
-<h2>JavaScript Programs using Processing-JS</h2>
+### Getting Started
 
 <p>See Dot - 
 <a href="http://www.khanacademy.org/cs/see-dot/1138110677">http://www.khanacademy.org/cs/see-dot/1138110677</a></p>
