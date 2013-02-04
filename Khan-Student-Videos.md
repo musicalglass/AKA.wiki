@@ -14,4 +14,4 @@
 
 [The Robots Episode 2: Almost and Ad (Made by Brian Cho)](https://www.youtube.com/watch?v=Gls07s0dr3o)
 
-https://www.youtube.com/watch?v=epy2Ee8RQAE
+[Sneak Peaks Vol. 1](https://www.youtube.com/watch?v=epy2Ee8RQAE)
