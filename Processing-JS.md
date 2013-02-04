@@ -1,11 +1,11 @@
- <h2>JavaScript Programs using Processing-JS</h2>
-
 <p>If you are new to Graphing Coordinates, you might want to have a quick look at this first one before you begin:</p>
 
 <p>Display Mouse Coordinates Onscreen - 
 <a href="http://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732">http://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732</a></p>
 
 If you are interested in doing Artwork First, check out [Drawing & Graphics](https://github.com/musicalglass/AKA/wiki/Drawing-&-Graphics)
+
+<h2>JavaScript Programs using Processing-JS</h2>
 
 <p>See Dot - 
 <a href="http://www.khanacademy.org/cs/see-dot/1138110677">http://www.khanacademy.org/cs/see-dot/1138110677</a></p>
