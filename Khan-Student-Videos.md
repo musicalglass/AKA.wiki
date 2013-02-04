@@ -4,7 +4,7 @@
 
 [Javascript Lesson 2: More Text](https://www.youtube.com/watch?v=2XfP-24CPoo)
 
-https://www.youtube.com/watch?v=9kC4qZELaK4
+[Javascript Lesson 3: More Text and Drawing](https://www.youtube.com/watch?v=9kC4qZELaK4)
 
 ## Other Khan Student Videos
 
