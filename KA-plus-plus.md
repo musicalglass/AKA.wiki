@@ -39,7 +39,8 @@ julijana.seketa
 ### $ - Challenge - $
 
 The Team KA++ Challenge right now is to create a game from scratch. <br>
-The best one will win, post your entries in the [Team KA++](http://www.khanacademy.org/cs/team-ka/1318450911) Spin-Offs with the game title then: (contest entry). Only One Contest entry per person!
+The best one will win, post your entries in the [Team KA++](http://www.khanacademy.org/cs/team-ka/1318450911) Spin-Offs with the game title then: (contest entry). <br>
+Only One Contest entry per person!
 
 ### $ - We Are Recruiting! - $
 
