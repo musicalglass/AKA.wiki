@@ -1,6 +1,6 @@
-## Khan Student JavaScript Videos
+## Khan Student JavaScript Processing-JS Videos
 
-https://www.youtube.com/watch?v=1BvbOdxEst8
+[Javascript Lesson 1: Introduction](https://www.youtube.com/watch?v=1BvbOdxEst8)
 
 https://www.youtube.com/watch?v=2XfP-24CPoo
 
