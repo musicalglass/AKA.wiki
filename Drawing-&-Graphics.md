@@ -3,76 +3,78 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [See Dot](https://www.khanacademy.org/cs/see-dot/1138110677)
 
-https://www.khanacademy.org/cs/lines/1323398329
+[Lines](https://www.khanacademy.org/cs/lines/1323398329)
 
-https://www.khanacademy.org/cs/rectangles/1323412508
+[Rectangles](https://www.khanacademy.org/cs/rectangles/1323412508)
 
-https://www.khanacademy.org/cs/vertex-shape/1338389368
+[Arcs](http://www.khanacademy.org/cs/arcs-1/1168008663)
 
-https://www.khanacademy.org/cs/image/1329759218
+[Image](https://www.khanacademy.org/cs/image/1329759218)
 
-https://www.khanacademy.org/cs/managing-game-assets/1181632330
+[Managing Game Assets](https://www.khanacademy.org/cs/managing-game-assets/1181632330)
 
 ## Tools 
 
-http://www.khanacademy.org/cs/line-drawing-tool/1168275802
+[Line Drawing Tool](http://www.khanacademy.org/cs/line-drawing-tool/1168275802)
 
-https://www.khanacademy.org/cs/triangle-drawing-tool/1248607003
+[Triangle Drawing Tool](https://www.khanacademy.org/cs/triangle-drawing-tool/1248607003)
 
-https://www.khanacademy.org/cs/quadrilateral-drawing-tool/1248803121
+[Quadrilateral Drawing Tool](https://www.khanacademy.org/cs/quadrilateral-drawing-tool/1248803121)
 
-https://www.khanacademy.org/cs/bezier-drawing-tool/1241423617
+[Bezier Drawing Tool](https://www.khanacademy.org/cs/bezier-drawing-tool/1241423617)
 
-https://www.khanacademy.org/cs/beziervertex-drawing-tool/1248677350
+[bezierVertex Drawing Tool](https://www.khanacademy.org/cs/beziervertex-drawing-tool/1248677350)
 
-https://www.khanacademy.org/cs/polygon-layout-tool/1339194264
+[Polygon Layout Tool](https://www.khanacademy.org/cs/polygon-layout-tool/1339194264)
 
-https://www.khanacademy.org/cs/comic-book-template/1311814705
+[Comic Book Template](https://www.khanacademy.org/cs/comic-book-template/1311814705)
 
-https://www.khanacademy.org/cs/animated-movie-template/1344449513
+[Animated Movie Template](https://www.khanacademy.org/cs/animated-movie-template/1344449513)
 
 ## Intermediate
 
-https://www.khanacademy.org/cs/for-loop/1246965504
+[Vertex Shape](https://www.khanacademy.org/cs/vertex-shape/1338389368)
 
-https://www.khanacademy.org/cs/for-loop-lines/1332528321
+[For Loop](https://www.khanacademy.org/cs/for-loop/1246965504)
 
-https://www.khanacademy.org/cs/hsb-for-loop/1314178115
+[For Loop Lines](https://www.khanacademy.org/cs/for-loop-lines/1332528321)
 
-https://www.khanacademy.org/cs/ring-of-sin-cos/1255792809
+[HSB For Loop](https://www.khanacademy.org/cs/hsb-for-loop/1314178115)
 
-https://www.khanacademy.org/cs/sin-cos-for-loop/1208526099
+[Ring of Sin & Cos](https://www.khanacademy.org/cs/ring-of-sin-cos/1255792809)
 
-https://www.khanacademy.org/cs/beziertangent/1252806468
+[Sin & Cos For Loop](https://www.khanacademy.org/cs/sin-cos-for-loop/1208526099)
 
-https://www.khanacademy.org/cs/cross-hatching/1252839169
+[bezierTangent](https://www.khanacademy.org/cs/beziertangent/1252806468)
 
-https://www.khanacademy.org/cs/bezierpoint/1252324713
+[Cross Hatching](https://www.khanacademy.org/cs/cross-hatching/1252839169)
 
-https://www.khanacademy.org/cs/color-gradient/1191829465
+[bezierPoint](https://www.khanacademy.org/cs/bezierpoint/1252324713)
 
-https://www.khanacademy.org/cs/gradient-background/1193558718
+[Color Gradient](https://www.khanacademy.org/cs/color-gradient/1191829465)
 
-## Examples
+[Gradient Background](https://www.khanacademy.org/cs/gradient-background/1193558718)
 
-https://www.khanacademy.org/cs/bezier-smile/1204918778
-
-https://www.khanacademy.org/cs/hexaflexastar/1199984198
-
-https://www.khanacademy.org/cs/hexaflexablades/1200127198
-
-https://www.khanacademy.org/cs/hexaflexaflake/1199900936
 
 ## Advanced
 
-https://www.khanacademy.org/cs/say-ya-want-a-revolution/1236166801
+[Say Ya Want A Revolution?](https://www.khanacademy.org/cs/say-ya-want-a-revolution/1236166801)
 
-https://www.khanacademy.org/cs/hexasnowflake/1224653511
+[Hexasnowflake](https://www.khanacademy.org/cs/hexasnowflake/1224653511)
 
-https://www.khanacademy.org/cs/for-loop-hexaflexagon/1198591922
+[For Loop Hexaflexagon](https://www.khanacademy.org/cs/for-loop-hexaflexagon/1198591922)
 
-https://www.khanacademy.org/cs/fun-with-for-loops2/1246491046
+[Fun with For Loops](https://www.khanacademy.org/cs/fun-with-for-loops2/1246491046)
 
-https://www.khanacademy.org/cs/kpt-sphere-using-sin-cos/1174480592
+[KPT Sphere Using SIn & Cos](https://www.khanacademy.org/cs/kpt-sphere-using-sin-cos/1174480592)
 
 
+## Examples
+
+[Bezier Smile](https://www.khanacademy.org/cs/bezier-smile/1204918778)
+
+[Hexaflexastar](https://www.khanacademy.org/cs/hexaflexastar/1199984198)
+
+[Hexaflexablades](https://www.khanacademy.org/cs/hexaflexablades/1200127198)
+
+[Hexaflexaflake](https://www.khanacademy.org/cs/hexaflexaflake/1199900936)
