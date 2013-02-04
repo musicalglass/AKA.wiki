@@ -5,10 +5,11 @@
 [Battle Zone Version 17 ](http://www.khanacademy.org/cs/battle-zone-version-17/1205989639)
 
 ### $ - Team KA+? No! Its Now Team **KA++** - $
-Team KA+ Has Now Been Updated To A Name Of Team KA++ After Confusion Of Another Team Being Named Similar
+Team KA+ Has Now Been Updated To A Name Of Team KA++ <br>
+After Confusion Of Another Team Being Named Similar
 
 ### $ - Team KA++ Logo Created! - $
-Thank-you to minecrafter for making our official [Team KA++ Logo](http://www.khanacademy.org/cs/team-kalogo-wip-work-in-progress/1332263607)
+Thank you to minecrafter for making our official [Team KA++ Logo](http://www.khanacademy.org/cs/team-kalogo-wip-work-in-progress/1332263607)
 
 ###  $ - Members & Directors of KA++ - $
 derryobrien
