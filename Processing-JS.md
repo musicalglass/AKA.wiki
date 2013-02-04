@@ -5,11 +5,7 @@
 <p>Display Mouse Coordinates Onscreen - 
 <a href="http://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732">http://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732</a></p>
 
-<p>Lines - 
-<a href="https://www.khanacademy.org/cs/lines/1323398329">https://www.khanacademy.org/cs/lines/1323398329</a></p>
-
-<p>Rectangles - 
-<a href="http://www.khanacademy.org/cs/rectangles/1323412508">http://www.khanacademy.org/cs/rectangles/1323412508</a></p>
+If you are interested in doing Artwork First, check out [Drawing & Graphics](https://github.com/musicalglass/AKA/wiki/Drawing-&-Graphics)
 
 <p>See Dot - 
 <a href="http://www.khanacademy.org/cs/see-dot/1138110677">http://www.khanacademy.org/cs/see-dot/1138110677</a></p>
