@@ -13,12 +13,12 @@ Then if you are looking for more programs that are compatible with the Khan Acad
 
 <p>Here is a list of <a href="https://github.com/musicalglass/AKA/wiki/Khan-Clubs,-Teams,--Forums,-RPGs,-etc">Khan Clubs, Teams, Forums, RPGs, etc</a> .</p>
 
-<p>More <a href="https://github.com/musicalglass/AKA/wiki/Processing-JS-Advanced">Advanced Topics</a> .</p>
+<p>More <a href="https://github.com/musicalglass/AKA/wiki/Processing_JS-Advanced">Advanced Topics</a> .</p>
 
 <p>On this page that you're on now, you can find a repository of beginner's programs for Processing-JS using JavaScript.
 Programs are uploaded embedded in Web Pages suitable for offline editing and viewing. They can be found by clicking on the Code tab near the top of the page in a folder called Processing-JS. You can download the entire folder to your computer and open the index.html page with your web browser. Clicking the link in the archive will only show you the HTML code.</p>
 
-<p>!NEW! If you'd like to help convert the Processing-JS Reference to make it Khan Academy editor compatible, you can find it in a folder called Processing-JS Reference. </p>
+<p>**!NEW!** If you'd like to help convert the Processing-JS Reference to make it Khan Academy editor compatible, you can find it in a folder called Processing-JS Reference. </p>
 
 <p>There are several download options built in. Probably the quickest and simplest would be to just click on the ZIP tab at the top of the Code page and the archive will automatically download to your default downloads folder as a .zip file. You can unzip it into any folder you like and it should work right out of the box :)
 This will allow you to work on and view your programs in web pages even if you are not connected to the internet. DillingerLee is in the process of converting the tutorials from the Getting Started list over to more Processing-JS Offline Files. 
