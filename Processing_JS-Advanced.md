@@ -1,6 +1,6 @@
- <h2>Object Oriented Programming -</h2>
+ [A Modest Benchmark](http://www.khanacademy.org/cs/a-modest-benchmark/1347955108) tests whether using sqrt is faster than using dist
 
-[A Modest Benchmark](http://www.khanacademy.org/cs/a-modest-benchmark/1347955108) tests whether using sqrt is faster than using dist
+<h2>Object Oriented Programming -</h2>
 
 <p>Class Example - 
 <a href="https://www.khanacademy.org/cs/class-example/1317879435">https://www.khanacademy.org/cs/class-example/1317879435</a></p>
