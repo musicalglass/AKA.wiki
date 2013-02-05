@@ -1,4 +1,4 @@
- [A Modest Benchmark](http://www.khanacademy.org/cs/a-modest-benchmark/1347955108) tests whether using sqrt is faster than using dist
+ [A Modest Benchmark](http://www.khanacademy.org/cs/a-modest-benchmark/1347955108) testing whether a built-in function would out perform a user-written one.
 
 <h2>Object Oriented Programming -</h2>
 
