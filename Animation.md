@@ -6,4 +6,6 @@
 
 ### Khan Student Animations
 
+[A Movie - An Augustus Production - Tim](http://www.khanacademy.org/cs/a-movie-an-augustus-production-tim/1307696288)
+
 [Train a Comin'!!](https://www.khanacademy.org/cs/train-a-comin/1350864208)
