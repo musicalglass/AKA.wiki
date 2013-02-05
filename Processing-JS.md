@@ -237,6 +237,8 @@ Booleans - https://www.khanacademy.org/cs/boolean/1346145495
 <p>Vertices, Edges, &amp; Faces - 
 <a href="http://www.khanacademy.org/cs/vertices-edges-faces/1212079897">http://www.khanacademy.org/cs/vertices-edges-faces/1212079897</a></p>
 
+[Tesla Graph](http://www.khanacademy.org/cs/tesla-graph/1024416493)
+
 <p>Convert to Binary - 
 <a href="http://www.khanacademy.org/cs/convert-2-binary/1193828360">http://www.khanacademy.org/cs/convert-2-binary/1193828360</a></p>
 
