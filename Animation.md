@@ -1,3 +1,6 @@
+### Examples
+
+[Ease In / Ease Out](https://www.khanacademy.org/cs/ease-in-ease-out/1314857841)
 [Animated Movie Template](https://www.khanacademy.org/cs/animated-movie-template/1344449513)
 
 ### Animated Movie Scenes
