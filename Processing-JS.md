@@ -208,6 +208,8 @@ Booleans - https://www.khanacademy.org/cs/boolean/1346145495
 <p>Checkbox - 
 <a href="http://www.khanacademy.org/cs/checkbox/1316279500">http://www.khanacademy.org/cs/checkbox/1316279500</a></p>
 
+[Sliders and Indicators](http://www.khanacademy.org/cs/sliders-and-indicators/1351463629)
+
 <p>Main Menu - 
 <a href="http://www.khanacademy.org/cs/main-menu/1189662493">http://www.khanacademy.org/cs/main-menu/1189662493</a></p>
 
