@@ -68,6 +68,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Fun with For Loops](https://www.khanacademy.org/cs/fun-with-for-loops2/1246491046)
 
+[Masking using Mixed Vertex Shape](http://www.khanacademy.org/cs/masking-using-mixed-vertex-shape/1355948718)
+
 [KPT Sphere Using Sin & Cos](https://www.khanacademy.org/cs/kpt-sphere-using-sin-cos/1174480592)
 
 
