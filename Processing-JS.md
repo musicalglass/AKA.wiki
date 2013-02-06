@@ -398,6 +398,9 @@ Sliders and Indicators - http://www.khanacademy.org/cs/sliders-and-indicators/13
 
 <h2>Physics</h2>
 
+Projectile Motion - fixed - 
+http://www.khanacademy.org/cs/projectile-motion-fixed/1273437608
+
 <p>Springy Physics - 
 <a href="http://www.khanacademy.org/cs/springy-physics/1059722724">http://www.khanacademy.org/cs/springy-physics/1059722724</a></p>
 
