@@ -26,7 +26,7 @@
 
 [Multiple Sprites using Array](https://www.khanacademy.org/cs/multiple-sprites-using-array/1344826686)
 
-[sin cos](https://www.khanacademy.org/cs/sin-cos/1244606687)
+[Sin Cos](https://www.khanacademy.org/cs/sin-cos/1244606687)
 
 [Sin Cos draw Loop animated](https://www.khanacademy.org/cs/sin-cos-draw-loop-animated/1244488777)
 
