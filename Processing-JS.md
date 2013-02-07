@@ -222,6 +222,12 @@ Sliders and Indicators - http://www.khanacademy.org/cs/sliders-and-indicators/13
 <p>Drag Screen to Change Variables - 
 <a href="http://www.khanacademy.org/cs/drag-screen-to-change-variables/1198344002">http://www.khanacademy.org/cs/drag-screen-to-change-variables/1198344002</a></p>
 
+Four in One Framework - 
+https://www.khanacademy.org/cs/four-in-one-framework/1356754841
+
+Four in One - 
+https://www.khanacademy.org/cs/four-in-one/1356727088
+
 <p>Framerate - 
 <a href="http://www.khanacademy.org/cs/getting-framerate/1266708813">http://www.khanacademy.org/cs/getting-framerate/1266708813</a></p>
 
