@@ -1,114 +1,114 @@
-[display-mouse-coordinates-onscreen](https://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732)
+[Display Mouse Coordinates Onscreen](https://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732)
 
 [See Dot](https://www.khanacademy.org/cs/see-dot/1138110677)
 
 [See Dot Move](https://www.khanacademy.org/cs/see-dot-move/1138067869)
 
-[see-dot-rebound/](https://www.khanacademy.org/cs/see-dot-rebound/1158091789)
+[See Dot Rebound/](https://www.khanacademy.org/cs/see-dot-rebound/1158091789)
 
-[bouncing-off-the-walls](https://www.khanacademy.org/cs/bouncing-off-the-walls/1178085239)
+[Bouncing Off the Walls](https://www.khanacademy.org/cs/bouncing-off-the-walls/1178085239)
 
-[animating rectangle position](https://www.khanacademy.org/cs/animating-rectangle-position/1174065955)
+[Animating Rectangle Position](https://www.khanacademy.org/cs/animating-rectangle-position/1174065955)
 
-[see-stuff-move](https://www.khanacademy.org/cs/see-stuff-move/1348781925)
+[See Stuff Move](https://www.khanacademy.org/cs/see-stuff-move/1348781925)
 
-[timing-events-using-frame-counter](https://www.khanacademy.org/cs/timing-events-using-frame-counter/1163321859)
+[Timing Events using Frame Counter](https://www.khanacademy.org/cs/timing-events-using-frame-counter/1163321859)
 
 [Ease In / Ease Out](https://www.khanacademy.org/cs/ease-in-ease-out/1314857841)
 
-[move-point-with-arrow-keys](https://www.khanacademy.org/cs/move-point-with-arrow-keys/1180512140)
+[Move Point with Arrow Keys](https://www.khanacademy.org/cs/move-point-with-arrow-keys/1180512140)
 
-[i-walk-the-line](https://www.khanacademy.org/cs/i-walk-the-line/1311779278)
+[Bouncy Jelly](https://www.khanacademy.org/cs/bouncy-jelly/1347847436)
 
-[bouncy-jelly](https://www.khanacademy.org/cs/bouncy-jelly/1347847436)
+[Function](https://www.khanacademy.org/cs/function/1321507906)
 
-[function](https://www.khanacademy.org/cs/function/1321507906)
+[See Sprite](https://www.khanacademy.org/cs/see-sprite/1169892008)
 
-[see-sprite](https://www.khanacademy.org/cs/see-sprite/1169892008)
+[Multiple Sprites using Array](https://www.khanacademy.org/cs/multiple-sprites-using-array/1344826686)
 
-[multiple-sprites-using-array](https://www.khanacademy.org/cs/multiple-sprites-using-array/1344826686)
+[sin cos](https://www.khanacademy.org/cs/sin-cos/1244606687)
 
-[sin-cos](https://www.khanacademy.org/cs/sin-cos/1244606687)
+[Sin Cos draw Loop animated](https://www.khanacademy.org/cs/sin-cos-draw-loop-animated/1244488777)
 
-[sin-cos-draw-loop-animated](https://www.khanacademy.org/cs/sin-cos-draw-loop-animated/1244488777)
+[Orbital Paths using Sin Cos](https://www.khanacademy.org/cs/orbital-paths-using-sin-cos/1163618484)
 
-[orbital-paths-using-sin-cos](https://www.khanacademy.org/cs/orbital-paths-using-sin-cos/1163618484)
+[Ring of Sin Cos](https://www.khanacademy.org/cs/ring-of-sin-cos/1255792809)
 
-[ring-of-sin-cos](https://www.khanacademy.org/cs/ring-of-sin-cos/1255792809)
+[Sin Cos for Loop](https://www.khanacademy.org/cs/sin-cos-for-loop/1208526099)
 
-[sin-cos-for-loop](https://www.khanacademy.org/cs/sin-cos-for-loop/1208526099)
+[Wiggly Worm](https://www.khanacademy.org/cs/wiggly-worm/1188590248)
 
-[wiggly-worm](https://www.khanacademy.org/cs/wiggly-worm/1188590248)
+[S Curve Bezier using Sin Cos](https://www.khanacademy.org/cs/s-curve-bezier-using-sin-cos/1305388452)
 
-[s-curve-bezier-using-sin-cos](https://www.khanacademy.org/cs/s-curve-bezier-using-sin-cos/1305388452)
+[Leaving Trails](https://www.khanacademy.org/cs/leaving-trails/1248770599)
 
-[leaving-trails](https://www.khanacademy.org/cs/leaving-trails/1248770599)
+[Image](https://www.khanacademy.org/cs/image/1329759218)
 
-[image](https://www.khanacademy.org/cs/image/1329759218)
+[Setup Image for Matrix Transformations](https://www.khanacademy.org/cs/setup-image-for-matrix-transformations/1169357785)
 
-[setup-image-for-matrix-transformations](https://www.khanacademy.org/cs/setup-image-for-matrix-transformations/1169357785)
+[Managing Game Assets](https://www.khanacademy.org/cs/managing-game-assets/1181632330)
 
-[managing-game-assets](https://www.khanacademy.org/cs/managing-game-assets/1181632330)
+[Rotate Images Independently](https://www.khanacademy.org/cs/rotate-images-independently/1171755841)
 
-[rotate-images-independently](https://www.khanacademy.org/cs/rotate-images-independently/1171755841)
+[Forward Kinematics](https://www.khanacademy.org/cs/forward-kinematics/1174958268)
 
-[forward-kinematics](https://www.khanacademy.org/cs/forward-kinematics/1174958268)
+[6 Frame Walk Cycle](https://www.khanacademy.org/cs/6-frame-walk-cycle/1174960874)
 
-[6-frame-walk-cycle](https://www.khanacademy.org/cs/6-frame-walk-cycle/1174960874)
-
-[inverse-kinematics](https://www.khanacademy.org/cs/inverse-kinematics/1191743453)
+[Inverse Kinematics](https://www.khanacademy.org/cs/inverse-kinematics/1191743453)
 
 ## Programming Tools
 
-[lerpvalue1-value2-amt](https://www.khanacademy.org/cs/lerpvalue1-value2-amt/1232796877)
+[lerp(value1, value2, amt)](https://www.khanacademy.org/cs/lerpvalue1-value2-amt/1232796877)
 
-[say-ya-want-a-revolution](https://www.khanacademy.org/cs/say-ya-want-a-revolution/1236166801)
+[Say Ya Want a Revolution](https://www.khanacademy.org/cs/say-ya-want-a-revolution/1236166801)
 
-[side-scroller-neverending-background](https://www.khanacademy.org/cs/side-scroller-neverending-background/1168062609)
+[Side Scroller Neverending Background](https://www.khanacademy.org/cs/side-scroller-neverending-background/1168062609)
 
-[wheel-rotation-over-distance](https://www.khanacademy.org/cs/wheel-rotation-over-distance/1169938759)
+[I Walk the Line](https://www.khanacademy.org/cs/i-walk-the-line/1311779278)
 
-[movement-using-polar-coordinates](https://www.khanacademy.org/cs/movement-using-polar-coordinates/1155845433)
+[Wheel Rotation over Distance](https://www.khanacademy.org/cs/wheel-rotation-over-distance/1169938759)
 
-[freeze-the-program](https://www.khanacademy.org/cs/freeze-the-program/1172256690)
+[Movement using Polar Coordinates](https://www.khanacademy.org/cs/movement-using-polar-coordinates/1155845433)
 
-[flashing-background](https://www.khanacademy.org/cs/flashing-background/1221159588)
+[Freeze the Program](https://www.khanacademy.org/cs/freeze-the-program/1172256690)
 
-[drawing-template](https://www.khanacademy.org/cs/drawing-template/1221225412)
+[Flashing Background](https://www.khanacademy.org/cs/flashing-background/1221159588)
 
-[useful-rotation-tool](https://www.khanacademy.org/cs/useful-rotation-tool/1198345700)
+[Drawing Template](https://www.khanacademy.org/cs/drawing-template/1221225412)
+
+[Useful Rotation Tool](https://www.khanacademy.org/cs/useful-rotation-tool/1198345700)
 
 [createGraphics](https://www.khanacademy.org/cs/creategraphics/1233366842)
 
 ### Animation Fundamentals
 
-[squash](https://www.khanacademy.org/cs/squash/1308579604)
+[Squash](https://www.khanacademy.org/cs/squash/1308579604)
 
 ### Examples
 
-[see-chompy-chomp](https://www.khanacademy.org/cs/see-chompy-chomp/1322883118)
+[See Chompy Chomp](https://www.khanacademy.org/cs/see-chompy-chomp/1322883118)
 
-[how-3d-works](https://www.khanacademy.org/cs/how-3d-works/1188224880)
+[How 3D Works](https://www.khanacademy.org/cs/how-3d-works/1188224880)
 
-[candle](https://www.khanacademy.org/cs/candle/1335483464)
+[Candle](https://www.khanacademy.org/cs/candle/1335483464)
 
-[the-great-race](https://www.khanacademy.org/cs/the-great-race/1325237826)
+[The Great Race](https://www.khanacademy.org/cs/the-great-race/1325237826)
 
-[origami-cranes](https://www.khanacademy.org/cs/origami-cranes/1221837000)
+[Origami Cranes](https://www.khanacademy.org/cs/origami-cranes/1221837000)
 
-[snowflakes](https://www.khanacademy.org/cs/snowflakes/1166824053)
+[Snowflakes](https://www.khanacademy.org/cs/snowflakes/1166824053)
 
-[timed-fade-effect](https://www.khanacademy.org/cs/timed-fade-effect/1222714571)
+[Timed Fade Effect](https://www.khanacademy.org/cs/timed-fade-effect/1222714571)
 
-[binary-hands](https://www.khanacademy.org/cs/binary-hands/1194399615)
+[Binary Hands](https://www.khanacademy.org/cs/binary-hands/1194399615)
 
-[squiggles](https://www.khanacademy.org/cs/squiggles/1252149057)
+[Squiggles](https://www.khanacademy.org/cs/squiggles/1252149057)
 
-[move-turtle-using-polar-coordinates](https://www.khanacademy.org/cs/move-turtle-using-polar-coordinates/1163477064)
+[Move Turtle using Polar Coordinates](https://www.khanacademy.org/cs/move-turtle-using-polar-coordinates/1163477064)
 
 [Hexaflexakaleidoscope](https://www.khanacademy.org/cs/hexaflexakaleidoscope/1199945005)
 
-[ellipsoid-variants](https://www.khanacademy.org/cs/ellipsoid-variants/1212478862)
+[Ellipsoid Variants](https://www.khanacademy.org/cs/ellipsoid-variants/1212478862)
 
 ### Animation Tools
 [Animated Movie Template](https://www.khanacademy.org/cs/animated-movie-template/1344449513)
