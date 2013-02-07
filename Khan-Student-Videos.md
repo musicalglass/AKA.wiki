@@ -19,3 +19,5 @@
 ## Screen Capture Software
 
 [Screencast-O-Matic](http://www.screencast-o-matic.com/)
+
+[Camtasia Studio](http://www.techsmith.com/camtasia.html)
