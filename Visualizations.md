@@ -6,3 +6,6 @@
 
 ### ☯♥♥:):):)awesome:):):)♥♥☯
 [Taylor's Awesome Creation](http://www.khanacademy.org/cs/taylors-awesome-creation/1023952355)
+
+### jacobcahoon
+[Fireworks v3.0](http://www.khanacademy.org/cs/fireworks-v30/1354198965)
