@@ -4,7 +4,7 @@
 
 [See Dot Move](https://www.khanacademy.org/cs/see-dot-move/1138067869)
 
-[See Dot Rebound/](https://www.khanacademy.org/cs/see-dot-rebound/1158091789)
+[See Dot Rebound](https://www.khanacademy.org/cs/see-dot-rebound/1158091789)
 
 [Bouncing Off the Walls](https://www.khanacademy.org/cs/bouncing-off-the-walls/1178085239)
 
