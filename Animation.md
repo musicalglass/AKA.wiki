@@ -28,7 +28,7 @@
 
 [Sin Cos](https://www.khanacademy.org/cs/sin-cos/1244606687)
 
-[Sin Cos draw Loop animated](https://www.khanacademy.org/cs/sin-cos-draw-loop-animated/1244488777)
+[Sin Cos Draw Loop animated](https://www.khanacademy.org/cs/sin-cos-draw-loop-animated/1244488777)
 
 [Orbital Paths using Sin Cos](https://www.khanacademy.org/cs/orbital-paths-using-sin-cos/1163618484)
 
