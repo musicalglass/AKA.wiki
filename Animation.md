@@ -124,3 +124,5 @@
 [Annoying Person - Random Guy](http://www.khanacademy.org/cs/annoying-personrandom-guy/1346064714)
 
 [Train a Comin'!!](https://www.khanacademy.org/cs/train-a-comin/1350864208)
+
+[Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
