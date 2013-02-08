@@ -40,3 +40,6 @@ You can start at the top of the list and if you have any questions, put it in th
 
 This is the Getting Started page. You can find more info on other topics like getting set up for offline viewing and editing here:
 https://github.com/musicalglass/AKA/wiki AKA Home Page
+
+
+[Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
