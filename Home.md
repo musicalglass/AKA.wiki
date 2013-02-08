@@ -31,3 +31,5 @@ Signing up for GitHub is free, and is in fact the same service that Khan Academy
 <p>This site is of course only for beginners looking to gain familiarity with working together on small group projects which can be a major plus to working in the real world software industry, by gaining hands-on experience with working in a group environment :)</p>
 
 <p><a href="https://github.com/musicalglass/AKA/wiki/Processing-JS">Getting Started</a></p>
+
+[Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
