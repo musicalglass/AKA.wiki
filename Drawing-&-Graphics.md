@@ -86,3 +86,4 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 ## Videos
 There is a collection of [Khan Student Videos](https://github.com/musicalglass/AKA/wiki/Khan-Student-Videos) related to Drawing & Graphics made by other Khan Academy Programming students. Feel free to contribute. There are no skill or age level requirements. This is also a school for learning how to make your own Programming and Animation Videos :) 
 
+[Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
