@@ -26,7 +26,7 @@ There is a built in debugger that is running constantly in the background. The p
 Some of the beginner's tutorials come with a movie. Some of them are interactive. Underneath the window with the code in it is a Play button you can click which will play an interactive "movie". You can Pause the movie at any time, and the code in the left hand window will now become editable, allowing you to make changes to the code and play with it as you go along. Very cool :)
 
 To make your own Program on the Khan Academy site, you can click the New Program button or create a Spin-Off of another program somebody else has made, modify it to your liking and Save it.
-If you have any questions, put them into the Questions field of your own Program, wait a bit, and the other Khan Academy students hopefully will get a chance to take a look at it and offer any advise.
+If you have any questions, put them into the Questions field of your own Program, wait a bit, and the other Khan Academy students hopefully will get a chance to take a look at it and offer any advice.
 Once you have saved your program, you can copy the URL from the address bar of your web browser and paste it into any questions you have to ask. That will create a quick link icon, making it easy for other students to find your program so they can offer assistance.
 
 If you want to make comments to other programmers, whether it is a Question or not, put it under the Tips &amp; Feedback section of the individual's Program and your Questions or Comments will go to them directly. Please be patient when waiting for answers. Not every student is online sitting behind their programs waiting to answer your questions.
