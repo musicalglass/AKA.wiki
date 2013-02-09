@@ -33,6 +33,9 @@ If you are interested in doing Artwork First, check out [Drawing & Graphics](htt
 <p>Text - 
 <a href="http://www.khanacademy.org/cs/text/1171075684">http://www.khanacademy.org/cs/text/1171075684</a></p>
 
+Text Alignment Examples - 
+http://www.khanacademy.org/cs/text-alignment-examples/1361569418
+
 <p>Leaving Trails - 
 <a href="http://www.khanacademy.org/cs/leaving-trails/1248770599">http://www.khanacademy.org/cs/leaving-trails/1248770599</a></p>
 
