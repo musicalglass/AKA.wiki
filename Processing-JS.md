@@ -95,6 +95,9 @@ Random Numbers - https://www.khanacademy.org/cs/random-numbers/1347127741
 
 Booleans - https://www.khanacademy.org/cs/boolean/1346145495
 
+Color Flip - 
+http://www.khanacademy.org/cs/color-flip/1363081377
+
 <p>Function - 
 <a href="http://www.khanacademy.org/cs/function/1321507906">http://www.khanacademy.org/cs/function/1321507906</a></p>
 
