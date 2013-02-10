@@ -3,6 +3,8 @@
 
 [Knitted Rainbow](http://www.khanacademy.org/cs/knitted-rainbow/1360458046)
 
+[Spheros](http://www.khanacademy.org/cs/spheros/1364840272)
+
 ### jkcnz333
 [Throwing Star](http://www.khanacademy.org/cs/throwing-star/1351039433)
 
