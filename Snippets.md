@@ -1,17 +1,21 @@
-`<Description> descriptionHere . </Description> `
+`
+<Description> descriptionHere . </Description> 
+`
 
-/** Define custom Font. These are the current choices:
+`
+//Define custom Font. These are the current choices:
 // sans-serif, serif, monospace, fantasy, cursive
 // example: createFont("fantasy", 18); //
 // createFont ("monospace Bold", 12);
 // createFont ("cursive Italic", 12);
-*/
+
 textFont(createFont("sans-serif", 18),14); 
 fill(0);
 textSize(30);
 textAlign(CENTER,BOTTOM);
 text("Snippets", 200, 100);
 textAlign(0,0);
+`
 
 keyPressed = function(){ text("Key Pressed",35,60); };
 keyReleased = function(){ text("Key Released",35,114); };
