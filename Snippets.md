@@ -1,4 +1,4 @@
-/** <Description> descriptionHere . </Description> **/
+`<Description> descriptionHere . </Description> `
 
 /** Define custom Font. These are the current choices:
 // sans-serif, serif, monospace, fantasy, cursive
