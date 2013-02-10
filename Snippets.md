@@ -1,9 +1,8 @@
 ```
 <Description> descriptionHere . </Description> 
 ```
-
-```
 ### Fonts
+```
 //Define custom Font. These are the current choices:
 // sans-serif, serif, monospace, fantasy, cursive
 // example: createFont("fantasy", 18); //
