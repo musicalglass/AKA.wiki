@@ -17,3 +17,7 @@
 [Mouseove Delete Sprite](https://www.khanacademy.org/cs/mouseover-delete-sprite/1329885218)
 
 [Clickable Buttons](https://www.khanacademy.org/cs/clickable-buttons/1227851091)
+
+***
+
+[Index](https://github.com/musicalglass/AKA/wiki/_pages)
