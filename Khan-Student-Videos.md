@@ -1,5 +1,7 @@
 ## Khan Student JavaScript Processing-JS Videos
 
+[Make a Point](https://github.com/musicalglass/AKA/blob/master/Processing-JS/Videos/Make_A_Point.mp4)
+
 [Javascript Lesson 1: Introduction](https://www.youtube.com/watch?v=1BvbOdxEst8)
 
 [Javascript Lesson 2: More Text](https://www.youtube.com/watch?v=2XfP-24CPoo)
