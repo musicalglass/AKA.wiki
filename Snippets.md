@@ -17,26 +17,32 @@ text("Snippets", 200, 100);
 textAlign(0,0);
 ```
 
+```
 keyPressed = function(){ text("Key Pressed",35,60); };
 keyReleased = function(){ text("Key Released",35,114); };
 keyTyped = function(){ text("keyTyped" ,35,86); };
 mousePressed = function(){ text("mousePressed",35,210); };
 mouseClicked = function(){ text("Mouse Clicked ",35,250); };
+```
 
-/** For Loop Count Up
+### For Loop Count Up
+```
 for (var i = 0; i < 8; i += 1) {  } 
-*/
+```
 
-/** For Loop Count Down
+### For Loop Count Down
+```
 for (var i = 8; i > 0; i -= 1) {  } 
-*/
+```
 
-/** Function
+### Function
+```
 var functionName = function(){  
 }; 
-*/
+```
 
-/** Sin + Cos Orbital Path
+### Sin + Cos Orbital Path
+```
 angleMode = "radians"; 
 var angle = 0.0; 
 var sinY, cosX;
@@ -48,9 +54,10 @@ for(var i = 0; i < 32; i++){ // For Loop, Draw Loop, whatever
 // Update angle. This is what animates everything.
    angle -= 0.1;
 } 
- */
+```
 
-/** State Machine using Switch / Case
+### State Machine using Switch / Case
+```
 var gameState = "Intro";
 switch( gameState ) {
   case "Intro": 
@@ -62,6 +69,6 @@ switch( gameState ) {
     default:
     break;
 }
-*/
+```
 
 // programName by yourNameHere © 2013
