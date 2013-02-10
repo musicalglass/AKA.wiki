@@ -94,6 +94,8 @@
 
 [The Great Race](https://www.khanacademy.org/cs/the-great-race/1325237826)
 
+[Who Swiped My Sword](http://www.khanacademy.org/cs/who-swiped-my-sword/1365954177)
+
 [Origami Cranes](https://www.khanacademy.org/cs/origami-cranes/1221837000)
 
 [Snowflakes](https://www.khanacademy.org/cs/snowflakes/1166824053)
