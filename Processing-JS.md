@@ -410,20 +410,8 @@ https://www.khanacademy.org/cs/four-in-one/1356727088
 <p>3D Ping Pong Ball Launcher - 
 <a href="http://www.khanacademy.org/cs/ping-pong-ball-laucher/1063016315">http://www.khanacademy.org/cs/ping-pong-ball-laucher/1063016315</a></p>
 
-<h2>Physics</h2>
 
-Projectile Motion - fixed - 
-http://www.khanacademy.org/cs/projectile-motion-fixed/1273437608
 
-<p>Springy Physics - 
-<a href="http://www.khanacademy.org/cs/springy-physics/1059722724">http://www.khanacademy.org/cs/springy-physics/1059722724</a></p>
-
-<p>Network - 
-Bouncing balls - 
-<a href="http://www.khanacademy.org/cs/bouncing-balls/966544138">http://www.khanacademy.org/cs/bouncing-balls/966544138</a></p>
-
-<p>Orbit - 
-<a href="http://www.khanacademy.org/cs/orbit/972169665">http://www.khanacademy.org/cs/orbit/972169665</a></p>
 
 <h2>Artwork</h2>
 
@@ -452,5 +440,7 @@ Bouncing balls -
 <a href="http://www.khanacademy.org/cs/the-grail-of-khan/1240635603">http://www.khanacademy.org/cs/the-grail-of-khan/1240635603</a></p>
 
 ***
+
+More [Processing-JS Advanced](https://github.com/musicalglass/AKA/wiki/Processing_JS-Advanced) topics.
 
 [Index](https://github.com/musicalglass/AKA/wiki/_pages)
