@@ -450,3 +450,7 @@ Bouncing balls -
 
 <p>The Grail of Khan - 
 <a href="http://www.khanacademy.org/cs/the-grail-of-khan/1240635603">http://www.khanacademy.org/cs/the-grail-of-khan/1240635603</a></p>
+
+***
+
+[Index](https://github.com/musicalglass/AKA/wiki/_pages)
