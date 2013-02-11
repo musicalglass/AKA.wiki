@@ -9,6 +9,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Ellipses](http://www.khanacademy.org/cs/ellipses/1370028439)
 
+[Triangles](http://www.khanacademy.org/cs/triangles/1370079728)
+
 [Arcs](http://www.khanacademy.org/cs/arcs-1/1168008663)
 
 [Bezier Curves](http://www.khanacademy.org/cs/bezier-curves/1370291086)
