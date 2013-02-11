@@ -7,6 +7,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Rectangles](https://www.khanacademy.org/cs/rectangles/1323412508)
 
+[Ellipses](http://www.khanacademy.org/cs/ellipses/1370028439)
+
 [Arcs](http://www.khanacademy.org/cs/arcs-1/1168008663)
 
 [Image](https://www.khanacademy.org/cs/image/1329759218)
