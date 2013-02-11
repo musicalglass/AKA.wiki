@@ -11,6 +11,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Arcs](http://www.khanacademy.org/cs/arcs-1/1168008663)
 
+[Bezier Curves](http://www.khanacademy.org/cs/bezier-curves/1370291086)
+
 [Image](https://www.khanacademy.org/cs/image/1329759218)
 
 [Managing Game Assets](https://www.khanacademy.org/cs/managing-game-assets/1181632330)
