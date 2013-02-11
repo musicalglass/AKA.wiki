@@ -71,6 +71,24 @@ switch( gameState ) {
 }
 ```
 
+### Getting the current time
+```
+var h = hour();
+var m = minute();
+var s = second();
+var ms = m.toString();
+var ss = s.toString();
+if(ms.length < 2) {
+    ms = "0"+ms;
+}
+if(ss.length < 2) {
+    ss = "0"+ss;
+}
+var tm = h+":"+ms+":"+ss;
+fill(0);
+text("Time is "+tm, 10, 10);
+```
+
 ```
 // programName by yourNameHere © 2013
 ```
