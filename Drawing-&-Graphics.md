@@ -43,6 +43,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [imageMode(CENTER)](http://www.khanacademy.org/cs/imagemodecenter/1370134934)
 
+[Scale](http://www.khanacademy.org/cs/scale/1374125963)
+
 [Vertex Shape](https://www.khanacademy.org/cs/vertex-shape/1338389368)
 
 [For Loop](https://www.khanacademy.org/cs/for-loop/1246965504)
