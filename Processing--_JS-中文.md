@@ -3,10 +3,6 @@
 如果你對 **藝術創作** 有興趣的，可以從
  [Drawing & Graphics](https://github.com/musicalglass/AKA/wiki/Drawing-&-Graphics)
 <p>如果你是想再了解有關Processing 或可汗學院網頁式開發工具，在以下頁面可以幻找到更多的資訊。</p>
-
-**藝術創作** **藝術創作** 
-
-
 做一個移動的點  - http://www.khanacademy.org/cs/program/1372383781
 
 Speed - http://www.khanacademy.org/cs/speed/1054385627
