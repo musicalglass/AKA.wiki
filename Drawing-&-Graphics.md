@@ -83,6 +83,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 ## Examples
 
+[Diamond from Scaled Rectangle](http://www.khanacademy.org/cs/diamond-from-scaled-rectangle/1372001562)
+
 [Bezier Smile](https://www.khanacademy.org/cs/bezier-smile/1204918778)
 
 [Hexaflexastar](https://www.khanacademy.org/cs/hexaflexastar/1199984198)
