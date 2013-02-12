@@ -1,8 +1,8 @@
-如果你對Processing的座標系統不太了解，這裡有個例子可以讓你很快的了解
-http://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732
-如果你對**藝術創作**有興趣的，可以從
-[Drawing-&-Graphics]
-如果你是想再了解有關Processing 或可汗學院網頁式開發工具，在以下頁面可以幻找到更多的資訊。
+<p>如果你對Processing的座標系統不太了解，這裡有個例子可以讓你很快的了解
+<a href="http://www.khanacademy.org/cs/program/1374311575" >在畫布上顯示滑鼠座標</a></p>
+<p>如果你對**藝術創作**有興趣的，可以從
+[Drawing-&-Graphics]</p>
+<p>如果你是想再了解有關Processing 或可汗學院網頁式開發工具，在以下頁面可以幻找到更多的資訊。</p>
 
 
 做一個移動的點  - http://www.khanacademy.org/cs/program/1372383781
