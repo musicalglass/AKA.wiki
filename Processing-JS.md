@@ -163,6 +163,8 @@ http://www.khanacademy.org/cs/color-flip/1363081377
 <p>Timed Fade Effect - 
 <a href="http://www.khanacademy.org/cs/timed-fade-effect/1222714571">http://www.khanacademy.org/cs/timed-fade-effect/1222714571</a></p>
 
+[Color = get(X,Y)](http://www.khanacademy.org/cs/color-getxy/1374414546)
+
 <p>dist(1X, 1Y, 2X, 2Y) - 
 <a href="http://www.khanacademy.org/cs/dist1x-1y-2x-2y/1244233705">http://www.khanacademy.org/cs/dist1x-1y-2x-2y/1244233705</a></p>
 
