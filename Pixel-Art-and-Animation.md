@@ -8,7 +8,7 @@
 
 [Screen Map](https://www.khanacademy.org/cs/screen-map/1359377138)
 
-[draw-pixels-into-graphics-buffer](http://www.khanacademy.org/cs/draw-pixels-into-graphics-buffer/1373831248)
+[Draw Pixels into Graphics Buffer](http://www.khanacademy.org/cs/draw-pixels-into-graphics-buffer/1373831248)
 
 [Screen Map with Color Picker](https://www.khanacademy.org/cs/screen-map-with-color-picker/1363237804)
 
