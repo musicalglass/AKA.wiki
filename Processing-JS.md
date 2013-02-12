@@ -386,6 +386,9 @@ https://www.khanacademy.org/cs/four-in-one/1356727088
 <p>Rick Griffin Sphere - 
 <a href="http://www.khanacademy.org/cs/rick-griffin-sphere/1233493417">http://www.khanacademy.org/cs/rick-griffin-sphere/1233493417</a></p>
 
+Gradient Sphere - 
+http://www.khanacademy.org/cs/gradient-sphere/1239507711
+
 <p>Convex Shaded Object - 
 <a href="http://www.khanacademy.org/cs/shading-a-3d-object/1068210830">http://www.khanacademy.org/cs/shading-a-3d-object/1068210830</a></p>
 
