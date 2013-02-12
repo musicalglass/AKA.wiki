@@ -1,5 +1,5 @@
-如果你對Processing的座標系統不太了解，這裡有個例子可以讓你很快的了解
-<a href="http://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732" >顯示滑鼠與座標系統</a>
+如果你對Processing的座標系統不太了解，這裡有個例子可以讓你很快的了解<br>
+<a href="http://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732" >顯示滑鼠與座標系統</a><br>
 如果你對藝術創作有興趣的，可以從
 <a href="https://github.com/musicalglass/AKA/wiki/Drawing-&-Graphics">藝術</a>
 如果你是想再了解有關Processing 或可汗學院網頁式開發工具，在以下頁面可以幻找到更多的資訊。
