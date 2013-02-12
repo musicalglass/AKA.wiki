@@ -1,13 +1,17 @@
+[Nested For Loops](https://www.khanacademy.org/cs/nested-for-loops/1167971757)
+
+[createGraphics](https://www.khanacademy.org/cs/creategraphics/1233366842)
+
 [640 X 480 "8-bit" Pixels](https://www.khanacademy.org/cs/640-x-480-8-bit-pixels/1357654602)
 
 ["8 Bit" Color Picker](https://www.khanacademy.org/cs/8-bit-color-picker/1356689083)
 
-[screen-map](https://www.khanacademy.org/cs/screen-map/1359377138)
+[Screen Map](https://www.khanacademy.org/cs/screen-map/1359377138)
 
 [draw-pixels-into-graphics-buffer](http://www.khanacademy.org/cs/draw-pixels-into-graphics-buffer/1373831248)
 
-[screen-map-with-color-picker](https://www.khanacademy.org/cs/screen-map-with-color-picker/1363237804)
+[Screen Map with Color Picker](https://www.khanacademy.org/cs/screen-map-with-color-picker/1363237804)
 
-[draw-pixels-into-graphics-buffer-2](http://www.khanacademy.org/cs/draw-pixels-into-graphics-buffer-2/1373906086)
+[Draw Pixels into Graphics Buffer](http://www.khanacademy.org/cs/draw-pixels-into-graphics-buffer-3/1374020574)
 
-[draw-pixels-into-graphics-buffer](http://www.khanacademy.org/cs/draw-pixels-into-graphics-buffer-3/1374020574)
+[Draw Pixels into Graphics Buffer 2](http://www.khanacademy.org/cs/draw-pixels-into-graphics-buffer-2/1373906086)
