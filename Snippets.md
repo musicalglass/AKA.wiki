@@ -89,6 +89,17 @@ fill(0);
 text("Time is "+tm, 10, 10);
 ```
 
+### Nested For Loops
+```
+           
+// Draw Tile Map using Nested For Loops
+for (var x = 0; x < 4; x++){ // Rows
+    for (var y = 0; y < 4; y++){ // Columns
+        // Do it 32 times ;)
+    } 
+}
+```
+
 ```
 // programName by yourNameHere © 2013
 ```
