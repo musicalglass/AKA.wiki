@@ -102,6 +102,8 @@
 
 [Timed Fade Effect](https://www.khanacademy.org/cs/timed-fade-effect/1222714571)
 
+[Start and Stop Simpler Code](http://www.khanacademy.org/cs/start-and-stop-simpler-code/1375093775)
+
 [Binary Hands](https://www.khanacademy.org/cs/binary-hands/1194399615)
 
 [Squiggles](https://www.khanacademy.org/cs/squiggles/1252149057)
