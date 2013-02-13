@@ -2,7 +2,7 @@
 http://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732
 如果你對藝術創作有興趣的，可以從
 https://github.com/musicalglass/AKA/wiki/Drawing-&-Graphics
-如果你是想再了解有關Processing 或可汗學院網頁式開發工具，在以下頁面可以幻找到更多的資訊。
+如果你是想再了解有關Processing 或可汗學院網頁式開發工具，在以下頁面可以找到更多的資訊。
 
 
 做一個移動的點  - http://www.khanacademy.org/cs/program/1372383781
