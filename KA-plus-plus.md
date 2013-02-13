@@ -76,11 +76,14 @@ This allows you to turn Mechanical energy into Electricity.
 The generator can be powered by different means;
 
 You can connect it to a water wheel.
+
 You can connect it to a Windmill.
+
 You can turn it using a Steam Engine.
+
 You can turn it by hand.
 
 To turn the Electricity back into mechanical power, run it through another coil and electromagnet.
 The electrity will travel trough the coil and the moving electrons will attract the magnet, causing it to turn, converting the elctricity back into mechanical power.
 
-Or Electricity can be used to power electric lights, electronics, heaters, refrigerators and useful devices to make our life easier :)
+Or Electricity can be used to power electric lights, electronics, heaters, refrigerators and many useful devices to make our life easier :)
