@@ -15,3 +15,5 @@
 [Draw Pixels into Graphics Buffer](http://www.khanacademy.org/cs/draw-pixels-into-graphics-buffer-3/1374020574)
 
 [Draw Pixels into Graphics Buffer 2](http://www.khanacademy.org/cs/draw-pixels-into-graphics-buffer-2/1373906086)
+
+**New** [Pixel Drawing Program](http://www.khanacademy.org/cs/pixel-drawing-program-10/1374374482)
