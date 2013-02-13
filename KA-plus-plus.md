@@ -58,11 +58,17 @@ Here is how to get into KA++ as a member:<br>
 ## Script Outlines
 ### How a Generator makes Electricity
 If you move a magnet close to a paper clip, it will move the electrons in the metal and the paper clip will be attracted to the magnet.
+
 Animation of Horseshoe Magnet moving Paper Clip
+
 If you move the magnet along a wire, electrons will move through the wire, like water in a pipe, in a Circuit.
+
 As you move electrons through the wire, a magnetic field will form around it.
+
 More wires means more electrons.
+
 Creating a coil of wire around the magnet increases the surface area, pushing more electrons through the wire.
+
 Or the magnet and wires can remain in one place while another magnet turns inside.
 http://science.howstuffworks.com/electricity3.htm
 This allows you to turn Mechanical energy into Electricity.
@@ -76,4 +82,5 @@ You can turn it by hand.
 
 To turn the Electricity back into mechanical power, run it through another coil and electromagnet.
 The electrity will travel trough the coil and the moving electrons will attract the magnet, causing it to turn, converting the elctricity back into mechanical power.
-Or Electricity can be used to power electric lights, electronics, heaters, refrigerators and usefull devices to make our life easier :)
+
+Or Electricity can be used to power electric lights, electronics, heaters, refrigerators and useful devices to make our life easier :)
