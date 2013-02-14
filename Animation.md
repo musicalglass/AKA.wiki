@@ -125,6 +125,8 @@
 
 [A Movie - An Augustus Production - Tim](http://www.khanacademy.org/cs/a-movie-an-augustus-production-tim/1307696288)
 
+[Truck 2](http://www.khanacademy.org/cs/truck-2/1324822622)
+
 [Annoying Person - Random Guy](http://www.khanacademy.org/cs/annoying-personrandom-guy/1346064714)
 
 [Train a Comin'!!](https://www.khanacademy.org/cs/train-a-comin/1350864208)
