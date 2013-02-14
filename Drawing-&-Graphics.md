@@ -95,6 +95,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Hexaflexaflake](https://www.khanacademy.org/cs/hexaflexaflake/1199900936)
 
+[Yes We Khan](https://www.khanacademy.org/cs/yes-we-khan/1377484909)
+
 ## Videos
 There is a collection of [Khan Student Videos](https://github.com/musicalglass/AKA/wiki/Khan-Student-Videos) related to Drawing & Graphics made by other Khan Academy Programming students. Feel free to contribute. There are no skill or age level requirements. This is also a school for learning how to make your own Programming and Animation Videos :) 
 
