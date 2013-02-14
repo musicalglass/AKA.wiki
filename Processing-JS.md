@@ -268,6 +268,10 @@ https://www.khanacademy.org/cs/four-in-one/1356727088
 <p>Binary Operators - 
 <a href="http://www.khanacademy.org/cs/binary-operators/1172491995">http://www.khanacademy.org/cs/binary-operators/1172491995</a></p>
 
+## Math 
+
+[Divisibility Test](https://www.khanacademy.org/cs/divisibility-test/1379937316)
+
 <h2>Animation</h2>
 
 <p>Forward Kinematics - 
