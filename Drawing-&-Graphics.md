@@ -95,6 +95,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Hexaflexaflake](https://www.khanacademy.org/cs/hexaflexaflake/1199900936)
 
+[Yes We Khan!](http://www.khanacademy.org/cs/yes-we-khan/1171260498)
+
 [Yes We Khan](https://www.khanacademy.org/cs/yes-we-khan/1377484909)
 
 ## Videos
