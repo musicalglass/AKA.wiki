@@ -80,7 +80,11 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Masking using Mixed Vertex Shape](http://www.khanacademy.org/cs/masking-using-mixed-vertex-shape/1355948718)
 
+## Extemely Advanced
+
 [KPT Sphere Using Sin & Cos](https://www.khanacademy.org/cs/kpt-sphere-using-sin-cos/1174480592)
+
+[Artistic Text](http://www.khanacademy.org/cs/artistic-text/1379997470)
 
 
 ## Examples
