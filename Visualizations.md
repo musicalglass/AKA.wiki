@@ -65,3 +65,7 @@
 [DL KR 146](https://www.khanacademy.org/cs/dl-kr-146/1325071395)
 
 [DL KR 119](https://www.khanacademy.org/cs/dl-kr-119/1306095730)
+
+## logoimagery 
+
+[Weird and Cool](http://www.khanacademy.org/cs/weird-and-cool/1378511534)
