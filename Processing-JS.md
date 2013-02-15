@@ -126,6 +126,8 @@ http://www.khanacademy.org/cs/color-flip/1363081377
 <p>Remove Array Entry -
 <a href="http://www.khanacademy.org/cs/remove-array-entry/1171207506">http://www.khanacademy.org/cs/remove-array-entry/1171207506</a></p>
 
+[Numerical Input](http://www.khanacademy.org/cs/numerical-input/1383302657)
+
 <p>HexaSnowflake - 
 <a href="http://www.khanacademy.org/cs/hexasnowflake/1224653511">http://www.khanacademy.org/cs/hexasnowflake/1224653511</a></p>
 
