@@ -7,3 +7,5 @@
 [Meteor Mania - Complete](http://www.khanacademy.org/cs/meteor-mania-complete/1283205757)
 
 [Tower Defence v001](http://www.khanacademy.org/cs/tower-defence-v001/1265703477)
+
+[Disappearing Colors](http://www.khanacademy.org/cs/disappearing-colors/1253182123)
