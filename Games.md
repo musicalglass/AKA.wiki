@@ -9,3 +9,5 @@
 [Tower Defence v001](http://www.khanacademy.org/cs/tower-defence-v001/1265703477)
 
 [Disappearing Colors](http://www.khanacademy.org/cs/disappearing-colors/1253182123)
+
+[Lights Out](http://www.khanacademy.org/cs/lights-out/1107898898)
