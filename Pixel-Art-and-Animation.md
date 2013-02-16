@@ -17,3 +17,11 @@
 [Draw Pixels into Graphics Buffer 2](http://www.khanacademy.org/cs/draw-pixels-into-graphics-buffer-2/1373906086)
 
 **New** [Pixel Drawing Program](http://www.khanacademy.org/cs/pixel-drawing-program-10/1374374482)
+
+### Rectography
+
+These are images generated from Pictures using a Python script written by Peter Collingridge I believe.
+
+Perhaps he would be kind enough to give us a brief explanation of the technique on the Wiki :)
+
+[Char](http://www.khanacademy.org/cs/char/1383628109)
