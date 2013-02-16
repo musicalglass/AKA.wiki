@@ -161,6 +161,12 @@ http://www.khanacademy.org/cs/color-flip/1363081377
 <p>Tracking Multiple Key Presses - 
 <a href="http://www.khanacademy.org/cs/tracking-multiple-keys-presses/1179324699">http://www.khanacademy.org/cs/tracking-multiple-keys-presses/1179324699</a></p>
 
+mouseIsPressed Delete Sprite - 
+http://www.khanacademy.org/cs/mouseispressed-delete-sprite/1383752237
+
+Mouse Over Delete Sprite - 
+http://www.khanacademy.org/cs/mouseover-delete-sprite/1329885218
+
 <p>Ease In Ease Out - 
 <a href="http://www.khanacademy.org/cs/ease-in-ease-out/1314857841">http://www.khanacademy.org/cs/ease-in-ease-out/1314857841</a></p>
 
