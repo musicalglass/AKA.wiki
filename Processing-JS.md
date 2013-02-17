@@ -76,7 +76,8 @@ http://www.khanacademy.org/cs/text-alignment-examples/1361569418
 **New** Switch / Case (Levels) Simpified - 
 http://www.khanacademy.org/cs/switch-case-levels/1383281028
 
-[Game with Levels using Switch & Case](http://www.khanacademy.org/cs/game-with-levels-using-switch-case/1375144412)
+Game with Levels using Switch & Case - 
+http://www.khanacademy.org/cs/game-with-levels-using-switch-case/1375144412
 
 <p>Multiple Key Presses - 
 <a href="http://www.khanacademy.org/cs/multiple-key-presses/977647663">http://www.khanacademy.org/cs/multiple-key-presses/977647663</a></p>
