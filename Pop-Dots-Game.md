@@ -7,3 +7,7 @@ First let's start with a simple Rectangle:
 Make it move when you move the Mouse around:
 
 [Move Block with Mouse](http://www.khanacademy.org/cs/move-block-with-mouse/1386917074)
+
+Now we'll get rid of the smeary trails by refreshing the Background before each redraw.
+
+[Erase the Screen](http://www.khanacademy.org/cs/erase-the-screen/1386806790)
