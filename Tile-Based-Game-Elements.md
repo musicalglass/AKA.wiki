@@ -13,5 +13,6 @@
 [2 Dimensional Tile Map](https://www.khanacademy.org/cs/2-dimensional-tile-map/1331061717)
 
 [Move Tile Background with Arrow Keys](https://www.khanacademy.org/cs/move-tile-background-with-arrow-keys/1331008049)
+[Hexagonal Tiles](http://www.khanacademy.org/cs/hexagonal-tiles/1351341034)
 
-**New** [Hexagonal Tiles](http://www.khanacademy.org/cs/hexagonal-tiles/1351341034)
+**New** [Snap to 2 Dimensional Grid](http://www.khanacademy.org/cs/snap-to-2-dimensional-grid/1385380885)
