@@ -236,11 +236,11 @@ Sliders and Indicators - http://www.khanacademy.org/cs/sliders-and-indicators/13
 <p>Print To The Console Window - 
 <a href="http://www.khanacademy.org/cs/print-to-the-console-window/1186430090">http://www.khanacademy.org/cs/print-to-the-console-window/1186430090</a></p>
 
-<p>Draggable Circles Function - 
-<a href="http://www.khanacademy.org/cs/draggable-circles-function/1168305362">http://www.khanacademy.org/cs/draggable-circles-function/1168305362</a></p>
+Draggable Circles Function - 
+http://www.khanacademy.org/cs/draggable-circles-function/1168305362
 
-<p>Drag Screen to Change Variables - 
-<a href="http://www.khanacademy.org/cs/drag-screen-to-change-variables/1198344002">http://www.khanacademy.org/cs/drag-screen-to-change-variables/1198344002</a></p>
+Drag Screen to Change Variables - 
+http://www.khanacademy.org/cs/drag-screen-to-change-variables/1198344002
 
 Four in One Framework - 
 https://www.khanacademy.org/cs/four-in-one-framework/1356754841
@@ -265,7 +265,8 @@ https://www.khanacademy.org/cs/four-in-one/1356727088
 <p>Vertices, Edges, &amp; Faces - 
 <a href="http://www.khanacademy.org/cs/vertices-edges-faces/1212079897">http://www.khanacademy.org/cs/vertices-edges-faces/1212079897</a></p>
 
-[Tesla Graph](http://www.khanacademy.org/cs/tesla-graph/1024416493)
+Tesla Graph - 
+http://www.khanacademy.org/cs/tesla-graph/1024416493
 
 <p>Convert to Binary - 
 <a href="http://www.khanacademy.org/cs/convert-2-binary/1193828360">http://www.khanacademy.org/cs/convert-2-binary/1193828360</a></p>
