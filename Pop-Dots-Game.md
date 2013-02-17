@@ -19,3 +19,7 @@ We'll change our Paddle Width and constrain it's Y Position to the lower part of
 Observe how the Paddle is Positioned so it's Left side follows the Mouse. Let's make it so the Mouse Position is adjusted to the Paddle's Center:
 
 [Center Paddle to Mouse](http://www.khanacademy.org/cs/center-paddle-to-mouse/1386910503)
+
+If we're going to have things bouncing off the top of our Paddle later on, we're going to want to know where the Left, Top and Right sides of our Paddle are.  Just to plan ahead a bit, we will go ahead and convert the absolute (numerical) values in our Rectangle into named Variables. This will make the code more readable as well as make it easier to "tune" our program later on. For instance, if we want to change our Paddle Height or Y Position later, we don't have to search through the code to find it. All of our Game's Parameters are easily accessible at the top of our code :)
+
+[Operators & Constants](http://www.khanacademy.org/cs/operators-and-constants/1386979570)
