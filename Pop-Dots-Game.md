@@ -23,3 +23,7 @@ Observe how the Paddle is Positioned so it's Left side follows the Mouse. Let's 
 If we're going to have things bouncing off the top of our Paddle later on, we're going to want to know where the Left, Top and Right sides of our Paddle are.  Just to plan ahead a bit, we will go ahead and convert the absolute (numerical) values in our Rectangle into named Variables. This will make the code more readable as well as make it easier to "tune" our program later on. For instance, if we want to change our Paddle Height or Y Position later, we don't have to search through the code to find it. All of our Game's Parameters are easily accessible at the top of our code :)
 
 [Operators & Constants](http://www.khanacademy.org/cs/operators-and-constants/1386979570)
+
+OK, now that we've got our Paddle out of the way, let's put that aside for a moment and work on some Ball logistics, starting from Dot:
+
+[Have a Ball](http://www.khanacademy.org/cs/have-a-ball/1387185069)
