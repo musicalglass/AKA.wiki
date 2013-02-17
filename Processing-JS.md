@@ -126,7 +126,8 @@ http://www.khanacademy.org/cs/color-flip/1363081377
 <p>Remove Array Entry -
 <a href="http://www.khanacademy.org/cs/remove-array-entry/1171207506">http://www.khanacademy.org/cs/remove-array-entry/1171207506</a></p>
 
-[Numerical Input](http://www.khanacademy.org/cs/numerical-input/1383302657)
+Numerical Input - 
+http://www.khanacademy.org/cs/numerical-input/1383302657
 
 <p>HexaSnowflake - 
 <a href="http://www.khanacademy.org/cs/hexasnowflake/1224653511">http://www.khanacademy.org/cs/hexasnowflake/1224653511</a></p>
@@ -173,7 +174,8 @@ http://www.khanacademy.org/cs/mouseover-delete-sprite/1329885218
 <p>Timed Fade Effect - 
 <a href="http://www.khanacademy.org/cs/timed-fade-effect/1222714571">http://www.khanacademy.org/cs/timed-fade-effect/1222714571</a></p>
 
-[Color = get(X,Y)](http://www.khanacademy.org/cs/color-getxy/1374414546)
+Color = get(X,Y) - 
+http://www.khanacademy.org/cs/color-getxy/1374414546
 
 <p>dist(1X, 1Y, 2X, 2Y) - 
 <a href="http://www.khanacademy.org/cs/dist1x-1y-2x-2y/1244233705">http://www.khanacademy.org/cs/dist1x-1y-2x-2y/1244233705</a></p>
