@@ -27,3 +27,7 @@ If we're going to have things bouncing off the top of our Paddle later on, we're
 OK, now that we've got our Paddle out of the way, let's put that aside for a moment and work on some Ball logistics, starting from Dot:
 
 [Have a Ball](http://www.khanacademy.org/cs/have-a-ball/1387185069)
+
+and of course same old schtick, let's attach some Variables to our Ball:
+
+[Variaball](http://www.khanacademy.org/cs/variaball/1387168301)
