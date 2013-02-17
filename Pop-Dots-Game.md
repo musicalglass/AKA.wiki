@@ -32,6 +32,6 @@ and of course same old schtick, let's attach some Variables to our Ball:
 
 [Variaball](http://www.khanacademy.org/cs/variaball/1387168301)
 
-Let's add some motion to our Ball:
+Let's add some Motion to our Ball:
 
 [Get a Move On](http://www.khanacademy.org/cs/get-a-move-on/1387137747)
