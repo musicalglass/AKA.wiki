@@ -15,3 +15,7 @@ Now we'll get rid of the smeary trails by refreshing the Background before each 
 We'll change our Paddle Width and constrain it's Y Position to the lower part of the Screen:
 
 [Get the Paddle](http://www.khanacademy.org/cs/get-the-paddle/1386015688)
+
+Observe how the Paddle is Positioned so it's Left side follows the Mouse. Let's make it so the Mouse Position is adjusted to the Paddle's Center:
+
+[Center Paddle to Mouse](http://www.khanacademy.org/cs/center-paddle-to-mouse/1386910503)
