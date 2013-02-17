@@ -73,6 +73,9 @@ http://www.khanacademy.org/cs/text-alignment-examples/1361569418
 <p>State Machine ( Levels ) using Switch / Case -
 <a href="http://www.khanacademy.org/cs/state-machine-levels-using-switch-case/1147744306">http://www.khanacademy.org/cs/state-machine-levels-using-switch-case/1147744306</a></p>
 
+**New** Switch / Case (Levels) Simpified - 
+http://www.khanacademy.org/cs/switch-case-levels/1383281028
+
 [Game with Levels using Switch & Case](http://www.khanacademy.org/cs/game-with-levels-using-switch-case/1375144412)
 
 <p>Multiple Key Presses - 
