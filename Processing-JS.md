@@ -278,9 +278,11 @@ https://www.khanacademy.org/cs/four-in-one/1356727088
 
 ## Math 
 
-[Divisibility Test](https://www.khanacademy.org/cs/divisibility-test/1379937316)
+Divisibility Test - 
+https://www.khanacademy.org/cs/divisibility-test/1379937316
 
-[Grapher](http://www.khanacademy.org/cs/grapher/1293283565)
+Grapher - 
+http://www.khanacademy.org/cs/grapher/1293283565
 
 <h2>Animation</h2>
 
