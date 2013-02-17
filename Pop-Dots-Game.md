@@ -12,6 +12,6 @@ Now we'll get rid of the smeary trails by refreshing the Background before each 
 
 [Erase the Screen](http://www.khanacademy.org/cs/erase-the-screen/1386806790)
 
-We'll change our Paddle Width and constrain it's Y position to the lower part of the screen:
+We'll change our Paddle Width and constrain it's Y Position to the lower part of the Screen:
 
 [Get the Paddle](http://www.khanacademy.org/cs/get-the-paddle/1386015688)
