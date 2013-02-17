@@ -35,3 +35,11 @@ and of course same old schtick, let's attach some Variables to our Ball:
 Let's add some Motion to our Ball:
 
 [Get a Move On](http://www.khanacademy.org/cs/get-a-move-on/1387137747)
+
+Instead of updating the Motion using the Absolute value (1), we assign a Variable at the top for tweakability:
+
+[Speed Ball](http://www.khanacademy.org/cs/speed-ball/1387148655)
+
+OK Great! Now our Ball goes right off the Screen. Let's make it Reverse Direction when it reaches the edge of the screen:
+
+[Add a Little Bounce](http://www.khanacademy.org/cs/add-a-little-bounce/1387269292)
