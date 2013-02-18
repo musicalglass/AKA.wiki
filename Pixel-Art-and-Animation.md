@@ -25,3 +25,9 @@ These are images generated from Pictures using a Python script written by Peter 
 Perhaps he would be kind enough to give us a brief explanation of the technique on the Wiki :)
 
 [Char](http://www.khanacademy.org/cs/char/1383628109)
+
+[龙](https://www.khanacademy.org/cs/program/1387590054)
+
+[昌](http://www.khanacademy.org/cs/program/1387600057)
+
+[Sunset](https://www.khanacademy.org/cs/sunset/1386594959)
