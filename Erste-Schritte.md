@@ -1,1 +1,37 @@
 [Zeichnung und Grafik](https://github.com/musicalglass/AKA/wiki/Zeichnung-und-Grafik)
+
+Willkommen zum Programmieren!
+
+Ein paar Bemerkungen befor ihr anfangt:
+
+Khan Academy lehrt derzeit JavaScript und Python.
+
+Sofern ihr nicht ausdrücklich in  Python interressiert seit, solltet ihr mit den JavaScript-Tutorialsbeginnen, die hier gefunden werden koennen: Khan Academy Informatik - Processing-JS
+
+Diese sind kompatibel mit dem web-basierten Khan Academy JavaScript-Editor: https://www.khanacademy.org/cs.
+
+Wenn Ihr Python lernen wollt, koennt ihr die Python-Tutorials auf der anderen Khan Academy Informatik Seite finden: https://www.khanacademy.org/science/computer-science
+
+Die empfohlene Programmiersprache für Anfänger ist JavaScript. Grafik wird mit Hilfe von Processing-JS dargestellt, das von John Resig integriert wurde. Mr Resig ist Dekan der Informatik an der Khan Academy :)
+
+JavaScript dient in erster Linie zum Hinzufügen von Funktionen in Webseiten. Der Khan Web-basierte Editor macht es einfach, Programme zu schreiben und Echtzeit-Feedback zu erhalten. Da JavaScript eine interpretierte Programmiersprache ist, ist es möglich, Änderungen an Eurem Programm sofort sehen, ohne dass das Programm erst zu kompilieren. Es gibt einen eingebauten Debugger, der ständig im Hintergrund läuft. 
+
+Die Vor-und Nachteile davon sind: Ihr erhaltet Echtzeit-Fehlerprüfung, aber Ihr haben auch den grünen Popup-Kerl, der euch ständig sagt dass Fehler in euren Programmen sind. Erschreckt nicht! Es ist sein Job euch auf  Fehler hinzuweisen. Lasst euch sich nicht von dem traurigen  Gesicht runterkriegen.
+
+Einige der Anfänger-Tutorials haben ein Video. Einige von ihnen sind interaktiv. Unter dem Fenster mit dem Code  ist ein Play-Button. Wenn ihr ihn klickt spielt ein interaktives Video. Ihr könnt das Video zu jeder Zeit anhalten, und der Code in dem linken Fenster ist dann editierbar, so dass ihr Änderungen am Code vornehmen und mit ihm spielen koennt. Sehr cool :)
+
+Um eure eigenen Programme auf dem Khan Academy Website zu machen, drueckt auf New Program oder erstellt ein Spin-Off eines Programms das jemand anderes gemacht hat. Ihr koennt es nach Euren Wünschen aendern und dann speichern. Wenn ihr Fragen habt, setzt sie in den Fragenbereich ("Questions") eures Program, wartet ein bisschen, und die anderen Khan Academy Schüler werden Hilfe anbieten. 
+
+Sobald ihr euer Programm gespeichert habt, könnt ihr die URL aus der Adressleiste des Browsers kopieren und sie in alle Fragen, die ihr habt einfuegen. Ihr bekommt dann ein "Quick link", welches es leicht für andere Studenten macht, euer Programm zu finden und Hilfe anzubieten.
+
+Wenn ihr Kommentare fuer andere Programmierer habt, egal ob es eine Frage ist oder nicht,  setzt es unter den "Tips & Feedback" Bereich des Programms. Eure  Fragen oder Kommentare kommen dann direkt zu dem Autor. Bitte habt Geduld beim Warten auf Antworten. Nicht jeder Student ist staendig online um Fragen zu beantworten.
+
+Dies ist eine Schule für  Programmieren. Nicht alles hier ist ein Computerspiel. Viele Programme sind einfach Projekte von anderen Programmierern. Es ist nicht hoeflich, andere Leute zu fragen, warum ihre Programme nicht unterhaltend genug sind, oder sie um viele komplizierte Funktionen zu bitten. Wir sind alle hier, um zu lernen und einander zu lehren. Nicht jeder hat alle Antworten. Wir helfen einander entlang. Versucht, andere zu ermutigen.
+
+Wenn ihr bereit seit, loszulegen, könnt ihr eine Liste der Programme für Anfänger hier finden: https://github.com/musicalglass/AKA/wiki/Processing-JS.
+
+Ihr könnt am Anfang der Liste beginnen. Wenn ihr Fragen habt, setzt sie es in das Fragenfeld ("Questions") des Programms ueber das ihr mehr wissen wollt und wartet bis einige der anderen Studenten euch helfen.
+
+Dies ist die Seite "Erste Schritte".  Mehr Informationen gibt's auf der Home Page: https://github.com/musicalglass/AKA/wiki AKA Home Page
+
+Index der Seiten
