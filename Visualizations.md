@@ -69,3 +69,7 @@
 ## logoimagery 
 
 [Weird and Cool](http://www.khanacademy.org/cs/weird-and-cool/1378511534)
+
+## DillingerLee
+
+[Groovy LS](http://www.khanacademy.org/cs/groovy-ls/1390573600)
