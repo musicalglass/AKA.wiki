@@ -5,6 +5,9 @@
 Object Oriented Programming - 
 http://www.khanacademy.org/cs/object-oriented-programming/1388026243
 
+Object Oriented Dot - 
+http://www.khanacademy.org/cs/object-oriented-dot/1388038191
+
 <p>Class Example - 
 <a href="https://www.khanacademy.org/cs/class-example/1317879435">https://www.khanacademy.org/cs/class-example/1317879435</a></p>
 
