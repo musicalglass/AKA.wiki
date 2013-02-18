@@ -187,6 +187,9 @@ http://www.khanacademy.org/cs/color-getxy/1374414546
 <p>map(value,low1,high1,low2,high2) - 
 <a href="http://www.khanacademy.org/cs/mapvalue-low1-high1-low2-high2/1243519690">http://www.khanacademy.org/cs/mapvalue-low1-high1-low2-high2/1243519690</a></p>
 
+Revolve Text around Radius - 
+http://www.khanacademy.org/cs/revolve-text-around-radius/1387929011
+
 <p>lerp(value1,value2,amt) - 
 <a href="http://www.khanacademy.org/cs/lerpvalue1-value2-amt/1232796877">http://www.khanacademy.org/cs/lerpvalue1-value2-amt/1232796877</a></p>
 
