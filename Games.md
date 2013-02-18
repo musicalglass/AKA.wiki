@@ -11,3 +11,5 @@
 [Disappearing Colors](http://www.khanacademy.org/cs/disappearing-colors/1253182123)
 
 [Lights Out](http://www.khanacademy.org/cs/lights-out/1107898898)
+
+[Alien Buster](http://www.khanacademy.org/cs/alien-buster/1384998962)
