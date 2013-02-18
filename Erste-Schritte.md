@@ -6,7 +6,7 @@ Ein paar Bemerkungen befor ihr anfangt:
 
 Khan Academy lehrt derzeit JavaScript und Python.
 
-Sofern ihr nicht ausdrücklich in  Python interressiert seid, solltet ihr mit den JavaScript-Tutorials beginnen, die hier gefunden werden koennen: Khan Academy Informatik - Processing-JS
+Sofern ihr nicht ausdrücklich in  Python interressiert seid, solltet ihr mit den JavaScript-Tutorials beginnen, die hier gefunden werden koennen: https://github.com/musicalglass/AKA/wiki/Processing-JS
 
 Diese sind kompatibel mit dem web-basierten Khan Academy JavaScript-Editor: https://www.khanacademy.org/cs.
 
