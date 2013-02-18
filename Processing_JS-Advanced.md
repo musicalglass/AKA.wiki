@@ -2,10 +2,10 @@
 
 <h2>Object Oriented Programming</h2>
 
-Object Oriented Programming - 
+**New** Object Oriented Programming - 
 http://www.khanacademy.org/cs/object-oriented-programming/1388026243
 
-Object Oriented Dot - 
+**New** Object Oriented Dot - 
 http://www.khanacademy.org/cs/object-oriented-dot/1388038191
 
 <p>Class Example - 
