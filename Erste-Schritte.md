@@ -34,4 +34,4 @@ Ihr könnt am Anfang der Liste beginnen. Wenn ihr Fragen habt, setzt sie es in d
 
 Dies ist die Seite "Erste Schritte".  Mehr Informationen gibt's auf der Home Page: https://github.com/musicalglass/AKA/wiki 
 
-Index der Seiten
+[Index](https://github.com/musicalglass/AKA/wiki/_pages)
