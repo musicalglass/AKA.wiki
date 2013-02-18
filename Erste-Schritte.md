@@ -14,7 +14,7 @@ Wenn Ihr Python lernen wollt, koennt ihr die Python-Tutorials auf der anderen Kh
 
 Die empfohlene Programmiersprache für Anfänger ist JavaScript. Grafik wird mit Hilfe von Processing-JS dargestellt, das von John Resig integriert wurde. Mr Resig ist Dekan der Informatik an der Khan Academy :)
 
-JavaScript dient in erster Linie zum Hinzufügen von Funktionen in Webseiten. Der Khan Web-basierte Editor macht es einfach, Programme zu schreiben und Echtzeit-Feedback zu erhalten. Da JavaScript eine interpretierte Programmiersprache ist, ist es möglich, Änderungen an Eurem Programm sofort sehen, ohne dass das Programm erst zu kompilieren. Es gibt einen eingebauten Debugger, der ständig im Hintergrund läuft. 
+JavaScript dient in erster Linie zum Hinzufügen von Funktionen in Webseiten. Der Khan Web-basierte Editor macht es einfach, Programme zu schreiben und Echtzeit-Feedback zu erhalten. Da JavaScript eine interpretierte Programmiersprache ist, ist es möglich, Änderungen an eurem Programm sofort sehen, ohne dass das Programm erst zu kompilieren. Es gibt einen eingebauten Debugger, der ständig im Hintergrund läuft. 
 
 Die Vor-und Nachteile davon sind: Ihr erhaltet Echtzeit-Fehlerprüfung, aber Ihr haben auch den grünen Popup-Kerl, der euch ständig sagt dass Fehler in euren Programmen sind. Erschreckt nicht! Es ist sein Job euch auf  Fehler hinzuweisen. Lasst euch sich nicht von dem traurigen  Gesicht runterkriegen.
 
