@@ -13,3 +13,5 @@
 [Lights Out](http://www.khanacademy.org/cs/lights-out/1107898898)
 
 [Alien Buster](http://www.khanacademy.org/cs/alien-buster/1384998962)
+
+[Monster Chase](http://www.khanacademy.org/cs/monster-chase/1388430755)
