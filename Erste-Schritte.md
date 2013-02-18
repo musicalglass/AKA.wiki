@@ -32,6 +32,6 @@ Wenn ihr bereit seit, loszulegen, könnt ihr eine Liste der Programme für Anfä
 
 Ihr könnt am Anfang der Liste beginnen. Wenn ihr Fragen habt, setzt sie es in das Fragenfeld ("Questions") des Programms ueber das ihr mehr wissen wollt und wartet bis einige der anderen Studenten euch helfen.
 
-Dies ist die Seite "Erste Schritte".  Mehr Informationen gibt's auf der Home Page: https://github.com/musicalglass/AKA/wiki AKA Home Page
+Dies ist die Seite "Erste Schritte".  Mehr Informationen gibt's auf der Home Page: https://github.com/musicalglass/AKA/wiki 
 
 Index der Seiten
