@@ -70,7 +70,7 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 [Gradient als Hintergrund](https://www.khanacademy.org/cs/gradient-background/1193558718)
 
 
-## Advanced
+## Fortgeschritten
 
 [Linien in Kreis](https://www.khanacademy.org/cs/say-ya-want-a-revolution/1236166801)
 
@@ -82,14 +82,14 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 
 [Maskieren mit einer Form aus verschiedenen Punkten](http://www.khanacademy.org/cs/masking-using-mixed-vertex-shape/1355948718)
 
-## Extemely Advanced
+## Sehr Fortgeschritten
 
 [KPT Ball mit Sin & Cos](https://www.khanacademy.org/cs/kpt-sphere-using-sin-cos/1174480592)
 
 [Spass mit Text](http://www.khanacademy.org/cs/artistic-text/1379997470)
 
 
-## Examples
+## Beispiele
 
 [Raute aus einem Rechteck](http://www.khanacademy.org/cs/diamond-from-scaled-rectangle/1372001562)
 
