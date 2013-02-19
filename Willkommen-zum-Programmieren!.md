@@ -1,5 +1,4 @@
-
-Wenn ihr gleich anfangen wollt, hHier ist eine Liste von kleinen Programmen, die Elemente der Grafikprogrammierung zeigen:
+Wenn ihr gleich anfangen wollt, ist hier eine Liste von kleinen Programmen, die Elemente der Grafikprogrammierung demonstrieren:
 [Zeichnung und Grafik](https://github.com/musicalglass/AKA/wiki/Zeichnung-und-Grafik)
 
 
