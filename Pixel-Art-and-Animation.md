@@ -18,6 +18,10 @@
 
 **New** [Pixel Drawing Program](http://www.khanacademy.org/cs/pixel-drawing-program-10/1374374482)
 
+### Pixel Art
+
+[Minecraft Squirtle](http://www.khanacademy.org/cs/minecraft-squirtle/1383625442)
+
 ### Rectography
 
 These are images generated from Pictures using a Python script written by Peter Collingridge. 
