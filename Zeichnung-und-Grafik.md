@@ -17,7 +17,7 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 
 [Bild](https://www.khanacademy.org/cs/image/1329759218)
 
-[Wie man Spielressourcen organisiert](https://www.khanacademy.org/cs/managing-game-assets/1181632330)
+[Wie man sein Programm organisiert](https://www.khanacademy.org/cs/managing-game-assets/1181632330)
 
 ## Werkzeuge 
 
@@ -72,13 +72,13 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 
 ## Advanced
 
-[Say Ya Want A Revolution?](https://www.khanacademy.org/cs/say-ya-want-a-revolution/1236166801)
+[Linien in Kreis](https://www.khanacademy.org/cs/say-ya-want-a-revolution/1236166801)
 
-[Hexasnowflake](https://www.khanacademy.org/cs/hexasnowflake/1224653511)
+[Hexaschneeflocke](https://www.khanacademy.org/cs/hexasnowflake/1224653511)
 
-[For Loop Hexaflexagon](https://www.khanacademy.org/cs/for-loop-hexaflexagon/1198591922)
+[For Schleife Hexaflexagon](https://www.khanacademy.org/cs/for-loop-hexaflexagon/1198591922)
 
-[Fun with For Loops](https://www.khanacademy.org/cs/fun-with-for-loops2/1246491046)
+[Spass mit For Schleifen](https://www.khanacademy.org/cs/fun-with-for-loops2/1246491046)
 
 [Masking using Mixed Vertex Shape](http://www.khanacademy.org/cs/masking-using-mixed-vertex-shape/1355948718)
 
