@@ -25,21 +25,21 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 
 [Dreieck zeichnen](https://www.khanacademy.org/cs/triangle-drawing-tool/1248607003)
 
-[Quadrilateral Drawing Tool](https://www.khanacademy.org/cs/quadrilateral-drawing-tool/1248803121)
+[Viereck zeichnen](https://www.khanacademy.org/cs/quadrilateral-drawing-tool/1248803121)
 
 [Bezierkurve zeichnen](https://www.khanacademy.org/cs/bezier-drawing-tool/1241423617)
 
 [bezierVertex zeichnen](https://www.khanacademy.org/cs/beziervertex-drawing-tool/1248677350)
 
-[Polygon Layout Tool](https://www.khanacademy.org/cs/polygon-layout-tool/1339194264)
+[Polygons anordnen](https://www.khanacademy.org/cs/polygon-layout-tool/1339194264)
 
-[Polygon Drawing Tool](http://www.khanacademy.org/cs/polygon-drawing-tool/1326837815)
+[Polygons zeichnen](http://www.khanacademy.org/cs/polygon-drawing-tool/1326837815)
 
-[Comic Book Template](https://www.khanacademy.org/cs/comic-book-template/1311814705)
+[Mach Dein eigenes Comic](https://www.khanacademy.org/cs/comic-book-template/1311814705)
 
-[Animated Movie Template](https://www.khanacademy.org/cs/animated-movie-template/1344449513)
+[Mach Deinen eigenen Trickfilm](https://www.khanacademy.org/cs/animated-movie-template/1344449513)
 
-## Intermediate
+## Mittlere Schwierigkeitsstufe
 
 [imageMode(CENTER)](http://www.khanacademy.org/cs/imagemodecenter/1370134934)
 
