@@ -2,18 +2,23 @@ Wenn ihr gleich anfangen wollt, ist hier eine Liste von kleinen Programmen, die 
 
 [Zeichnung und Grafik](https://github.com/musicalglass/AKA/wiki/Zeichnung-und-Grafik)
 
-
 **Ein paar Bemerkungen vorab:**
+
+
+**Java vs Python**
+
 
 Khan Academy lehrt derzeit JavaScript und Python.
 
-Sofern ihr nicht ausdrücklich in  Python interressiert seid, solltet ihr mit den JavaScript-Tutorials beginnen, die hier gefunden werden koennen: https://github.com/musicalglass/AKA/wiki/Processing-JS
+Wenn Ihr Python lernen wollt, koennt ihr die Python-Tutorials auf der anderen Khan Academy Informatik Seite finden: https://www.khanacademy.org/science/computer-science
+
+Die empfohlene Programmiersprache für Anfänger ist JavaScript. Am Besten faengt man mit den JavaScript-Tutorials an, die hier gefunden werden koennen: https://github.com/musicalglass/AKA/wiki/Processing-JS
 
 Diese sind kompatibel mit dem web-basierten Khan Academy JavaScript-Editor: https://www.khanacademy.org/cs.
 
-Wenn Ihr Python lernen wollt, koennt ihr die Python-Tutorials auf der anderen Khan Academy Informatik Seite finden: https://www.khanacademy.org/science/computer-science
+Grafik wird mit Hilfe von Processing-JS dargestellt, das von John Resig integriert wurde. Mr Resig ist Dekan der Informatik an der Khan Academy :)
 
-Die empfohlene Programmiersprache für Anfänger ist JavaScript. Grafik wird mit Hilfe von Processing-JS dargestellt, das von John Resig integriert wurde. Mr Resig ist Dekan der Informatik an der Khan Academy :)
+**Tipps zum Lernen von Java auf den Khan Webseiten**
 
 JavaScript dient in erster Linie zum Hinzufügen von Funktionen in Webseiten. Der Khan Web-basierte Editor macht es einfach, Programme zu schreiben und Echtzeit-Feedback zu erhalten. Da JavaScript eine interpretierte Programmiersprache ist, ist es möglich, Änderungen an eurem Programm sofort sehen, ohne dass das Programm erst zu kompilieren. Der eingebaute Debugger läuft ständig im Hintergrund. 
 
