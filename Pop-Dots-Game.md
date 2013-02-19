@@ -58,4 +58,6 @@ Now we'll do the same for the Y axis of the Ball:
 
 [Bouncing Off The Walls](http://www.khanacademy.org/cs/bouncing-off-the-walls/1391233594)
 
-Our Draw Loop is getting a bit cluttered with all this code relating to updating our Ball now. To keep things nice and readable in our Draw Loop, we will copy all the code out of the Draw Loop and put it all inside a Function which is named after what it does.
+Our Draw Loop is getting a bit cluttered with all this code relating to updating our Ball now. To keep things nice and readable in our Draw Loop, we will copy all the code out of the Draw Loop and put it all inside a Function which is named after what it does:
+
+[What's Your Function?](http://www.khanacademy.org/cs/whats-your-function/1390961995)
