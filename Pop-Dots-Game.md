@@ -61,3 +61,7 @@ Now we'll do the same for the Y axis of the Ball:
 Our Draw Loop is getting a bit cluttered with all this code relating to updating our Ball now. To keep things nice and readable in our Draw Loop, we will copy all the code out of the Draw Loop and put it all inside a Function which is named after what it does:
 
 [What's Your Function?](http://www.khanacademy.org/cs/whats-your-function/1390961995)
+
+Although the part where we Draw the Ball is only one line of code, we'll go ahead and do the same thing to the ellipse, just for consistency. Observe how the inside of your Draw Loop is now free of all loose code and reads like a sentence:
+
+[Fully Functioning](http://www.khanacademy.org/cs/fully-functioning/1392888774)
