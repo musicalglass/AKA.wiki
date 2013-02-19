@@ -1,8 +1,9 @@
 Wenn ihr gleich anfangen wollt, ist hier eine Liste von kleinen Programmen, die Elemente der Grafikprogrammierung demonstrieren:
+
 [Zeichnung und Grafik](https://github.com/musicalglass/AKA/wiki/Zeichnung-und-Grafik)
 
 
-Ein paar Bemerkungen vorab:
+**Ein paar Bemerkungen vorab:**
 
 Khan Academy lehrt derzeit JavaScript und Python.
 
