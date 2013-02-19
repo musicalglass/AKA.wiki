@@ -43,9 +43,9 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 
 [imageMode(CENTER)](http://www.khanacademy.org/cs/imagemodecenter/1370134934)
 
-[Scale](http://www.khanacademy.org/cs/scale/1374125963)
+[scale](http://www.khanacademy.org/cs/scale/1374125963)
 
-[See Sprite](https://www.khanacademy.org/cs/see-sprite/1169892008)
+[Ameise](https://www.khanacademy.org/cs/see-sprite/1169892008)
 
 [Vertex Shape](https://www.khanacademy.org/cs/vertex-shape/1338389368)
 
