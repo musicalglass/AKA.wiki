@@ -53,11 +53,11 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 
 [Linien mit einer for Schleife](https://www.khanacademy.org/cs/for-loop-lines/1332528321)
 
-[HSB For Loop](https://www.khanacademy.org/cs/hsb-for-loop/1314178115)
+[Farben mit einer for Schleife](https://www.khanacademy.org/cs/hsb-for-loop/1314178115)
 
-[Ring of Sin & Cos](https://www.khanacademy.org/cs/ring-of-sin-cos/1255792809)
+[Ring aus Sin & Cos](https://www.khanacademy.org/cs/ring-of-sin-cos/1255792809)
 
-[Sin & Cos For Loop](https://www.khanacademy.org/cs/sin-cos-for-loop/1208526099)
+[Sin & Cos mit einer for Schleife](https://www.khanacademy.org/cs/sin-cos-for-loop/1208526099)
 
 [bezierTangent](https://www.khanacademy.org/cs/beziertangent/1252806468)
 
