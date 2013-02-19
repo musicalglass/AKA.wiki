@@ -50,6 +50,6 @@ Also our screen is 400 Pixels Wide, however we start counting at 0 instead of 1,
 
 [To the Edge and Back](http://www.khanacademy.org/cs/to-the-edge-and-back/1387027583)
 
-Let's have it Bounce off the other wall as well. We want to Reverse Direction whether we hit the left wall *or* the right wall, so we can just add an OR to the If Statement. The left side of the screen is at 0, however that would take us halfway into the wall on the left, so we'll say the left wall limit is half the Ball size again:
+Let's have it Bounce off the other wall as well. The left side of the screen is at 0, however that would take us halfway into the wall on the left, so we'll say the left wall limit is half the Ball size again:
 
 [There and Back Again](http://www.khanacademy.org/cs/there-and-back-again/1387437345)
