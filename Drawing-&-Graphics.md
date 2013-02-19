@@ -45,6 +45,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Scale](http://www.khanacademy.org/cs/scale/1374125963)
 
+[See Sprite](https://www.khanacademy.org/cs/see-sprite/1169892008)
+
 [Vertex Shape](https://www.khanacademy.org/cs/vertex-shape/1338389368)
 
 [For Loop](https://www.khanacademy.org/cs/for-loop/1246965504)
