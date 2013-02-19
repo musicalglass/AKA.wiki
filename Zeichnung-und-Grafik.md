@@ -61,13 +61,13 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 
 [bezierTangent](https://www.khanacademy.org/cs/beziertangent/1252806468)
 
-[Cross Hatching](https://www.khanacademy.org/cs/cross-hatching/1252839169)
+[Kreuzschattierung](https://www.khanacademy.org/cs/cross-hatching/1252839169)
 
-[bezierPoint](https://www.khanacademy.org/cs/bezierpoint/1252324713)
+[bezierPunkt](https://www.khanacademy.org/cs/bezierpoint/1252324713)
 
-[Color Gradient](https://www.khanacademy.org/cs/color-gradient/1191829465)
+[Farbgradient](https://www.khanacademy.org/cs/color-gradient/1191829465)
 
-[Gradient Background](https://www.khanacademy.org/cs/gradient-background/1193558718)
+[Gradient als Hintergrund](https://www.khanacademy.org/cs/gradient-background/1193558718)
 
 
 ## Advanced
