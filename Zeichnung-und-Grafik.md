@@ -47,11 +47,11 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 
 [Ameise](https://www.khanacademy.org/cs/see-sprite/1169892008)
 
-[Vertex Shape](https://www.khanacademy.org/cs/vertex-shape/1338389368)
+[Viereck](https://www.khanacademy.org/cs/vertex-shape/1338389368)
 
-[For Loop](https://www.khanacademy.org/cs/for-loop/1246965504)
+[for Schleife](https://www.khanacademy.org/cs/for-loop/1246965504)
 
-[For Loop Lines](https://www.khanacademy.org/cs/for-loop-lines/1332528321)
+[Linien mit einer for Schleife](https://www.khanacademy.org/cs/for-loop-lines/1332528321)
 
 [HSB For Loop](https://www.khanacademy.org/cs/hsb-for-loop/1314178115)
 
