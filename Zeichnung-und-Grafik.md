@@ -80,13 +80,13 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 
 [Spass mit For Schleifen](https://www.khanacademy.org/cs/fun-with-for-loops2/1246491046)
 
-[Masking using Mixed Vertex Shape](http://www.khanacademy.org/cs/masking-using-mixed-vertex-shape/1355948718)
+[Maskieren mit einer Form aus verschiedenen Punkten](http://www.khanacademy.org/cs/masking-using-mixed-vertex-shape/1355948718)
 
 ## Extemely Advanced
 
-[KPT Sphere Using Sin & Cos](https://www.khanacademy.org/cs/kpt-sphere-using-sin-cos/1174480592)
+[KPT Ball mit Sin & Cos](https://www.khanacademy.org/cs/kpt-sphere-using-sin-cos/1174480592)
 
-[Artistic Text](http://www.khanacademy.org/cs/artistic-text/1379997470)
+[Kunstvoller Text](http://www.khanacademy.org/cs/artistic-text/1379997470)
 
 
 ## Examples
