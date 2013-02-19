@@ -53,3 +53,7 @@ Also our screen is 400 Pixels Wide, however we start counting at 0 instead of 1,
 Let's have it Bounce off the other wall as well. The left side of the screen is at 0, however that would take us halfway into the wall on the left, so we'll say the left wall limit is half the Ball size again:
 
 [There and Back Again](http://www.khanacademy.org/cs/there-and-back-again/1387437345)
+
+Now we'll do the same for the Y axis of the Ball:
+
+[Bouncing Off The Walls](http://www.khanacademy.org/cs/bouncing-off-the-walls/1391233594)
