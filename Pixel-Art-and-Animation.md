@@ -20,7 +20,9 @@
 
 ### Rectography
 
-These are images generated from Pictures using a Python script written by Peter Collingridge. an explanation can be found at [Peter Collingridge's Website](http://www.petercollingridge.co.uk/image-processing-pygame/compression-uneven-block-size)
+These are images generated from Pictures using a Python script written by Peter Collingridge. 
+
+An explanation can be found at [Peter Collingridge's Website](http://www.petercollingridge.co.uk/image-processing-pygame/compression-uneven-block-size)
 
 [Mona Lisa](http://www.khanacademy.org/cs/mona-lisa/1153732313)
 
