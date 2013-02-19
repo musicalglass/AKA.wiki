@@ -1,6 +1,4 @@
-Wenn ihr gleich anfangen wollt, ist hier eine Liste von kleinen Programmen, die Elemente der Grafikprogrammierung demonstrieren:
 
-[Zeichnung und Grafik](https://github.com/musicalglass/AKA/wiki/Zeichnung-und-Grafik)
 
 **Ein paar Bemerkungen vorab:**
 
@@ -46,11 +44,16 @@ Wenn ihr Kommentare fuer andere Programmierer habt, egal ob es eine Frage ist od
 
 Dies ist eine Schule für  Programmieren. Nicht alles hier ist ein Computerspiel. Viele Programme sind einfach Projekte von anderen Programmierern. Es ist nicht hoeflich, andere Leute zu fragen, warum ihre Programme nicht unterhaltend genug sind, oder sie um viele komplizierte Funktionen zu bitten. Wir sind alle hier, um zu lernen und einander zu lehren. Nicht jeder hat alle Antworten. Wir helfen einander entlang. Versucht, andere zu ermutigen.
 
-**Demoprogramme **
+**Los Gehts!**
 
 Wenn ihr bereit seit, loszulegen, könnt ihr eine Liste der Programme für Anfänger hier finden: https://github.com/musicalglass/AKA/wiki/Processing-JS.
 
 Ihr könnt am Anfang der Liste beginnen. Wenn ihr Fragen habt, setzt sie es in das Fragenfeld ("Questions") des Programms ueber das ihr mehr wissen wollt und wartet bis einige der anderen Studenten euch helfen.
+
+Wenn ihr euch vor allem fuer Grafik interressiert ist hier eine Liste von kleinen Programmen, die Elemente der Grafikprogrammierung demonstrieren:
+
+[Zeichnung und Grafik](https://github.com/musicalglass/AKA/wiki/Zeichnung-und-Grafik)
+
 
 Home Page: https://github.com/musicalglass/AKA/wiki 
 
