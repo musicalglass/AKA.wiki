@@ -35,3 +35,5 @@ An explanation can be found at [Peter Collingridge's Website](http://www.peterco
 [Sunset](https://www.khanacademy.org/cs/sunset/1386594959)
 
 [George Washington](https://www.khanacademy.org/cs/george-washington/1389359708)
+
+[Soldier Portrait](http://www.khanacademy.org/cs/soldier-portrait/1319408073)
