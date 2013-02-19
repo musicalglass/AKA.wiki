@@ -68,6 +68,8 @@
 
 [I Walk the Line](https://www.khanacademy.org/cs/i-walk-the-line/1311779278)
 
+[I Walk the Line with Movement](http://www.khanacademy.org/cs/i-walk-the-line-with-movement/1390371753)
+
 [Wheel Rotation over Distance](https://www.khanacademy.org/cs/wheel-rotation-over-distance/1169938759)
 
 [Movement using Polar Coordinates](https://www.khanacademy.org/cs/movement-using-polar-coordinates/1155845433)
