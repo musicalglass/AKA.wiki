@@ -108,6 +108,6 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 [Yes We Khan](https://www.khanacademy.org/cs/yes-we-khan/1377484909)
 
 ## Videos
-Hier ist eine Sammlung von [Khan Student Videos](https://github.com/musicalglass/AKA/wiki/Khan-Student-Videos) von anderen Khan Akademie Studenten. Wenn Du willst, kannst Du selbst ein Video machen, egal wie alt Du bist oder ob Du Erfahrung hast. Man kann hier auch lernen, wie man Videos ueber Grafik und Animation macht :) 
+Hier ist eine Sammlung von [Khan Student Videos](https://github.com/musicalglass/AKA/wiki/Khan-Student-Videos) von anderen Khan Akademie Studenten. Wenn Du willst, kannst Du selbst ein Video machen, egal wie alt Du bist oder ob Du Erfahrung im Filmemachen hast. Man kann hier auch lernen, wie man Videos ueber Grafik und Animation macht :) 
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
