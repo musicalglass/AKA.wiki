@@ -19,17 +19,17 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 
 [Wie man Spielressourcen organisiert](https://www.khanacademy.org/cs/managing-game-assets/1181632330)
 
-## Tools 
+## Werkzeuge 
 
-[Line Drawing Tool](http://www.khanacademy.org/cs/line-drawing-tool/1168275802)
+[Linie zeichnen](http://www.khanacademy.org/cs/line-drawing-tool/1168275802)
 
-[Triangle Drawing Tool](https://www.khanacademy.org/cs/triangle-drawing-tool/1248607003)
+[Dreieck zeichnen](https://www.khanacademy.org/cs/triangle-drawing-tool/1248607003)
 
 [Quadrilateral Drawing Tool](https://www.khanacademy.org/cs/quadrilateral-drawing-tool/1248803121)
 
-[Bezier Drawing Tool](https://www.khanacademy.org/cs/bezier-drawing-tool/1241423617)
+[Bezierkurve zeichnen](https://www.khanacademy.org/cs/bezier-drawing-tool/1241423617)
 
-[bezierVertex Drawing Tool](https://www.khanacademy.org/cs/beziervertex-drawing-tool/1248677350)
+[bezierVertex zeichnen](https://www.khanacademy.org/cs/beziervertex-drawing-tool/1248677350)
 
 [Polygon Layout Tool](https://www.khanacademy.org/cs/polygon-layout-tool/1339194264)
 
