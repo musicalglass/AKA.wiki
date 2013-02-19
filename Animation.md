@@ -118,6 +118,8 @@
 
 [Ellipsoid Variants](https://www.khanacademy.org/cs/ellipsoid-variants/1212478862)
 
+[Mona Lisa Is Watching You](http://www.khanacademy.org/cs/mona-lisa-is-watching-you/1366444980)
+
 ### Animation Tools
 [Animated Movie Template](https://www.khanacademy.org/cs/animated-movie-template/1344449513)
 
