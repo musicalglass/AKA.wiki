@@ -86,28 +86,28 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 
 [KPT Ball mit Sin & Cos](https://www.khanacademy.org/cs/kpt-sphere-using-sin-cos/1174480592)
 
-[Kunstvoller Text](http://www.khanacademy.org/cs/artistic-text/1379997470)
+[Spass mit Text](http://www.khanacademy.org/cs/artistic-text/1379997470)
 
 
 ## Examples
 
-[Diamond from Scaled Rectangle](http://www.khanacademy.org/cs/diamond-from-scaled-rectangle/1372001562)
+[Raute aus einem Rechteck](http://www.khanacademy.org/cs/diamond-from-scaled-rectangle/1372001562)
 
-[Bezier Smile](https://www.khanacademy.org/cs/bezier-smile/1204918778)
+[Bezier Laecheln](https://www.khanacademy.org/cs/bezier-smile/1204918778)
 
-[Robot](http://www.khanacademy.org/cs/robot/1356954120)
+[Roboter](http://www.khanacademy.org/cs/robot/1356954120)
 
 [Hexaflexastar](https://www.khanacademy.org/cs/hexaflexastar/1199984198)
 
 [Hexaflexablades](https://www.khanacademy.org/cs/hexaflexablades/1200127198)
 
-[Hexaflexaflake](https://www.khanacademy.org/cs/hexaflexaflake/1199900936)
+[Hexaflexaflocke](https://www.khanacademy.org/cs/hexaflexaflake/1199900936)
 
 [Yes We Khan!](http://www.khanacademy.org/cs/yes-we-khan/1171260498)
 
 [Yes We Khan](https://www.khanacademy.org/cs/yes-we-khan/1377484909)
 
 ## Videos
-There is a collection of [Khan Student Videos](https://github.com/musicalglass/AKA/wiki/Khan-Student-Videos) related to Drawing & Graphics made by other Khan Academy Programming students. Feel free to contribute. There are no skill or age level requirements. This is also a school for learning how to make your own Programming and Animation Videos :) 
+Hier ist eine Sammlung von [Khan Student Videos](https://github.com/musicalglass/AKA/wiki/Khan-Student-Videos) von anderen Khan Akademie Studenten ueber Zeichnen und Graphik. Wenn Du willst, kannst Du selbst ein Video machen, egal wie alt Du bist oder ob Du Erfahrung hast. Man kann hier auch lernen, wie man Videos ueber Grafik und Animation macht :) 
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
