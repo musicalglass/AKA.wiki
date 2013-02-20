@@ -69,3 +69,9 @@ Although the part where we Draw the Ball is only one line of code, we'll go ahea
 While we're on a roll converting code into Functions, let's pop on back to our Paddle program and do the same to it as well:
 
 [Paddle Function](http://www.khanacademy.org/cs/paddle-function/1394634902)
+
+OK, now we have two pieces of our puzzle. Let's bring them together. Instead of just making a Spin-Off, we will start by creating a New Program. Call it "myProgramName Beta" or whatever. This will give us a clean slate to work with and wipe any unused Variables we make have inadvertently created which still reside in our Program's memory.
+
+Open a New Tab in your Web Browser and find your Ball Program. First copy the Bouncy Ball over to your New Program. Now locate your Paddle Program. We will start with just the Variables. Lets copy them over and check that we haven't accidentally named any Variables the same thing from the 2 different files.
+
+[Add Variables](http://www.khanacademy.org/cs/add-variables/1394747626)
