@@ -1,5 +1,7 @@
 ##Getting Started
 
+Diese Seite gibt es auch auf Deutsch: 
+
 **Welcome to Computer Science!**
 
 If you are new to computer programming at Khan Academy, Welcome :)
