@@ -65,3 +65,7 @@ Our Draw Loop is getting a bit cluttered with all this code relating to updating
 Although the part where we Draw the Ball is only one line of code, we'll go ahead and do the same thing to the ellipse, just for consistency. Observe how the inside of your Draw Loop is now free of all loose code and reads like a sentence:
 
 [Fully Functioning](http://www.khanacademy.org/cs/fully-functioning/1392888774)
+
+While we're on a roll converting code into Functions, let's pop on back to our Paddle program and do the same to it as well:
+
+[Paddle Function](http://www.khanacademy.org/cs/paddle-function/1394634902)
