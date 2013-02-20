@@ -107,3 +107,9 @@ This is not 100% perfect collision between a square and a round object, but for 
 Next we will make it so when the Number of Lives = 0, it will advance the Program to a Game Over Screen. Here is a One-Up example of how we will accomplish that. Give this one a moment of your scrutiny:
 
 [Switch & Case Levels](http://www.khanacademy.org/cs/switch-case-levels/1383281028)
+
+Make your own Spin-Off or recreate your own Switch / Case example from scratch (recommended).
+
+Now like before we will copy over all of our Variables first. Then we will copy the entire Switch Statement along with all of the Case Statements inside, and Paste it right after the background() color in the Draw Loop:
+
+[State Machine](http://www.khanacademy.org/cs/state-machine/1396836446)
