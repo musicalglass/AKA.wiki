@@ -75,3 +75,7 @@ OK, now we have two pieces of our puzzle. Let's bring them together. Instead of 
 Open a New Tab in your Web Browser and find your Ball Program. First copy the Bouncy Ball over to your New Program. Now locate your Paddle Program. We will start with just the Variables. Lets copy them over and check that we haven't accidentally named any Variables the same thing from the 2 different files.
 
 [Add Variables](http://www.khanacademy.org/cs/add-variables/1394747626)
+
+Now we will copy over our Paddle Functions and paste them outside the Draw Loop and our Function calls inside the Loop:
+
+[Fully Integrated](http://www.khanacademy.org/cs/fully-integrated/1394856271)
