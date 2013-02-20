@@ -72,12 +72,16 @@ While we're on a roll converting code into Functions, let's pop on back to our P
 
 OK, now we have two pieces of our puzzle. Let's bring them together. Instead of just making a Spin-Off, we will start by creating a New Program. This will give us a clean slate to work with and wipe any unused Variables we make have inadvertently created which still reside in our Program's memory.
 
-Open a New Tab in your Web Browser and find your Ball Program. First copy the Bouncy Ball over to your New Program. Now locate your Paddle Program. We will start with just the Variables. Lets copy them over and check that we haven't accidentally named any Variables the same thing from the 2 different files.
+Open a New Tab in your Web Browser and find our Ball Program. First we'll copy the Bouncy Ball over to our New Program. Now locate our Paddle Program. We will start with just the Variables. Lets copy them over and check that we haven't accidentally named any Variables the same thing from the 2 different files.
 
 [Add Variables](http://www.khanacademy.org/cs/add-variables/1394747626)
 
-Now we will copy over our Paddle Functions and paste them outside the Draw Loop, and copy & paste our Function calls inside the Loop:
+Now we will copy over our Paddle Functions and paste them outside the Draw Loop, and Copy & Paste our Function calls inside the Draw Loop:
 
 [Fully Integrated](http://www.khanacademy.org/cs/fully-integrated/1394856271)
 
 OK, let's Save our New Program and call it "myProgramName Beta" or whatever. When we do the Khan editor will add a whole bunch of extra white space in our program. This is because we copied our code from another window. We get a nice clean program with no hidden unwanted variables, but the drawback is: we have to go back and delete all the extra white spaces. This is a good time to add any comments to your work and organize it with proper indentation, etc. which will help keep it more readable later on as we go. Now hit Save one more time and we should be on our way.
+
+Our next step will be to get our Ball to bounce off our Paddle. First you want to understand basic Collision Detection. Contemplate this Program for a moment:
+
+[Basics of Collision Detection](https://www.khanacademy.org/cs/basics-of-collision-detection/1165877075)
