@@ -38,7 +38,8 @@ http://www.khanacademy.org/cs/object-oriented-dot/1388038191
 <p>Vector2 and Rectangle Class - 
 <a href="http://www.khanacademy.org/cs/vector2-and-rectangle-class/1296569630">http://www.khanacademy.org/cs/vector2-and-rectangle-class/1296569630</a></p>
 
-[Bezier Waypoints](http://www.khanacademy.org/cs/bzier-waypoints/1106744005)
+Bezier Waypoints - 
+http://www.khanacademy.org/cs/bzier-waypoints/1106744005
 
 ## Simulations
 
