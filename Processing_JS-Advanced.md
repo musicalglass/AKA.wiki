@@ -41,6 +41,9 @@ http://www.khanacademy.org/cs/object-oriented-dot/1388038191
 Bezier Waypoints - 
 http://www.khanacademy.org/cs/bzier-waypoints/1106744005
 
+Cobic Spline Curve - 
+http://www.khanacademy.org/cs/cubic-spline-curve/1125077695
+
 ## Simulations
 
 
