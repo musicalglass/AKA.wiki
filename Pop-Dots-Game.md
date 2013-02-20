@@ -104,7 +104,7 @@ After a bit of testing we can see that if the Ball is underneath the Paddle, it 
 
 This is not 100% perfect collision between a square and a round object, but for learning purposes it will suit us OK for now.
 
-Next we will make it so when the Number of Lives = 0, it will advance the Program to a Game Over Screen. Here is a One-Up example of how we will accomplish that. Give this one a moment of your scrutiny:
+Next we will make it so when the Number of Lives = 0, it will advance the Program to a Game Over Screen. Here is a One-Up example of how we will accomplish that. Please give this one a moment of your scrutiny:
 
 [Switch & Case Levels](http://www.khanacademy.org/cs/switch-case-levels/1383281028)
 
