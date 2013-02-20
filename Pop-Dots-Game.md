@@ -89,3 +89,17 @@ Our next step will be to get our Ball to bounce off our Paddle. First you want t
 OK, now that you got that, we're only going to need the Top and Sides. This is where our paddleLeft, PADDLE_TOP, and PADDLE_WIDTH variables that we made earlier come in handy:
 
 [Paddleball](http://www.khanacademy.org/cs/paddleball/1395186076)
+
+We want to make it so if the Player misses the ball, they lose a play. Let's say the player has 3 Lives. We'll make a new Variable at the top for the number of plays, and then all the way at the bottom in our Draw Loop, we'll print the Variable to the screen using Text. We won't display it in our game later. This is for "debugging" purposes:
+
+[Debugging](http://www.khanacademy.org/cs/debugging/1394861717)
+
+OK now that we  have our Variable where we can see it, let's make it so instead of bouncing off the floor like before, the Ball can now go right offscreen. If it does, it will subtract 1 from the Variable and we should see the results. Also we will set it right back to the top of the screen again for the next play:
+
+[Add the Goal](http://www.khanacademy.org/cs/add-the-goal/1395144620)
+
+After a bit of testing we can see that if the Ball is underneath the Paddle, it will still rebound off the floor. We have to further refine the area which will affect our collision to the bottom of the Paddle as well:
+
+http://www.khanacademy.org/cs/beta-testing/1394986767
+
+This is not 100% perfect collision between a square and a round object, but for learning purposes it will suit us OK for now.
