@@ -1,6 +1,6 @@
 ##Getting Started
 
-Diese Seite gibt es auch auf Deutsch: https://github.com/musicalglass/AKA/wiki/Willkommen-zum-Programmieren!
+Diese Seite gibt es auch auf Deutsch: [https://github.com/musicalglass/AKA/wiki/Willkommen-zum-Programmieren!](https://github.com/musicalglass/AKA/wiki/Willkommen-zum-Programmieren!)
 
 **Welcome to Computer Science!**
 
