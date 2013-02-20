@@ -12,7 +12,7 @@ If you are new to computer programming at Khan Academy, Welcome :)
 
 Khan Academy currently teaches JavaScript and Python.
 
-Unless you are specifically interested in learning Python which is suited for server-side programming, it is recommended you start with the JavaScript tutorials which can be found here:
+Unless you are specifically interested in learning Python, it is recommended you start with the JavaScript tutorials which can be found here:
 [Khan Academy Computer Science - Processing-JS](https://github.com/musicalglass/AKA/wiki/Processing-JS) 
 
 These are of course compatible with the web based Khan Academy JavaScript editor which is part of the Khan Academy Computer Science dept. located here:
