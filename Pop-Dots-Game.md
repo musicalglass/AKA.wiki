@@ -85,3 +85,7 @@ OK, let's Save our New Program and call it "myProgramName Beta" or whatever. Whe
 Our next step will be to get our Ball to bounce off our Paddle. First you want to understand basic Collision Detection. Contemplate this Program for a moment:
 
 [Basics of Collision Detection](https://www.khanacademy.org/cs/basics-of-collision-detection/1165877075)
+
+OK, now that you got that, we're only going to need the Top and Sides. This is where our paddleLeft, PADDLE_TOP, and PADDLE_WIDTH variables that we made earlier come in handy:
+
+[Paddleball](http://www.khanacademy.org/cs/paddleball/1395186076)
