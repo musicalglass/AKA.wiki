@@ -100,6 +100,6 @@ OK now that we  have our Variable where we can see it, let's make it so instead 
 
 After a bit of testing we can see that if the Ball is underneath the Paddle, it will still rebound off the floor. We have to further refine the area which will affect our collision to the bottom of the Paddle as well:
 
-http://www.khanacademy.org/cs/beta-testing/1394986767
+[Beta Testing](http://www.khanacademy.org/cs/beta-testing/1394986767)
 
 This is not 100% perfect collision between a square and a round object, but for learning purposes it will suit us OK for now.
