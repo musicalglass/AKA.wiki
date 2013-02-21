@@ -133,3 +133,26 @@ Now after you let it miss 3 times, it should default to the Game Over segment of
 
 [Game Over (unfinished)](http://www.khanacademy.org/cs/game-over-unfinished/1397845291)
 
+There is a glitch if you try to Start Over. That is because the Number of Player Lives is still 0. Therefore it will keep defaulting back to the end. All we need to do is reinitialize the Variables again for the next round here:
+
+```
+if(keyCode === LEFT){
+        gameState = "Main";
+    }
+```
+
+by reinitializing the Player Lives:
+
+```
+if(keyCode === LEFT){
+    playerLives = 3;
+    gameState = "Main";
+}
+```
+
+[Game Over](http://www.khanacademy.org/cs/game-over/1397882255)
+
+Great! Now it goes back to the Main Screen. Only now we have another glitch. After replay, when we get to the Game Over Screen, it immediately jumps right back into play mode. To figure out what's up, we need to do a bit more debugging. Since the Game Over screen jumping to the Replay is triggered by the keyCode Variable, something must be wrong there, so let's print it to the screen by Copying and Pasting the bit of text that prints the Player Lives to the screen, offset the Y a bit and use that to print out our keyCode Variable and see what's up:
+
+http://www.khanacademy.org/cs/games-not-over-till-its-over/1398160587
+
