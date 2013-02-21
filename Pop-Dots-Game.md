@@ -168,3 +168,14 @@ Allright, let's start working on some enemies to destroy. Lot's of em!
 Let's use our Ball Program from earlier, make it a little bit bigger, and move it up to the approximate area where our enemies will lurk:
 
 [Building Enemies](http://www.khanacademy.org/cs/building-enemies/1398712041)
+
+We will declare an empty Array to store things to shoot at, like this: 
+
+```var skeets = []; ```
+
+Then we will "push" a JSON Object onto the Array, which can store more than one Variable. Also known as an Enumerator. In this case we will store the X & Y Position of our Enemy:
+
+```skeets.push({ // Add entry to Array
+        x: 200,
+        y: 100
+    });```
