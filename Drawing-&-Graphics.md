@@ -97,6 +97,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Robot](http://www.khanacademy.org/cs/robot/1356954120)
 
+[Spock](http://www.khanacademy.org/cs/spock/1390232414)
+
 [Darth Vader](https://www.khanacademy.org/cs/darth-vader/1394822343)
 
 [Hexaflexastar](https://www.khanacademy.org/cs/hexaflexastar/1199984198)
