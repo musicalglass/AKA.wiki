@@ -305,4 +305,39 @@ Now we'll create one more For Loop which will cycle through the Skeets List and 
 
 and lastly, we will put our Terminator code into it's own Function:
 
-[Terminated](http://www.khanacademy.org/cs/terminated/1399941585)
+[Terminated](http://www.khanacademy.org/cs/terminated/1399941585) 
+
+There is one more stray bit of code which is currently only being loaded once at startup, but will most certainly be needed again later if we want more levels: the part where we populate our Array with Skeets:
+
+```
+// Using a For Loop to populate the Array
+for(var i = 0; i < numObjects; i++) {
+    // Push a new Array Entry
+    skeets.push({ // Add entry to Array
+        x: random(10, 390),
+        y: random(10, 200),
+        color: color(random(255), random(255), random(255)),
+        collision: false
+    });
+}
+```
+
+So let's wrap that all up into a nice Function. Then right underneath, in this example, we will go ahead and call the Function one time:
+```
+var createSkeets = function(){
+    // Using a For Loop to populate the Array
+for(var i = 0; i < numObjects; i++) {
+    // Push a new Array Entry
+    skeets.push({ // Add entry to Array
+        x: random(10, 390),
+        y: random(10, 200),
+        color: color(random(255), random(255), random(255)),
+        collision: false
+    });
+}
+};
+createSkeets(); // Call the createSkeets Function one time at startup
+```
+
+
+OK, now that we have another Game Element worked out on the side, let's see about integrating it with the Main Game Beta. The usual drill. Start with the Variables, and take this opportunity to clean up and group any stray Variable Declarations, with one exception: We will leave the ```var gameState = "Intro";``` right at the top. Later, when you want to troubleshoot different levels you are working on, all you need to do is change the gameState to the current level and your Program will automatically boot into that level :) Then when you're ready to publish your game, set it back to ```"Intro"``` and it will default to the Splash Screen.
