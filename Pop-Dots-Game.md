@@ -244,5 +244,8 @@ for(var ob = 0; ob < skeets.length; ob++) {
 ```
 Here is an example:
 
-
 [Draw Random Enemies](http://www.khanacademy.org/cs/draw-random-enemies/1399379116)
+
+Now let's move all the code related to Drawing our Objects into a Function:
+
+[Draw Enemies Function](http://www.khanacademy.org/cs/draw-enemies-function/1399385135)
