@@ -114,4 +114,4 @@ Now like before we will copy over all of our Variables first. Then we will copy 
 
 [State Machine](http://www.khanacademy.org/cs/state-machine/1396836446)
 
-Now it's pretty straightforward. You should now have your running game code right beneath your Switch & Case Statements in the Draw Loop. We will simply Cut the Ball & Paddle Functions along with the Text line that prints the ~~~playerLives~~~ to the Screen and scroll up to the ~~~case "Main":~~~ Segment and Paste it right where it says ~~~text("Game Code Goes Here\n\nPr...etc.~~~
+Now it's pretty straightforward. You should now have your running game code right beneath your Switch & Case Statements in the Draw Loop. We will simply Cut the Ball & Paddle Functions along with the Text line that prints the `playerLives` to the Screen and scroll up to the `case "Main":` Segment and Paste it right where it says `text("Game Code Goes Here\n\nPr...etc.`
