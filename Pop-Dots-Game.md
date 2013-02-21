@@ -46,7 +46,7 @@ Now our Ball goes right off the Screen. Let's make it Reverse Direction when it 
 
 OK Great! Now our ball goes half way off screen before reversing direction. Fortunately we can use our BALL_SIZE Variable to make adjustments. We'll just subtract half the Ball Size.
 
-Also our screen is 400 Pixels Wide, however we start counting at 0 instead of 1, so technically that number should be 399. You could also just use *width*, which is a preset Variable that will tell you the screen width. This is useful if you are making JavaScript programs which can be scaled to the size of your browser. Since the Khan Program Window defaults to 400, we'll just pencil in the Absolute of 399.
+Also our screen is 400 Pixels Wide, however we start counting at 0 instead of 1, so technically that number should be 399. You could also just use `width`, which is a preset Variable that will tell you the screen width. This is useful if you are making JavaScript programs which can be scaled to the size of your browser. Since the Khan Program Window defaults to 400, we'll just pencil in the Absolute of 399.
 
 [To the Edge and Back](http://www.khanacademy.org/cs/to-the-edge-and-back/1387027583)
 
@@ -110,7 +110,7 @@ Next we will make it so when the Number of Lives = 0, it will advance the Progra
 
 Make your own Spin-Off or recreate your own Switch / Case example from scratch (recommended).
 
-Now like before we will copy over all of our Variables first. Then we will copy the entire Switch Statement along with all of the Case Statements inside, and Paste it right after the background() color in the Draw Loop:
+Now like before we will copy over all of our Variables first. Then we will copy the entire Switch Statement along with all of the Case Statements inside, and Paste it right after the `background()` color in the Draw Loop:
 
 [State Machine](http://www.khanacademy.org/cs/state-machine/1396836446)
 
