@@ -279,7 +279,7 @@ for(var i = 0; i < numObjects; i++) {
         x: random(10, 390),
         y: random(10, 200),
         color: color(random(255), random(255), random(255)),
-        collision: false
+        collision: false /** New entry for Collision **/
     });
 }
 ```
@@ -289,7 +289,7 @@ var updateSkeets = function(){
 for(var obj = 0; obj < skeets.length; obj++) {
 // Check distance from center and remove Array entry
     if( dist(skeets[obj].x, skeets[obj].y, mouseX, mouseY) < skeetSize / 2 ) {
-        skeets[obj].collision = true;
+        skeets[obj].collision = true; /** Mark it for Termination **/
     }
 }
 };
