@@ -3,7 +3,7 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 
 [Einen Punkt Machen](http://www.khanacademy.org/cs/einen-punkt-machen/1341016203)
 
-[Linie](https://www.khanacademy.org/cs/lines/1323398329)
+[Linien] (http://www.khanacademy.org/cs/linien/1398738188)
 
 [Rechteck](https://www.khanacademy.org/cs/rectangles/1323412508)
 
