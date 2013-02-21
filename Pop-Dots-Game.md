@@ -279,4 +279,4 @@ for(var obj = 0; obj < skeets.length; obj++) {
 ```
 OK, the offending enemy has been marked for Termination. Before we call in the Bladerunner, let's clean house a bit. We'll take all of the code we have made for updating our Skeet and put it into a Function:
 
-[Call in Bladerunner](http://www.khanacademy.org/cs/call-in-bladerunner/1399943214)
+[List of Who's been Naughty](http://www.khanacademy.org/cs/list-of-whos-been-naughty/1399849311)
