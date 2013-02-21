@@ -36,6 +36,14 @@ Yhoko Mazuya
 
 julijana.seketa
 
+The Amazing Spiderman (ÑïÑ‡€∏ÐÒ ƒr€ak)
+
+Virus
+
+Logan Moore
+
+Christie
+
 ### $ - Challenge - $
 
 The Team KA++ Challenge right now is to create a game from scratch. The best one will win.<br>
