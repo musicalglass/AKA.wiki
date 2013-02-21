@@ -159,3 +159,8 @@ http://www.khanacademy.org/cs/games-not-over-till-its-over/1398160587
 Ah hah! What we see is that the value of the keyCode remains in effect as we are going into the Main level and still holding down the Arrow Key. We could do a hack fix for just that. Or to remedy any future problems from other keys, we can simply go all the way to the bottom of the Draw Loop and after all is said and done, reinitialize the keyCode to 0.
 
 [The Worst is Over (hopefully)](http://www.khanacademy.org/cs/the-worst-is-over-hopefully/1398222610)
+
+Normally in a Breakout Game you would be Breaking Blocks. Just for variety, since we have already learned basic Rectangular Collision Detection, we will try to make it so you destroy circles. To get the distance between two points is pretty simple using ```dist(point1X,point2Y, point2X,point2Y)```. That will tell us the distance between the Center of each Circle, to determine if the edges are touching we simply need to add half the width of the 2 Circles. Relect on this for a brief interlude:
+
+http://www.khanacademy.org/cs/collision-between-2-circles/1398584122
+
