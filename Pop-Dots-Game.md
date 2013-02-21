@@ -246,6 +246,14 @@ Here is an example:
 
 [Draw Random Enemies](http://www.khanacademy.org/cs/draw-random-enemies/1399379116)
 
-Now let's move all the code related to Drawing our Objects into a Function:
+Now let's move all the code related to Drawing our Objects into a Function. While we're at it, let's change the Size of our Skeet from the penciled in Absolute Value of 30. First we'll add a new Variable at the top:
+```
+var skeetSize = 30;
+```
+then down in the drawSkeets Function, we will replace the Numerical Values:
+```
+ellipse(skeets[ob].x, skeets[ob].y, skeetSize, skeetSize);
+```
+
 
 [Draw Enemies Function](http://www.khanacademy.org/cs/draw-enemies-function/1399385135)
