@@ -351,7 +351,7 @@ if(mouseIsPressed){
 ```
 That way the Array won't be populated until needed. Since they won't be drawn to the screen until we tell them to, it doesn't matter a whole lot. I would just as soon preload them at game startup and make the createSkeet(); Function call just before the Draw Loop begins:
 
-OK, so all we need to do now is add the calls to our Skeet Functions
+OK, so all we need to do now is add the calls to our Skeet Functions inside the ```case "Main": ``` Statement:
 ```
 /** Call Skeet Functions */
 updateSkeets();
