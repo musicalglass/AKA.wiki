@@ -260,3 +260,23 @@ ellipse(skeets[ob].x, skeets[ob].y, skeetSize, skeetSize);
 Looks like enemies are amassing all around! Better devote a little R & D toward a secret weapon to annihilate our foes. We will use another For Loop to infiltrate their hideout and eliminate the varmints using ```splice(arrayNumber, Quantity)``` . For testing purposes, we will check for Mouse Collision using ```dist()``` as before. The skeetSize Variable we made earlier comes in handy for that:
 
 [Vanquish Thine Enemies](http://www.khanacademy.org/cs/vanquish-thine-enemies/1399542018)
+
+This is a down & dirty quickie way to get it working for testing purposes, but can lead to problems in gameplay resulting from Objects that are trying to be interacted with or Drawn after they have already been deleted from the Array. Very messy problem to deal with. You can play with it a bit and you may see some unexpected effects or get an error message.
+Basically, instead of having a Sprite which is trying to delete itself, one solution is to have a separate Garbage Collector Function. After all other Functions have had their moment of fame, Agent Smith comes and does the clean up work. 
+
+In this case we will create a new Array which will be our Blade Runner's list of Skeets to Terminate:
+```
+var terminate = [];
+```
+and instead of Splicing it directly, we will simply add the Skeet's Array Index Number to the Terminator's To Do List:
+```
+for(var obj = 0; obj < skeets.length; obj++) {
+// Check distance from center and remove Array entry
+    if( dist(skeets[obj].x, skeets[obj].y, mouseX, mouseY) < skeetSize / 2 ) {
+        terminate.push(obj);
+    }
+}
+```
+OK, the offending enemy has been marked for Termination. Before we call in the Bladerunner, let's clean house a bit. We'll take all of the code we have made for updating our Skeet and put it into a Function:
+
+[Call in Bladerunner](http://www.khanacademy.org/cs/call-in-bladerunner/1399943214)
