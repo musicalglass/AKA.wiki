@@ -179,3 +179,11 @@ skeets.push({ // Add entry to Array
         y: 100
     });
 ```
+
+We know that the first Array entry is at 0. We can access the X & Y Values stored in the Array and use them to position our ellipse:
+
+```
+ellipse(skeets[0].x, skeets[0].y, 30, 30);
+```
+
+[An Array We Go](http://www.khanacademy.org/cs/an-array-we-go/1398500852)
