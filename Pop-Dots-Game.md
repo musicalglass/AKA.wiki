@@ -149,4 +149,4 @@ if(keyCode === LEFT){
     }
 `
 
-http://www.khanacademy.org/cs/game-over/1397882255
+[Game Over](http://www.khanacademy.org/cs/game-over/1397882255)
