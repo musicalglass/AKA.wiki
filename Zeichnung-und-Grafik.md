@@ -5,7 +5,7 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 
 [Linien] (http://www.khanacademy.org/cs/linien/1398738188)
 
-[Rechteck](https://www.khanacademy.org/cs/rectangles/1323412508)
+[Vierecke](http://www.khanacademy.org/cs/vierecke/1398523814)
 
 [Ellipse](http://www.khanacademy.org/cs/ellipses/1370028439)
 
