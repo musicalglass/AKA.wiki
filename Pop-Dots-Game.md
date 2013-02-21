@@ -219,3 +219,30 @@ fill(skeets[0].color);
 ```
 Now when you Restart the Program the Skeet should have Random Colors ☺
 
+To add multiple Skeets to our Array, we'll use a For Loop
+```
+var numObjects = 4; // Number of Skeets to add
+
+// Using a For Loop to populate the Array
+for(var i = 0; i < numObjects; i++) {
+    // Push a new Array Entry
+    skeets.push({ // Add entry to Array
+        x: random(10, 390),
+        y: random(10, 390),
+        c: color(random(255), random(255), random(255))
+    });
+}
+```
+Now we have 4 Objects stored in our Array, but we are still only printing one to the screen. We will use another For Loop to cycle through the Array and Draw each to the Screen:
+
+```
+for(var ob = 0; ob < skeets.length; ob++) {
+    fill(skeets[ob].color);
+    // Draw Circles at coordinates in Array
+    ellipse(skeets[ob].x, skeets[ob].y, 30, 30);
+}
+```
+Here is an example:
+
+
+[Draw Random Enemies](http://www.khanacademy.org/cs/draw-random-enemies/1399379116)
