@@ -255,5 +255,8 @@ then down in the drawSkeets Function, we will replace the Numerical Values:
 ellipse(skeets[ob].x, skeets[ob].y, skeetSize, skeetSize);
 ```
 
-
 [Draw Enemies Function](http://www.khanacademy.org/cs/draw-enemies-function/1399385135)
+
+Looks like enemies are amassing all around! Better devote a little R & D toward a secret weapon to annihilate our foes. We will use another For Loop to infiltrate their hideout and eliminate the varmints using ```splice(arrayNumber, Quantity)``` . For testing purposes, we will check for Mouse Collision using ```dist()``` as before. The skeetSize Variable we made earlier comes in handy for that:
+
+[Vanquish Thine Enemies](http://www.khanacademy.org/cs/vanquish-thine-enemies/1399542018)
