@@ -133,21 +133,3 @@ Now after you let it miss 3 times, it should default to the Game Over segment of
 
 [Game Over (unfinished)](http://www.khanacademy.org/cs/game-over-unfinished/1397845291)
 
-There is a glitch if you try to Start Over. That is because the Number of Player Lives is still 0. Therefore it will keep defaulting back to the end. All we need to do is reinitialize the Variables again for the next round here:
-
-```
-if(keyCode === LEFT){
-        gameState = "Main";
-    }
-```
-
-by reinitializing the Player Lives:
-
-```
-if(keyCode === LEFT){
-    playerLives = 3;
-    gameState = "Main";
-}
-```
-
-[Game Over](http://www.khanacademy.org/cs/game-over/1397882255)
