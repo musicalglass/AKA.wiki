@@ -145,8 +145,11 @@ by reinitializing the Player Lives:
 
 `
 if(keyCode === LEFT){
+
         playerLives = 3;
+
         gameState = "Main";
+
     }
 `
 
