@@ -250,7 +250,7 @@ Observe that I use different Variable names in the next For Loop to avoid confli
 
 [Draw Random Enemies](http://www.khanacademy.org/cs/draw-random-enemies/1399379116)
 
-Now let's move all the code related to Drawing our Objects into a Function. While we're at it, let's change the Size of our Skeet from the penciled in Absolute Value of 30. First we'll add a new Variable at the top:
+Now let's move all the code related to Drawing our Objects into a Function. While we're at it, let's change the Size of our Skeet Sprite from the penciled in Absolute Value of 30. First we'll add a new Variable at the top:
 ```
 var skeetSize = 30;
 ```
@@ -268,19 +268,33 @@ Looks like enemies are amassing all around! Better devote a little R & D toward 
 This is a down & dirty quickie way to get it working for testing purposes, but can lead to problems in gameplay resulting from Objects that are trying to be interacted with or Drawn after they have already been deleted from the Array. Very messy problem to deal with. You can play with it a bit and you may see some unexpected effects or get an error message.
 Basically, instead of having a Sprite which is trying to delete itself, one solution is to have a separate Garbage Collector Function. After all other Functions have had their moment of fame, Agent Smith comes and does the clean up work. 
 
-In this case we will create a new Array which will be our Blade Runner's list of Skeets to Terminate:
+In this case, instead of deleting the Sprite directly, we will put out a Hit List on it, and let the Terminator come in later and do the dirty work.
+
+To begin, we will add a new Parameter to the JSON Object in the Array for Collision:
 ```
-var terminate = [];
+// Using a For Loop to populate the Array
+for(var i = 0; i < numObjects; i++) {
+    // Push a new Array Entry
+    skeets.push({ // Add entry to Array
+        x: random(10, 390),
+        y: random(10, 200),
+        color: color(random(255), random(255), random(255)),
+        collision: false
+    });
+}
 ```
-and instead of Splicing it directly, we will simply add the Skeet's Array Index Number to the Terminator's To Do List:
+Now in the Update Function, if a Collision is detected, we will mark it in the Sprite's Parameters
 ```
+var updateSkeets = function(){
 for(var obj = 0; obj < skeets.length; obj++) {
 // Check distance from center and remove Array entry
     if( dist(skeets[obj].x, skeets[obj].y, mouseX, mouseY) < skeetSize / 2 ) {
-        terminate.push(obj);
+        skeets[obj].collision = true;
     }
 }
+};
 ```
+
 OK, the offending enemy has been marked for Termination. Before we call in the Bladerunner, let's clean house a bit. We'll take all of the code we have made for updating our Skeet and put it into a Function:
 
 [List of Who's been Naughty](http://www.khanacademy.org/cs/list-of-whos-been-naughty/1399849311)
