@@ -16,6 +16,10 @@ We'll change our Paddle Width and constrain it's Y Position to the lower part of
 
 [Get the Paddle](http://www.khanacademy.org/cs/get-the-paddle/1386015688)
 
+OK, let's send in Agent Smith:
+
+
+
 Observe how the Paddle is Positioned so it's Left side follows the Mouse. Let's make it so the Mouse Position is adjusted to the Paddle's Center:
 
 [Center Paddle to Mouse](http://www.khanacademy.org/cs/center-paddle-to-mouse/1386910503)
@@ -280,3 +284,11 @@ for(var obj = 0; obj < skeets.length; obj++) {
 OK, the offending enemy has been marked for Termination. Before we call in the Bladerunner, let's clean house a bit. We'll take all of the code we have made for updating our Skeet and put it into a Function:
 
 [List of Who's been Naughty](http://www.khanacademy.org/cs/list-of-whos-been-naughty/1399849311)
+
+Now we'll create one more For Loop which will cycle through the Terminator List and Splice any Array entries from the Skeet Array:
+
+[Agent Smith (Garbage Colllection)](http://www.khanacademy.org/cs/agent-smith-garbage-collection/1400012085)
+
+and lastly, we will put our Terminator code into it's own Function:
+
+[Terminated](http://www.khanacademy.org/cs/terminated/1399941585)
