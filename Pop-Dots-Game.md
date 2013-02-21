@@ -160,7 +160,7 @@ Ah hah! What we see is that the value of the keyCode remains in effect as we are
 
 [The Worst is Over (hopefully)](http://www.khanacademy.org/cs/the-worst-is-over-hopefully/1398222610)
 
-Normally in a Breakout Game you would be Breaking Blocks. Just for variety, since we have already learned basic Rectangular Collision Detection, we will try to make it so you destroy circles. To get the distance between two points is pretty simple using ```dist(point1X,point2Y, point2X,point2Y)```. That will tell us the distance between the Center of each Circle, to determine if the edges are touching we simply need to add half the width of the 2 Circles. Relect on this for a brief interlude:
+Normally in a Breakout Game you would be Breaking Blocks. Just for variety, since we have already learned basic Rectangular Collision Detection, we will try to make it so you destroy circles. To get the distance between two points is pretty simple using ```dist(point1X,point1Y point2X,point2Y)```. That will tell us the distance between the Center of each Circle, to determine if the edges are touching we simply need to add half the width of the 2 Circles. Relect on this for a brief interlude:
 
 http://www.khanacademy.org/cs/collision-between-2-circles/1398584122
 
