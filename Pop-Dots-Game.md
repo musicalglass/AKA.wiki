@@ -196,3 +196,26 @@ skeets.push({ // Add entry to Array
         y: random(10,200)
     });
 ```
+Now when you hit the Restart Button, the Skeet should initialize to a different Random Position each time.
+
+We'll also add some Random Color values from 0 - 255:
+
+```
+skeets.push({ // Add entry to Array
+        x: random(10,390),
+        y: random(10,200),
+        c: color(random(255), random(255), random(255))
+    });
+```
+Then we will access the color value stored in the Array and apply it to the fill() color:
+```
+draw = function(){  // Begin Draw Loop
+background(0); // Clear the screen Black
+
+fill(skeets[0].color);
+    ellipse(skeets[0].x, skeets[0].y, 30, 30);
+
+}; // End Draw Loop
+```
+Now when you Restart the Program the Skeet should have Random Colors ☺
+
