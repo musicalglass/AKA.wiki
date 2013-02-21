@@ -187,3 +187,12 @@ ellipse(skeets[0].x, skeets[0].y, 30, 30);
 ```
 
 [An Array We Go](http://www.khanacademy.org/cs/an-array-we-go/1398500852)
+
+Instead of Absolute X & Y Numerical Values, let's assign some random numbers for now. Keeping them within the area around the top half of the screen:
+
+```
+skeets.push({ // Add entry to Array
+        x: random(10,390),
+        y: random(10,200)
+    });
+```
