@@ -156,3 +156,6 @@ Great! Now it goes back to the Main Screen. Only now we have another glitch. Aft
 
 http://www.khanacademy.org/cs/games-not-over-till-its-over/1398160587
 
+Ah hah! What we see is that the value of the keyCode remains in effect as we are going into the Main level and still holding down the Arrow Key. We could do a hack fix for just that. Or to remedy any future problems from other keys, we can simply go all the way to the bottom of the Draw Loop and after all is said and done, reinitialize the keyCode to 0.
+
+[The Worst is Over (hopefully)](http://www.khanacademy.org/cs/the-worst-is-over-hopefully/1398222610)
