@@ -130,17 +130,23 @@ if(playerLives === 0){ // If the 1 Key is pressed...
 `
 
 Now after you let it miss 3 times, it should default to the Game Over segment of your Switch / default: Case Statement:
+
 [Game Over (unfinished)](http://www.khanacademy.org/cs/game-over-unfinished/1397845291)
+
 There is a glitch if you try to Start Over. That is because the Number of Player Lives is still 0. Therefore it will keep defaulting back to the end. All we need to do is reinitialize the Variables again for the next round here:
+
 `
 if(keyCode === LEFT){
         gameState = "Main";
     }
 `
-by adding reinitializing the Playet Lives:
+
+by adding reinitializing the Player Lives:
+
 `
 if(keyCode === LEFT){
         gameState = "Main";
     }
 `
+
 http://www.khanacademy.org/cs/game-over/1397882255
