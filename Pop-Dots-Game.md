@@ -349,7 +349,7 @@ if(mouseIsPressed){
         gameState = "Main";
     }
 ```
-That way the Array won't be populated until needed. Since they won't be drawn to the screen until we tell them to, it doesn't matter a whole lot. I would just as soon preload them at game startup and make the createSkeet(); Function call just before the Draw Loop begins:
+That way the Array won't be populated until needed. Since they won't be drawn to the screen until we tell them to, it doesn't matter a whole lot:
 
 OK, so all we need to do now is add the calls to our Skeet Functions inside the ```case "Main": ``` Statement:
 ```
@@ -360,3 +360,20 @@ drawSkeets();
 and unless one of us has left something out somewhere, we should have a semi-functioning Game:
 
 [Trample Mine Enemies](http://www.khanacademy.org/cs/trample-mine-enemies/1400502877)
+
+Next I would like to increase the Number of Enemies on each Level. So just for demo, we'll start out with only 1 Skeet on the "Main" level and then we'll add more on the following Levels.
+
+First we'll change the default number of Objects from 4 to 1 at the top of our code: ```var numObjects = 1;``
+
+We have to make it so each time a Skeet is deleted, it updates the count. We can let Agent Smith tally that up for us when he makes alterations;
+```
+var agentSmith = function(){
+// Cycle through Array and check the list 
+    for(var u = 0; u < skeets.length; u++) {
+        if(skeets[u].collision){ // If it bears the Mark
+            skeets.splice(u,1); // Terminate
+            numObjects -= 1; // Call it in to the home office
+        } 
+    }
+};
+```
