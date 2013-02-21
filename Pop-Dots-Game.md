@@ -289,7 +289,8 @@ var updateSkeets = function(){
 for(var obj = 0; obj < skeets.length; obj++) {
 // Check distance from center and remove Array entry
     if( dist(skeets[obj].x, skeets[obj].y, mouseX, mouseY) < skeetSize / 2 ) {
-        skeets[obj].collision = true; /** Mark it for Termination **/
+
+        skeets[obj].collision = true; 
     }
 }
 };
