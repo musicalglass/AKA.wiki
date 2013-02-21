@@ -299,7 +299,7 @@ OK, the offending enemy has been marked for Termination. Before we call in the B
 
 [List of Who's been Naughty](http://www.khanacademy.org/cs/list-of-whos-been-naughty/1399849311)
 
-Now we'll create one more For Loop which will cycle through the Terminator List and Splice any Array entries from the Skeet Array:
+Now we'll create one more For Loop which will cycle through the Skeets List and Splice any Array entries that have been marked for Termination:
 
 [Agent Smith (Garbage Colllection)](http://www.khanacademy.org/cs/agent-smith-garbage-collection/1400012085)
 
