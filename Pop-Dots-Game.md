@@ -338,6 +338,25 @@ for(var i = 0; i < numObjects; i++) {
 };
 createSkeets(); // Call the createSkeets Function one time at startup
 ```
-
+Hit the reload Button and hopefully you should have a functioning module :)
 
 OK, now that we have another Game Element worked out on the side, let's see about integrating it with the Main Game Beta. The usual drill. Start with the Variables, and take this opportunity to clean up and group any stray Variable Declarations, with one exception: We will leave the ```var gameState = "Intro";``` right at the top. Later, when you want to troubleshoot different levels you are working on, all you need to do is change the gameState to the current level and your Program will automatically boot into that level :) Then when you're ready to publish your game, set it back to ```"Intro"``` and it will default to the Splash Screen.
+
+Next copy over all your Functions. You could move the ```createSkeets();``` function call into the Button on your Intro page if you like:
+```
+if(mouseIsPressed){
+        createSkeets();
+        gameState = "Main";
+    }
+```
+That way the Array won't be populated until needed. Since they won't be drawn to the screen until we tell them to, it doesn't matter a whole lot. I would just as soon preload them at game startup and make the createSkeet(); Function call just before the Draw Loop begins:
+
+OK, so all we need to do now is add the calls to our Skeet Functions
+```
+/** Call Skeet Functions */
+updateSkeets();
+drawSkeets();
+```
+and unless one of us has left something out somewhere, we should have a semi-functioning Game:
+
+[Trample Mine Enemies](http://www.khanacademy.org/cs/trample-mine-enemies/1400502877)
