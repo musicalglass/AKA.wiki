@@ -1,7 +1,7 @@
 Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 [Mauskoordinaten anzeigen](https://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732)
 
-[Einen Punk Machen](http://www.khanacademy.org/cs/einen-punkt-machen/1341016203)
+[Einen Punkt Machen](http://www.khanacademy.org/cs/einen-punkt-machen/1341016203)
 
 [Linie](https://www.khanacademy.org/cs/lines/1323398329)
 
