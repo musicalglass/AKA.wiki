@@ -242,7 +242,7 @@ for(var ob = 0; ob < skeets.length; ob++) {
     ellipse(skeets[ob].x, skeets[ob].y, 30, 30);
 }
 ```
-Here is an example:
+Observe that I use different Variable names in the next For Loop to avoid conflicts. Once the For Loop Variable has been created it is still accessible as a Public Variable. Which could also be used to intentionally affect the parameters of a second For Loop for various purposes.
 
 [Draw Random Enemies](http://www.khanacademy.org/cs/draw-random-enemies/1399379116)
 
