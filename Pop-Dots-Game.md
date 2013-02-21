@@ -165,6 +165,6 @@ Normally in a Breakout Game you would be Breaking Blocks. Just for variety, sinc
 http://www.khanacademy.org/cs/collision-between-2-circles/1398584122
 
 Allright, let's start working on some enemies to destroy. Lot's of em!
-Let's use our Ball Program from earlier, make it a bit bigger, and move it up to the approximate area where your enemies will lurk:
+Let's use our Ball Program from earlier, make it a little bit bigger, and move it up to the approximate area where our enemies will lurk:
 
 [Building Enemies](http://www.khanacademy.org/cs/building-enemies/1398712041)
