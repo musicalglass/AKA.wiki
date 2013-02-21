@@ -287,9 +287,9 @@ Now in the Update Function, if a Collision is detected, we will mark it in the S
 ```
 var updateSkeets = function(){
 for(var obj = 0; obj < skeets.length; obj++) {
-// Check distance from center and remove Array entry
+// Check distance from center and Mark Array entry
     if( dist(skeets[obj].x, skeets[obj].y, mouseX, mouseY) < skeetSize / 2 ) {
-
+        /** Mark it for Termination **/
         skeets[obj].collision = true; 
     }
 }
