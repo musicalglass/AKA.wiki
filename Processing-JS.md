@@ -299,6 +299,10 @@ http://www.khanacademy.org/cs/grapher/1293283565
 Spring - 
 http://www.khanacademy.org/cs/spring/1110413475
 
+
+Pi Approximation Lower Convergence - 
+https://www.khanacademy.org/cs/pi-approximation-lower-convergence/1351929829
+
 <h2>Animation</h2>
 
 <p>Forward Kinematics - 
