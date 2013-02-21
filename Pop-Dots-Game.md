@@ -145,11 +145,9 @@ by reinitializing the Player Lives:
 
 `
 if(keyCode === LEFT){
-        playerLives = 3;
-
-        gameState = "Main";
-
-    }
+    playerLives = 3;
+    gameState = "Main";
+}
 `
 
 [Game Over](http://www.khanacademy.org/cs/game-over/1397882255)
