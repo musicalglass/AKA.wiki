@@ -141,10 +141,11 @@ if(keyCode === LEFT){
     }
 `
 
-by adding reinitializing the Player Lives:
+by reinitializing the Player Lives:
 
 `
 if(keyCode === LEFT){
+        playerLives = 3;
         gameState = "Main";
     }
 `
