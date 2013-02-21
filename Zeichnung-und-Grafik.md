@@ -1,5 +1,5 @@
 Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
-[Mauskoordinaten anzeigen](https://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732)
+[Mauskoordinaten anzeigen](http://www.khanacademy.org/cs/mauskoordinaten-anzeigen/1398650580)
 
 [Einen Punkt Machen](http://www.khanacademy.org/cs/einen-punkt-machen/1341016203)
 
