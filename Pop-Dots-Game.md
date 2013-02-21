@@ -175,9 +175,7 @@ We will declare an empty Array to store things to shoot at, like this:
 
 Then we will "push" a JSON Object onto the Array, which can store more than one Variable. Also known as an Enumerator. In this case we will store the X & Y Position of our Enemy:
 
-```
-skeets.push({ // Add entry to Array
+```skeets.push({ // Add entry to Array
         x: 200,
         y: 100
-    });
-```
+    });```
