@@ -1,3 +1,5 @@
+_Einige Links auf dieser Seite fuehren noch zu englisch kommentierten Programmen. Bitte Geduld, wir sind noch dabei die Programme zu uebersetzen. _
+
 Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 [Mauskoordinaten anzeigen](http://www.khanacademy.org/cs/mauskoordinaten-anzeigen/1398650580)
 
