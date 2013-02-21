@@ -117,17 +117,17 @@ Now like before we will copy over all of our Variables first. Then we will copy 
 Now it's pretty straightforward. You should now have your running game code right beneath your Switch & Case Statements in the Draw Loop. We will simply Cut the Ball & Paddle Functions along with the Text line that prints the `playerLives` to the Screen and scroll up to the `case "Main":` Segment and Paste it right where it says `text("Game Code Goes Here\n\nPr...etc.`
 
 Then we will change the part that says:
-`
+```
 if(keyCode === 49){ // If the 1 Key is pressed...
         gameState = 1;// Now you know the rules. Begin Level 1
     }
-`
+```
 to this:
-`
+```
 if(playerLives === 0){ // If the 1 Key is pressed...
         gameState = false; // This will default to the Game Over Screen
     }
-`
+```
 
 Now after you let it miss 3 times, it should default to the Game Over segment of your Switch / default: Case Statement:
 
@@ -135,19 +135,19 @@ Now after you let it miss 3 times, it should default to the Game Over segment of
 
 There is a glitch if you try to Start Over. That is because the Number of Player Lives is still 0. Therefore it will keep defaulting back to the end. All we need to do is reinitialize the Variables again for the next round here:
 
-`
+```
 if(keyCode === LEFT){
         gameState = "Main";
     }
-`
+```
 
 by reinitializing the Player Lives:
 
-`
+```
 if(keyCode === LEFT){
     playerLives = 3;
     gameState = "Main";
 }
-`
+```
 
 [Game Over](http://www.khanacademy.org/cs/game-over/1397882255)
