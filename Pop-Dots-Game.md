@@ -407,3 +407,37 @@ var agentSmith = function(){
     }
 };
 ```
+Now we will Cut all the reusable code out of the ```case "Main": ``` Statement and put it into it's own Function:
+```
+var updateGame = function(){
+    /** Call Skeet Functions */
+    updateSkeets();
+    drawSkeets();
+    // Call Ball Functions 
+    updateBall();
+    drawBall();
+    // Call Paddle Functions 
+    updatePaddle();
+    drawPaddle();
+
+    // Print the Score Variable  to the screen 
+    text(playerScore, 40, 20);
+};
+```
+Now we can go back to our "Main" Statement and call the Function there as well as on any other Levels that use the basic Gameplay. We can also delete any color info which was used to tell one level from another in the demo. Also our Ball and Paddle are being affected by the last color fill used by one of the Sleets. No problem. We'll just go into the Draw Paddle and Draw Ball Functions and add custom Color.
+```
+// Create the Draw Ball Function 
+var drawBall = function(){
+fill(127, 80, 255);
+ellipse(ballPositionX, ballPositionY, BALL_SIZE, BALL_SIZE);
+};
+```
+
+```
+var drawPaddle = function(){
+fill(127, 0, 255);
+    rect(paddleLeft, PADDLE_TOP, PADDLE_WIDTH, PADDLE_HEIGHT);
+};
+```
+
+
