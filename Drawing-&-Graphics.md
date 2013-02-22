@@ -97,7 +97,9 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Bezier Smile](https://www.khanacademy.org/cs/bezier-smile/1204918778)
 
-[Robot](http://www.khanacademy.org/cs/robot/1356954120)
+[Robot](http://www.khanacademy.org/cs/robot/1390721618)
+
+[Me Portal Heart For You](http://www.khanacademy.org/cs/me-portal-heart-for-you/1396958831)
 
 [Spock](http://www.khanacademy.org/cs/spock/1390232414)
 
