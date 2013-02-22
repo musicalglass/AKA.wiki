@@ -377,3 +377,33 @@ var agentSmith = function(){
     }
 };
 ```
+Then we'll make it so if you destroy all the enemies, it will advance you to the next Level and give you more things to shoot at:
+```
+if(numObjects === 0){
+        gameState = 1;
+        numObjects = 2;
+    }
+    if(playerLives === 0){ 
+        gameState = false;
+    }
+```
+
+Now looking ahead I can see that there are a whole bunch of function calls and assorted code that will be used on all the levels. Rather than having to copy and paste all of that into each new Case Statement for each new level, I will gather all of it up into one single Function which can be called one time on each level that executes all of the necessary code. To begin with, we are no longer going to nee to display the number of lives on screen. We will however want to maybe display the Score. So at the top, let's declare a new Variable for the Score:
+```
+var playerScore = 0;
+```
+Now inside the ```case "Main":``` Statement we will replace ```text(playerLives, 40, 20);``` with ``` text("Player Score: " + playerScore, 40, 20); ```
+This will display some Text, followed by the printout of the Variable ```playerScore```. Right below that, we no longer need the text line that prints the keyCode to the screen, so we can delete that.
+Then we'll head over to Agent Smith and see to it that every time he does his job there's a bonus in it for us:
+```
+var agentSmith = function(){
+// Cycle through Array and check the list 
+    for(var u = 0; u < skeets.length; u++) {
+        if(skeets[u].collision){ // If it bears the Mark
+            skeets.splice(u,1); // Terminate
+            playerScore += 1;
+            numObjects -= 1; // Call it in to the home office
+        } 
+    }
+};
+```
