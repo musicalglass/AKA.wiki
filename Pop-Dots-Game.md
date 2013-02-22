@@ -439,5 +439,21 @@ fill(127, 0, 255);
     rect(paddleLeft, PADDLE_TOP, PADDLE_WIDTH, PADDLE_HEIGHT);
 };
 ```
+When we get to the Game Over screen and hit the Replay Key, we want to set our number of Skeets back to the starting default. In this case 1.
+```
+default:
+if(keyCode === 37){
+    playerLives = 3;
+    numObjects = 1;
+    gameState = "Main";
+    }
+    fill(255, 0, 0); // Red 
+    text("Game Over\n\nPress the Left Arrow Key\nto start over", 90, 103);
+break;
+```
 
+And if all went well, we should have a very rudimentary starter Game, and hopefully by now I have armed you with enough experience where you can customize it to your taste :)
 
+[The Name of the Game](http://www.khanacademy.org/cs/the-name-of-the-game/1401175578)
+
+If you have any questions or if I have overlooked anything in my descriptions, let me know. DillingerLee
