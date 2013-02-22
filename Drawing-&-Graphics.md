@@ -53,6 +53,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [For Loop Lines](https://www.khanacademy.org/cs/for-loop-lines/1332528321)
 
+[HSB](http://www.khanacademy.org/cs/hsb/1249161617)
+
 [HSB For Loop](https://www.khanacademy.org/cs/hsb-for-loop/1314178115)
 
 [Ring of Sin & Cos](https://www.khanacademy.org/cs/ring-of-sin-cos/1255792809)
