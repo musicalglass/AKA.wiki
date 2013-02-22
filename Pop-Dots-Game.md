@@ -399,10 +399,10 @@ Then we'll head over to Agent Smith and see to it that every time he does his jo
 var agentSmith = function(){
 // Cycle through Array and check the list 
     for(var u = 0; u < skeets.length; u++) {
-        if(skeets[u].collision){ // If it bears the Mark
+        if(skeets[u].collision){ 
             skeets.splice(u,1); // Terminate
-            playerScore += 1;
-            numObjects -= 1; // Call it in to the home office
+            playerScore += 1; // Add 1 to the score
+            numObjects -= 1; 
         } 
     }
 };
