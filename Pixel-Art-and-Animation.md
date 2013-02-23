@@ -22,6 +22,12 @@
 
 [Minecraft Squirtle](http://www.khanacademy.org/cs/minecraft-squirtle/1383625442)
 
+[Painting 1 - Zion and Yael on Robots](http://www.khanacademy.org/cs/painting-1-zion-and-yael-on-robots/1376043748)
+
+[Painting 2 - Need A Lift?](http://www.khanacademy.org/cs/painting-2-need-a-lift/1376342896)
+
+[EZY 1](http://www.khanacademy.org/cs/ezy-1/1377247658)
+
 ### Rectography
 
 These are images generated from Pictures using a Python script written by Peter Collingridge. 
