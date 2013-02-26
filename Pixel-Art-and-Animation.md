@@ -20,8 +20,6 @@
 
 ### Pixel Art
 
-[Grumpy Cat](https://www.khanacademy.org/cs/grumpy-cat/1411039320)
-
 [Minecraft Squirtle](http://www.khanacademy.org/cs/minecraft-squirtle/1383625442)
 
 [Painting 1 - Zion and Yael on Robots](http://www.khanacademy.org/cs/painting-1-zion-and-yael-on-robots/1376043748)
@@ -38,6 +36,10 @@ An explanation can be found at [Peter Collingridge's Website](http://www.peterco
 
 [Mona Lisa](http://www.khanacademy.org/cs/mona-lisa/1153732313)
 
+[Grumpy Cat](https://www.khanacademy.org/cs/grumpy-cat/1411039320)
+
+[Star Wars Luke Skywalker](https://www.khanacademy.org/cs/star-wars-luke-skywalker/1407619110)
+
 [Char](http://www.khanacademy.org/cs/char/1383628109)
 
 [龙](https://www.khanacademy.org/cs/program/1387590054)
@@ -45,6 +47,8 @@ An explanation can be found at [Peter Collingridge's Website](http://www.peterco
 [昌](http://www.khanacademy.org/cs/program/1387600057)
 
 [Sunset](https://www.khanacademy.org/cs/sunset/1386594959)
+
+[Eye See You](https://www.khanacademy.org/cs/eye-see-you/1410658630)
 
 [George Washington](https://www.khanacademy.org/cs/george-washington/1389359708)
 
