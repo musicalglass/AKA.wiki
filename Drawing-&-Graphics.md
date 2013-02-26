@@ -105,6 +105,10 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Darth Vader](https://www.khanacademy.org/cs/darth-vader/1394822343)
 
+[Mamae is the Best](https://www.khanacademy.org/cs/mamae-is-the-best/1413550557)
+
+[Yael the Cute](http://www.khanacademy.org/cs/yael-the-cute/1413764745)
+
 [Hexaflexastar](https://www.khanacademy.org/cs/hexaflexastar/1199984198)
 
 [Hexaflexablades](https://www.khanacademy.org/cs/hexaflexablades/1200127198)
