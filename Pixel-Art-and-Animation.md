@@ -20,6 +20,8 @@
 
 ### Pixel Art
 
+[Grumpy Cat](https://www.khanacademy.org/cs/grumpy-cat/1411039320)
+
 [Minecraft Squirtle](http://www.khanacademy.org/cs/minecraft-squirtle/1383625442)
 
 [Painting 1 - Zion and Yael on Robots](http://www.khanacademy.org/cs/painting-1-zion-and-yael-on-robots/1376043748)
