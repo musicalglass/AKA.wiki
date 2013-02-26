@@ -11,3 +11,5 @@
 [Bouncing Off the Walls](http://www.khanacademy.org/cs/bouncing-off-the-walls/1411626793)
 
 [Functions](http://www.khanacademy.org/cs/functions/1412010081)
+
+[Rotation](http://www.khanacademy.org/cs/rotation/1412312716)
