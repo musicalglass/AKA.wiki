@@ -5,3 +5,9 @@
 [See Dot Move](http://www.khanacademy.org/cs/see-dot-move/1406093326)
 
 [Endless Screen (Asteroids Style)](http://www.khanacademy.org/cs/endless-screen-asteroids-style/1138290151)
+
+[See Dot Rebound](https://www.khanacademy.org/cs/see-dot-rebound/1406353478)
+
+[Bouncing Off the Walls](http://www.khanacademy.org/cs/bouncing-off-the-walls/1411626793)
+
+[Functions](http://www.khanacademy.org/cs/functions/1412010081)
