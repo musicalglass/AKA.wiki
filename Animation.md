@@ -92,6 +92,8 @@
 
 [See Chompy Chomp](https://www.khanacademy.org/cs/see-chompy-chomp/1322883118)
 
+[The Amazing Journey - A Movie](http://www.khanacademy.org/cs/the-amazing-journey-a-movie/1160043887)
+
 [How 3D Works](https://www.khanacademy.org/cs/how-3d-works/1188224880)
 
 [Candle](https://www.khanacademy.org/cs/candle/1335483464)
