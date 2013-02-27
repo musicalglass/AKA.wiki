@@ -13,3 +13,5 @@
 [Functions](http://www.khanacademy.org/cs/functions/1412010081)
 
 [Rotation](http://www.khanacademy.org/cs/rotation/1412312716)
+
+[Sprite Array](http://www.khanacademy.org/cs/sprite-array/1414323894)
