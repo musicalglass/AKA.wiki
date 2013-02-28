@@ -17,3 +17,5 @@
 [Sprite Array](http://www.khanacademy.org/cs/sprite-array/1414323894)
 
 [Multiple Sprites in Array](http://www.khanacademy.org/cs/multiple-sprites-in-array/1415858681)
+
+[Splice Array Entry](http://www.khanacademy.org/cs/splice-array-entry/1419219652)
