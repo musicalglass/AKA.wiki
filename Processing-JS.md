@@ -416,6 +416,8 @@ https://www.khanacademy.org/cs/pi-approximation-lower-convergence/1351929829
 <p>Shaded Cube - 
 <a href="http://www.khanacademy.org/cs/shaded-box/1066372924">http://www.khanacademy.org/cs/shaded-box/1066372924</a></p>
 
+[Somewhat Editable Minecraft](http://www.khanacademy.org/cs/somewhat-editable-minecraft/1323308165)
+
 <p>Shaded Torus - 
 <a href="http://www.khanacademy.org/cs/shaded-torus/1071783640">http://www.khanacademy.org/cs/shaded-torus/1071783640</a></p>
 
