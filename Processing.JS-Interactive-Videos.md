@@ -14,6 +14,8 @@
 
 [Rotation](http://www.khanacademy.org/cs/rotation/1412312716)
 
+[Matrix Translate](http://www.khanacademy.org/cs/matrix-translate/1426471219)
+
 [Sprite Array](http://www.khanacademy.org/cs/sprite-array/1414323894)
 
 [Multiple Sprites in Array](http://www.khanacademy.org/cs/multiple-sprites-in-array/1415858681)
