@@ -44,8 +44,12 @@ http://www.khanacademy.org/cs/bzier-waypoints/1106744005
 Cobic Spline Curve - 
 http://www.khanacademy.org/cs/cubic-spline-curve/1125077695
 
-## Simulations
+## Collision Detection
 
+Triangle Interiors Algebraic Line Based - 
+http://www.khanacademy.org/cs/triangle-interiors-algebraic-line-based/1390073938
+
+## Simulations
 
 Atoms Simulation
 http://www.khanacademy.org/cs/atoms-simulation/1203948645
