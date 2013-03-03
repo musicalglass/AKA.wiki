@@ -22,4 +22,6 @@
 
 [Splice Array Entry](http://www.khanacademy.org/cs/splice-array-entry/1419219652)
 
+[lerpColor() Gradient Rectangle](http://www.khanacademy.org/cs/lerpcolor-gradient-rectangle/1426126360)
+
 [Pixel Drawing Program](https://www.khanacademy.org/cs/pixel-drawing-program-12/1424630797)
