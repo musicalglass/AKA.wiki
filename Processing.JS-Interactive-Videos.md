@@ -21,3 +21,5 @@
 [Multiple Sprites in Array](http://www.khanacademy.org/cs/multiple-sprites-in-array/1415858681)
 
 [Splice Array Entry](http://www.khanacademy.org/cs/splice-array-entry/1419219652)
+
+[Pixel Drawing Program](https://www.khanacademy.org/cs/pixel-drawing-program-12/1424630797)
