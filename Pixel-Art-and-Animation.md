@@ -28,6 +28,8 @@
 
 [EZY 1](http://www.khanacademy.org/cs/ezy-1/1377247658)
 
+[TNT Minecraft](http://www.khanacademy.org/cs/tnt-minecraft/1372971538)
+
 ### Rectography
 
 These are images generated from Pictures using a Python script written by Peter Collingridge. 
