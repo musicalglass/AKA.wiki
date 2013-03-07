@@ -407,6 +407,9 @@ https://www.khanacademy.org/cs/pi-approximation-lower-convergence/1351929829
 <p>Jack Raycaster - 
 <a href="http://www.khanacademy.org/cs/jack-raycaster-new-fake-3d/1163555850">http://www.khanacademy.org/cs/jack-raycaster-new-fake-3d/1163555850</a></p>
 
+3D Camera - 
+http://www.khanacademy.org/cs/3d-camera/1178955366
+
 <p>Utah Teapot - 
 <a href="http://www.khanacademy.org/cs/3d-teapot/971436783">http://www.khanacademy.org/cs/3d-teapot/971436783</a></p>
 
