@@ -9,7 +9,7 @@ Wenn Du nicht weisst, was ein Koordinatensystem ist, schau erst hier:
 
 [Vierecke](http://www.khanacademy.org/cs/vierecke/1398523814)
 
-[Ellipse](http://www.khanacademy.org/cs/ellipses/1370028439)
+[Ellipse](http://www.khanacademy.org/cs/ellipsen/1450993291)
 
 [Dreieck](http://www.khanacademy.org/cs/triangles/1370079728)
 
