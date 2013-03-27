@@ -142,6 +142,9 @@ http://www.khanacademy.org/cs/numerical-input/1383302657
 <p>Timing Events Using Frame Counter - 
 <a href="http://www.khanacademy.org/cs/timing-events-using-frame-counter/1163321859">http://www.khanacademy.org/cs/timing-events-using-frame-counter/1163321859</a></p>
 
+abs(num) - 
+https://www.khanacademy.org/cs/absnum/877930637
+
 <p>Sin &amp; Cos - 
 <a href="https://www.khanacademy.org/cs/sin-cos/1244606687">https://www.khanacademy.org/cs/sin-cos/1244606687</a></p>
 
