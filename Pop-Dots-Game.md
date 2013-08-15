@@ -16,9 +16,6 @@ We'll change our Paddle Width and constrain it's Y Position to the lower part of
 
 [Get the Paddle](http://www.khanacademy.org/cs/get-the-paddle/1386015688)
 
-OK, let's send in Agent Smith:
-
-
 
 Observe how the Paddle is Positioned so it's Left side follows the Mouse. Let's make it so the Mouse Position is adjusted to the Paddle's Center:
 
@@ -74,17 +71,17 @@ While we're on a roll converting code into Functions, let's pop on back to our P
 
 [Paddle Function](http://www.khanacademy.org/cs/paddle-function/1394634902)
 
-OK, now we have two pieces of our puzzle. Let's bring them together. Instead of just making a Spin-Off, we will start by creating a New Program. This will give us a clean slate to work with and wipe any unused Variables we make have inadvertently created which still reside in our Program's memory.
+OK, now we have two pieces of our puzzle. Let's bring them together. Instead of just making a Spin-Off, we will start by creating a New Program. This will give us a clean slate to work with and wipe any unused Variables we may have inadvertently created which still reside in our Program's memory.
 
 Open a New Tab in your Web Browser and find our Ball Program. First we'll copy the Bouncy Ball over to our New Program. Now locate our Paddle Program. We will start with just the Variables. Lets copy them over and check that we haven't accidentally named any Variables the same thing from the 2 different files.
 
 [Add Variables](http://www.khanacademy.org/cs/add-variables/1394747626)
 
-Now we will copy over our Paddle Functions and paste them outside the Draw Loop, and Copy & Paste our Function calls inside the Draw Loop:
+Now we will copy over our Paddle Functions and paste them outside the Draw Loop and Copy & Paste our Function calls inside the Draw Loop:
 
 [Fully Integrated](http://www.khanacademy.org/cs/fully-integrated/1394856271)
 
-OK, let's Save our New Program and call it "myProgramName Beta" or whatever. When we do the Khan editor will add a whole bunch of extra white space in our program. This is because we copied our code from another window. We get a nice clean program with no hidden unwanted variables, but the drawback is: we have to go back and delete all the extra white spaces. This is a good time to add any comments to your work and organize it with proper indentation, etc. which will help keep it more readable later on as we go. Now hit Save one more time and we should be on our way.
+OK, let's Save our New Program and call it "myProgramName Beta" or whatever. When we do, the Khan editor will add a whole bunch of extra white space in our program. This is because we copied our code from another window. We get a nice clean program with no hidden unwanted variables, but the drawback is: we have to go back and delete all the extra white spaces. This is a good time to add any comments to our work and organize it with proper indentation, etc. which will help keep it more readable later on as we go. Now hit Save one more time and we should be on our way.
 
 Our next step will be to get our Ball to bounce off our Paddle. First you want to understand basic Collision Detection. Contemplate this Program for a moment:
 
@@ -98,7 +95,7 @@ We want to make it so if the Player misses the ball, they lose a play. Let's say
 
 [Debugging](http://www.khanacademy.org/cs/debugging/1394861717)
 
-OK now that we  have our Variable where we can see it, let's make it so instead of bouncing off the floor like before, the Ball can now go right offscreen. If it does, it will subtract 1 from the Variable and we should see the results. Also we will set it right back to the top of the screen again for the next play:
+OK, now that we  have our Variable where we can see it, let's make it so instead of bouncing off the floor like before, the Ball can now go right offscreen. If it does, it will subtract 1 from the Variable and we should see the results. Also we will set it right back to the top of the screen again for the next play:
 
 [Add the Goal](http://www.khanacademy.org/cs/add-the-goal/1395144620)
 
@@ -128,7 +125,7 @@ if(keyCode === 49){ // If the 1 Key is pressed...
 ```
 to this:
 ```
-if(playerLives === 0){ // If the 1 Key is pressed...
+if(playerLives === 0){ 
         gameState = false; // This will default to the Game Over Screen
     }
 ```
@@ -388,7 +385,7 @@ if(numObjects === 0){
     }
 ```
 
-Now looking ahead I can see that there are a whole bunch of function calls and assorted code that will be used on all the levels. Rather than having to copy and paste all of that into each new Case Statement for each new level, I will gather all of it up into one single Function which can be called one time on each level that executes all of the necessary code. To begin with, we are no longer going to nee to display the number of lives on screen. We will however want to maybe display the Score. So at the top, let's declare a new Variable for the Score:
+Now looking ahead I can see that there are a whole bunch of function calls and assorted code that will be used on all the levels. Rather than having to copy and paste all of that into each new Case Statement for each new level, I will gather all of it up into one single Function which can be called one time on each level that executes all of the necessary code. To begin with, we are no longer going to need to display the number of lives on screen. We will however want to maybe display the Score. So at the top, let's declare a new Variable for the Score:
 ```
 var playerScore = 0;
 ```
@@ -424,7 +421,7 @@ var updateGame = function(){
     text(playerScore, 40, 20);
 };
 ```
-Now we can go back to our "Main" Statement and call the Function there as well as on any other Levels that use the basic Gameplay. We can also delete any color info which was used to tell one level from another in the demo. Also our Ball and Paddle are being affected by the last color fill used by one of the Sleets. No problem. We'll just go into the Draw Paddle and Draw Ball Functions and add custom Color.
+Now we can go back to our "Main" Statement and call the Function there as well as on any other Levels that use the basic Gameplay. We can also delete any color info which was used to tell one level from another in the demo. Also our Ball and Paddle are being affected by the last color fill used by one of the Skeets. No problem. We'll just go into the Draw Paddle and Draw Ball Functions and add custom Color.
 ```
 // Create the Draw Ball Function 
 var drawBall = function(){
