@@ -9,8 +9,6 @@
 <p>Those wishing to learn Programming with JavaScript and Processing-JS can check out <a href="https://github.com/musicalglass/AKA/wiki/Getting-Started">Getting Started</a> 
 Then if you are looking for more programs that are compatible with the Khan Academy web based Program editor, go to <a href="https://github.com/musicalglass/AKA/wiki/Processing-JS">Processing-JS Beginners Tutorials</a> .</p>
 
-<p>To see a list of works other students have done, see <a href="https://github.com/musicalglass/AKA/wiki/Khan-Student-Showcases">Khan Student Showcases</a> .</p>
-
 <p>Here is a list of <a href="https://github.com/musicalglass/AKA/wiki/Khan-Clubs,-Teams,--Forums,-RPGs,-etc">Khan Clubs, Teams, Forums, RPGs, etc</a> .</p>
 
 <p>More <a href="https://github.com/musicalglass/AKA/wiki/Processing_JS-Advanced">Advanced Topics</a> .</p>
