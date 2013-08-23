@@ -49,6 +49,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Vertex Shape](https://www.khanacademy.org/cs/vertex-shape/1338389368)
 
+[bezierVertex](https://www.khanacademy.org/cs/beziervertex/1896720848)
+
 [For Loop](https://www.khanacademy.org/cs/for-loop/1246965504)
 
 [For Loop Lines](https://www.khanacademy.org/cs/for-loop-lines/1332528321)
