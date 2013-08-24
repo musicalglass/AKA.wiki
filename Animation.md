@@ -52,6 +52,8 @@
 
 [Rotate Images Independently](https://www.khanacademy.org/cs/rotate-images-independently/1171755841)
 
+[Movement Using Polar Coordinates](https://www.khanacademy.org/cs/movement-using-polar-coordinates/1155845433)
+
 [Forward Kinematics](https://www.khanacademy.org/cs/forward-kinematics/1174958268)
 
 [6 Frame Walk Cycle](https://www.khanacademy.org/cs/6-frame-walk-cycle/1174960874)
