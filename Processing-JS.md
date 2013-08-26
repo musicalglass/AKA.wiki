@@ -208,7 +208,8 @@ http://www.khanacademy.org/cs/revolve-text-around-radius/1387929011
 <p>Alphabet - 
 <a href="http://www.khanacademy.org/cs/alphabet/1250678875">http://www.khanacademy.org/cs/alphabet/1250678875</a></p>
 
-Editable Input String - [Editable Input String](https://www.khanacademy.org/cs/editable-input-string/1909413899)
+<p>Editable Input String - 
+<a href="https://www.khanacademy.org/cs/editable-input-string/1909413899</a></p>
 
 <h2>Tools</h2>
 
