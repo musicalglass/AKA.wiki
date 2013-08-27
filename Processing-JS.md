@@ -266,6 +266,9 @@ https://www.khanacademy.org/cs/four-in-one/1356727088
 <p>Framerate - 
 <a href="http://www.khanacademy.org/cs/getting-framerate/1266708813">http://www.khanacademy.org/cs/getting-framerate/1266708813</a></p>
 
+<p>External Link - 
+<a href="https://www.khanacademy.org/cs/external-link/1916773948">https://www.khanacademy.org/cs/external-link/1916773948</a></p>
+
 <h2>Educational</h2>
 
 <p>How 3D Works - 
