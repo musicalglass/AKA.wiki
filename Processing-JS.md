@@ -267,7 +267,7 @@ https://www.khanacademy.org/cs/four-in-one/1356727088
 <a href="http://www.khanacademy.org/cs/getting-framerate/1266708813">http://www.khanacademy.org/cs/getting-framerate/1266708813</a></p>
 
 <p>External Link - 
-<a href="https://www.khanacademy.org/cs/pop-up-a-window-instead/1566393215"https://www.khanacademy.org/cs/pop-up-a-window-instead/1566393215</a></p>
+<a href="https://www.khanacademy.org/cs/pop-up-a-window-instead/1566393215">https://www.khanacademy.org/cs/pop-up-a-window-instead/1566393215</a></p>
 
 <h2>Educational</h2>
 
