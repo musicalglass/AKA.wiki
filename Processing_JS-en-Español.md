@@ -5,3 +5,5 @@
 [Vea Rebote Punteado](http://www.khanacademy.org/cs/vea-rebote-punteado/1400624950)
 
 [Animar Posición de Rectángulo](http://www.khanacademy.org/cs/animar-posicin-de-rectngulo/1400378419)
+
+[Resumen en español de "Intro to Drawing"](https://www.khanacademy.org/cs/resumen-en-espaol-de-intro-to-drawing/2363020438)
