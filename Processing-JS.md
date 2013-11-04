@@ -422,6 +422,9 @@ https://www.khanacademy.org/cs/pi-approximation-lower-convergence/1351929829
 <p>Jack Raycaster - 
 <a href="http://www.khanacademy.org/cs/jack-raycaster-new-fake-3d/1163555850">http://www.khanacademy.org/cs/jack-raycaster-new-fake-3d/1163555850</a></p>
 
+<p>Raycaster - with Minimap! - 
+<a href="https://www.khanacademy.org/cs/raycaster-with-minimap/2119163524">https://www.khanacademy.org/cs/raycaster-with-minimap/2119163524</a></p>
+
 3D Camera - 
 http://www.khanacademy.org/cs/3d-camera/1178955366
 
