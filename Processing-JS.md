@@ -410,6 +410,12 @@ https://www.khanacademy.org/cs/pi-approximation-lower-convergence/1351929829
 
 <p>The Khan Academy interactive programming environment does not currently support 3D. However, a number of students have done work which simulates the 3D environment using code:</p>
 
+<p>3D Engine V.2 - 
+<a href="https://www.khanacademy.org/cs/3d-engine-v2/2398428159">https://www.khanacademy.org/cs/3d-engine-v2/2398428159</a></p>
+
+<p>Regular Icosahedron (rotate with nmjk) - 
+<a http://www.khanacademy.org/cs/regular-icosahedron-rotate-with-nmjk/2041174816">http://www.khanacademy.org/cs/regular-icosahedron-rotate-with-nmjk/2041174816</a></p>
+
 <p>First Person Maze Game - 
 <a href="http://www.khanacademy.org/cs/first-person-maze-game/972626402">http://www.khanacademy.org/cs/first-person-maze-game/972626402</a></p>
 
@@ -428,7 +434,8 @@ http://www.khanacademy.org/cs/3d-camera/1178955366
 <p>Shaded Cube - 
 <a href="http://www.khanacademy.org/cs/shaded-box/1066372924">http://www.khanacademy.org/cs/shaded-box/1066372924</a></p>
 
-[Somewhat Editable Minecraft](http://www.khanacademy.org/cs/somewhat-editable-minecraft/1323308165)
+<p>Somewhat Editable Minecraft - 
+<a href="http://www.khanacademy.org/cs/somewhat-editable-minecraft/1323308165">http://www.khanacademy.org/cs/somewhat-editable-minecraft/1323308165</a></p>
 
 <p>Shaded Torus - 
 <a href="http://www.khanacademy.org/cs/shaded-torus/1071783640">http://www.khanacademy.org/cs/shaded-torus/1071783640</a></p>
