@@ -306,7 +306,8 @@ https://www.khanacademy.org/cs/divisibility-test/1379937316
 Grapher - 
 http://www.khanacademy.org/cs/grapher/1293283565
 
-**New** Sin Wave effect without using sin & cos
+lineCollision - 
+https://www.khanacademy.org/cs/linecollision-algebraic/2433083041
 
 Spring - 
 http://www.khanacademy.org/cs/spring/1110413475
