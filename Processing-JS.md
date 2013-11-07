@@ -309,6 +309,9 @@ http://www.khanacademy.org/cs/grapher/1293283565
 lineCollision - 
 https://www.khanacademy.org/cs/linecollision-algebraic/2433083041
 
+Fake Sine Wave - 
+https://www.khanacademy.org/cs/fake-sine-wave/1388308935
+
 Spring - 
 http://www.khanacademy.org/cs/spring/1110413475
 
