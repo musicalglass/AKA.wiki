@@ -74,6 +74,62 @@
 
 [Groovy LS](http://www.khanacademy.org/cs/groovy-ls/1390573600)
 
+[Bubbly Ocean](http://www.khanacademy.org/cs/bubbly-ocean/1356191298)
+
+[HSB Spinning Orbs](http://www.khanacademy.org/cs/hsb-spinning-orbs/1325132127)
+
+[Faye's Too](http://www.khanacademy.org/cs/fayes-too/1316221699)
+
+[Hypnotwirl](http://www.khanacademy.org/cs/hypnotwirl/1307934988)
+
+[Rainbow Sock Knitting Machine](http://www.khanacademy.org/cs/rainbow-sock-knitting-machine/1307896428)
+
+[Euphorbia](http://www.khanacademy.org/cs/euphorbia/1248951945)
+
+[KPHSB](http://www.khanacademy.org/cs/kphsb/1248999467)
+
+[Epiphany](http://www.khanacademy.org/cs/epiphany/1244696707)
+
+[Divinorum](http://www.khanacademy.org/cs/divinorum/1244775323)
+
+[Spinning Yarns](http://www.khanacademy.org/cs/spinning-yarns/1244579887)
+
+[The Path To Enlightenment](http://www.khanacademy.org/cs/the-path-to-enlightenment/1244556377)
+
+[Wheel Of For Loops](http://www.khanacademy.org/cs/wheel-of-for-loops/1240551916)
+
+[Kundalini Rising For The First Time](http://www.khanacademy.org/cs/kundalini-rising-for-the-1st-time/1232170521)
+
+[HSB Color Spiral](http://www.khanacademy.org/cs/hsb-color-spiral/1244653261)
+
+[Pamelallipops](http://www.khanacademy.org/cs/pamelallipops/1274041726)
+
+[The Grail of Khan](http://www.khanacademy.org/cs/the-grail-of-khan/1240635603)
+
+[Pacific Vibrations](http://www.khanacademy.org/cs/pacific-vibrations/1213218118)
+
+[Chromatic Convergence](http://www.khanacademy.org/cs/chromatic-convergence/1212965003)
+
+[Kirlian Protozoa](http://www.khanacademy.org/cs/kirlian-protozoa/1212988077)
+
+[Spermatozoa Dance](http://www.khanacademy.org/cs/spermatozoa-dance/1212879204)
+
+[Elipsoid Variants](http://www.khanacademy.org/cs/ellipsoid-variants/1212478862)
+
+[Hypnoweb](http://www.khanacademy.org/cs/hypnoweb/1201985190)
+
+[The Weaver](http://www.khanacademy.org/cs/theweaver/1201646881)
+
+[Hexaflexakaleidoscope](http://www.khanacademy.org/cs/hexaflexakaleidoscope/1199945005)
+
+[Hexaflexaflake](http://www.khanacademy.org/cs/hexaflexaflake/1199900936)
+
+[Hexaflexablades](http://www.khanacademy.org/cs/hexaflexablades/1200127198)
+
+[Hexaflexastar](http://www.khanacademy.org/cs/hexaflexastar/1199984198)
+
+[The All Seeing Eye](http://www.khanacademy.org/cs/the-all-seeing-eye/1160681767)
+
 ## Izzy
 
 [Flower](http://www.khanacademy.org/cs/flower/1370245435)
