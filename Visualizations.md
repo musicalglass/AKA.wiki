@@ -79,4 +79,6 @@
 [Flower](http://www.khanacademy.org/cs/flower/1370245435)
 
 ## Enoch
-http://www.khanacademy.org/cs/this-is-fast/1444009976
+[This Is Fast](http://www.khanacademy.org/cs/this-is-fast/1444009976)
+
+[Cosmic Radiation](https://www.khanacademy.org/cs/cosmic-radiation/2079450388)
