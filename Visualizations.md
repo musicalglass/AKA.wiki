@@ -139,3 +139,6 @@
 
 ## T Benson
 [Cosmic Radiation](https://www.khanacademy.org/cs/cosmic-radiation/2079450388)
+
+## Natalie smith
+[Rainbow Sea](https://www.khanacademy.org/cs/rainbow-sea/2453026730)
