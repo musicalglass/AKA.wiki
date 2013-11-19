@@ -50,6 +50,9 @@ https://www.khanacademy.org/cs/perspective/5697111194599424
 An object constructor! (Constructs circle objects)- 
 https://www.khanacademy.org/cs/an-object-constructor-constructs-circle-objects/2305478899
 
+This with Constructor Demo - 
+https://www.khanacademy.org/cs/this-with-constructor-demo/2366788078
+
 ## Collision Detection
 
 Triangle Interiors Algebraic Line Based - 
