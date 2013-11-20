@@ -25,3 +25,9 @@
 [Silly Bob Plays Sandcraft (ep 9)](http://www.khanacademy.org/cs/silly-bob-plays-sandcraft-ep-9/2510702567)
 
 [Silly Bob Gets Smart(er) (ep 10)](http://www.khanacademy.org/cs/silly-bob-gets-smarter-ep-10/2532987575)
+
+[Book 1 Zion](http://www.khanacademy.org/cs/book-1-zion/1379535367)
+
+[Book 2 The Cake](http://www.khanacademy.org/cs/book-2-the-cake/1393095115)
+
+[Book 3 Sick Day](https://www.khanacademy.org/cs/book-3-sick-day/1669770205)
