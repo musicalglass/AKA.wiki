@@ -8,4 +8,6 @@
 
 [Resumen en español de "Intro to Drawing"](https://www.khanacademy.org/cs/resumen-en-espaol-de-intro-to-drawing/2363020438)
 
+[Resumen en Español de More Drawing](https://www.khanacademy.org/cs/resumen-en-espaol-de-more-drawing/2783992964)
+
 [Resumen en español de "Sneak Peek: Making an Awesome Program"](https://www.khanacademy.org/cs/resumen-en-espaol-de-sneak-peek-making-an-awesome-program/2363802755)
