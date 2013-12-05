@@ -139,6 +139,9 @@ http://www.khanacademy.org/cs/graph-isprime-speeds/1058172904
 Graph worst-cases for primality tests - 
 http://www.khanacademy.org/cs/graph-worse-case-times-for-primality-test/1122146372
 
+Chaikin's Smoothing Algorithm - 
+https://www.khanacademy.org/cs/chaikins-smoothing-algorithm/2654611482
+
 
 ## Geometry
 
