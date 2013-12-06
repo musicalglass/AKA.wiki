@@ -92,6 +92,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Artistic Text](http://www.khanacademy.org/cs/artistic-text/1379997470)
 
+[How To Make An Image A Shadow with Tint Function](https://www.khanacademy.org/cs/how-to-make-an-image-a-shadowwith-tint-function/2796391461)
+
 
 ## Examples
 
