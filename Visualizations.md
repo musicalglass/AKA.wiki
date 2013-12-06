@@ -142,3 +142,6 @@
 
 ## Natalie smith
 [Rainbow Sea](https://www.khanacademy.org/cs/rainbow-sea/2453026730)
+
+## hudson herobrin emrald 177!!
+[Ferreira](https://www.khanacademy.org/cs/ferreira/2825100482)
