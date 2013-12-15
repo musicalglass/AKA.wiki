@@ -154,3 +154,6 @@
 
 ## mtrn
 [test2](https://www.khanacademy.org/cs/test2/2510365830)
+
+## criggs113
+[magic lines](https://www.khanacademy.org/cs/magic-lines/4881591415341056)
