@@ -144,4 +144,4 @@
 [Rainbow Sea](https://www.khanacademy.org/cs/rainbow-sea/2453026730)
 
 ## redninjamoose
-[Doughnut Glitch](https://www.khanacademy.org/cs/doughnut-glitch/2100331586)
+[doughnut glitch](https://www.khanacademy.org/cs/doughnut-glitch/2100331586)
