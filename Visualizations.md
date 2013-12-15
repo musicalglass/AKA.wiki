@@ -145,3 +145,6 @@
 
 ## redninjamoose
 [doughnut glitch](https://www.khanacademy.org/cs/doughnut-glitch/2100331586)
+
+## Pragma1001
+[OpticalEffects](https://www.khanacademy.org/cs/opticaleffects/4705648784703488)
