@@ -148,3 +148,6 @@
 
 ## Pragma1001
 [OpticalEffects](https://www.khanacademy.org/cs/opticaleffects/4705648784703488)
+
+## Tiedemannj Johannesen
+[Randomizer test (in color!!!)](https://www.khanacademy.org/cs/randomizer-test-in-color/5619212991070208)
