@@ -157,3 +157,6 @@
 
 ## criggs113
 [magic lines](https://www.khanacademy.org/cs/magic-lines/4881591415341056)
+
+## Michael De Villa
+[Rainbow Patterns](https://www.khanacademy.org/cs/rainbow-patterns/4779780893310976)
