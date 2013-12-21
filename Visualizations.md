@@ -160,3 +160,6 @@
 
 ## Michael De Villa
 [Rainbow Patterns](https://www.khanacademy.org/cs/rainbow-patterns/4779780893310976)
+
+## Pamela Peterson (^_^)
+[Plant Leaves Dancing](https://www.khanacademy.org/cs/plant-leaves-dancing/1164091519)
