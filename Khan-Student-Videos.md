@@ -1,10 +1,14 @@
 ## Khan Student JavaScript Processing-JS Videos
 
-[Javascript Lesson 1: Introduction](https://www.youtube.com/watch?v=1BvbOdxEst8)
+[Javascript Lesson 1: Comments](https://www.youtube.com/watch?v=BJXYFq7pwz8)
 
-[Javascript Lesson 2: More Text](https://www.youtube.com/watch?v=2XfP-24CPoo)
+[Javascript Lesson 2: Text and Text Size](https://www.youtube.com/watch?v=4PgHWmRJISc)
 
-[Javascript Lesson 3: More Text and Drawing](https://www.youtube.com/watch?v=9kC4qZELaK4)
+[Javascript Lesson 3: Squares, Circle and Colors](https://www.youtube.com/watch?v=KW34-8sOMeI)
+
+[Javascript Lesson 4: Triangles & Backgrounds](https://www.youtube.com/watch?v=3euYzvjzKaw)
+
+[Javascript Lesson 5: Learning to Draw](https://www.youtube.com/watch?v=ntgq-Ekk4I8)
 
 ## Other Khan Student Videos
 ###David Elijah de Siqueira Campos McLaughlin (Age 10)
