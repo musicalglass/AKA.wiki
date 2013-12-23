@@ -39,6 +39,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Animated Movie Template](https://www.khanacademy.org/cs/animated-movie-template/1344449513)
 
+[Bitmap Editor with Save](https://www.khanacademy.org/cs/bitmap-editor-with-save/6592462445346816)
+
 ## Intermediate
 
 [imageMode(CENTER)](http://www.khanacademy.org/cs/imagemodecenter/1370134934)
