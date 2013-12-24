@@ -148,6 +148,9 @@ https://www.khanacademy.org/cs/chaikins-smoothing-algorithm/2654611482
 Garfield's proof of the Pythagorean Theorem - 
 http://www.khanacademy.org/cs/garfields-proof-of-the-pythagorean-theorem/1202677659
 
+## incenter using arrays
+https://www.khanacademy.org/cs/incenter-using-arrays/6268011975540736
+
 ## Medicine and Biology
 
 Bernoulli's Equation of Total Energy - 
