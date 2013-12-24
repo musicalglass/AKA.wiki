@@ -163,3 +163,6 @@
 
 ## Pamela Peterson (^_^)
 [Plant Leaves Dancing](https://www.khanacademy.org/cs/plant-leaves-dancing/1164091519)
+
+## Brian
+[Icosahedron with Trailing Edge](https://www.khanacademy.org/cs/icosahedron-with-trailing-edge/6255853996867584)
