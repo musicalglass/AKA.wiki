@@ -159,6 +159,10 @@ http://www.khanacademy.org/cs/bernoullis-equation-of-total-energy/1154784881
 Depolarization wave in the heart - 
 http://www.khanacademy.org/cs/depolarization-wave-in-the-heart/1092871348
 
+## Computing
+How analogue circuits compute - 
+https://www.khanacademy.org/cs/how-analogue-circuits-compute/6725705081552896
+
 ## Chemistry
 
 Ionic solid - 
