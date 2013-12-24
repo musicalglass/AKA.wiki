@@ -98,6 +98,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [How To Make An Image A Shadow with Tint Function](https://www.khanacademy.org/cs/how-to-make-an-image-a-shadowwith-tint-function/2796391461)
 
+[How To Tint an Image](https://www.khanacademy.org/cs/how-to-tint-an-imagenot-buggy-version/2606565484)
+
 
 ## Examples
 
