@@ -3,3 +3,5 @@
 [線條](http://www.khanacademy.org/cs/program/1375178449)
 
 [矩形](http://www.khanacademy.org/cs/program/1375505309)
+
+[使用sin & cos 模擬KPT 表面](http://www.khanacademy.org/cs/sin-cos-kpt/1399017494)
