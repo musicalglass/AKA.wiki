@@ -67,6 +67,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Sin & Cos For Loop](https://www.khanacademy.org/cs/sin-cos-for-loop/1208526099)
 
+[How To Make an Equilateral Triangle](https://www.khanacademy.org/cs/how-to-make-an-equilateral-triangle/5058343026556928)
+
 [bezierTangent](https://www.khanacademy.org/cs/beziertangent/1252806468)
 
 [Cross Hatching](https://www.khanacademy.org/cs/cross-hatching/1252839169)
