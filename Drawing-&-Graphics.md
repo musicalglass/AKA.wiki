@@ -19,6 +19,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Managing Game Assets](https://www.khanacademy.org/cs/managing-game-assets/1181632330)
 
+[strokeWeight(thickness)](https://www.khanacademy.org/cs/strokeweightthickness/877859744)
+
 ## Tools 
 
 [Line Drawing Tool](http://www.khanacademy.org/cs/line-drawing-tool/1168275802)
