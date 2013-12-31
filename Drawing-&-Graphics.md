@@ -57,6 +57,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Vertex Shapes](http://www.khanacademy.org/cs/vertex-shapes/5821480046690304)
 
+[curveVertex(x,y)](https://www.khanacademy.org/cs/curvevertexxy/4922655547326464)
+
 [For Loop](https://www.khanacademy.org/cs/for-loop/1246965504)
 
 [For Loop Lines](https://www.khanacademy.org/cs/for-loop-lines/1332528321)
