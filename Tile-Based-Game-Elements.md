@@ -19,6 +19,8 @@
 
 [Hexagonal Tiles](http://www.khanacademy.org/cs/hexagonal-tiles/1351341034)
 
+[HexaTiles 3D](http://www.khanacademy.org/cs/hexatiles-3d/5290636525699072)
+
 **New** [Snap to 2 Dimensional Grid](http://www.khanacademy.org/cs/snap-to-2-dimensional-grid/1385380885)
 
 **New** [Print 2 Dim Array to Console](http://www.khanacademy.org/cs/print-2-dim-array-to-console/1386007323)
