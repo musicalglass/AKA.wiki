@@ -166,3 +166,6 @@
 
 ## Brian
 [Icosahedron with Trailing Edge](https://www.khanacademy.org/cs/icosahedron-with-trailing-edge/6255853996867584)
+
+## Galaxy-Eyes Photon Dragon
+[Ultimate Alien Ship](https://www.khanacademy.org/cs/ultimate-alien-ship/5290947256516608)
