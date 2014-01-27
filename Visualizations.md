@@ -173,6 +173,9 @@
 ## Alois
 [sine cosine](https://www.khanacademy.org/cs/sine-cosine/2209434432)
 
+## RASHEDRIFAT
+[Chaos Dimension](https://www.khanacademy.org/cs/chaos-dimension/4596775790837760)
+
 ***
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
