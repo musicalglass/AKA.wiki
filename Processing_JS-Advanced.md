@@ -55,6 +55,9 @@ https://www.khanacademy.org/cs/this-with-constructor-demo/2366788078
 
 ## Collision Detection
 
+Ellipse, Line Rectangle Collisions - 
+https://www.khanacademy.org/cs/ellipse-line-rectangle-collisions/2433083041
+
 Triangle Interiors Algebraic Line Based - 
 http://www.khanacademy.org/cs/triangle-interiors-algebraic-line-based/1390073938
 
