@@ -21,6 +21,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [strokeWeight(thickness)](https://www.khanacademy.org/cs/strokeweightthickness/877859744)
 
+[Scaleable Graphics](https://www.khanacademy.org/cs/scalable-graphics/5461503625920512)
+
 ## Tools 
 
 [Line Drawing Tool](http://www.khanacademy.org/cs/line-drawing-tool/1168275802)
