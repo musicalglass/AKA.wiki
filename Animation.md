@@ -46,6 +46,8 @@
 
 [Image](https://www.khanacademy.org/cs/image/1329759218)
 
+[Move Image with Keyboard](http://www.khanacademy.org/cs/move-image-with-keyboard/5431889487724544)
+
 [Setup Image for Matrix Transformations](https://www.khanacademy.org/cs/setup-image-for-matrix-transformations/1169357785)
 
 [Managing Game Assets](https://www.khanacademy.org/cs/managing-game-assets/1181632330)
