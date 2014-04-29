@@ -188,6 +188,9 @@
 ## Aman
 [ILLUSION](https://www.khanacademy.org/cs/illusion/6639067132329984)
 
+## y: ☯ℓⒹ K♕♫g C☢de ☠☣
+[TieDieEffect](https://www.khanacademy.org/cs/tiedieeffect/2129966212)
+
 ***
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
