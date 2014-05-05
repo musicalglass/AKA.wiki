@@ -1,7 +1,7 @@
-Index of Games written using Processing.js 
+Index of Games written using Processing.js <br>
 [Games Index](http://www.khanacademy.org/cs/games-index/5256462402060288)
 
-First you want to be familiar with Graphing 2D Coordinates [Graphing 2D Coordinates](http://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732)
+First you want to be familiar with [Graphing 2D Coordinates](http://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732)
 
 There is also a step by step tutorial for making your own Pong / Breakout type game here:<br>
 [Pop Dots Game](https://github.com/musicalglass/AKA/wiki/Pop-Dots-Game)
