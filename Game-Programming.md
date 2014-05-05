@@ -28,9 +28,13 @@ There is also a step by step tutorial for making your own Pong / Breakout type g
 
 [Switch & Case Levels](http://www.khanacademy.org/cs/switch-case-levels/1383281028)
 
-[Multiple Sprites using Functions](http://www.khanacademy.org/cs/multiple-sprites-using-functions/1163473585)
+[Game with Levels using Switch / Case](http://www.khanacademy.org/cs/game-with-levels-using-switch-case/1375144412)
 
-[How's Dot Function](https://www.khanacademy.org/cs/hows-dot-function/1258532027)
+[Move Point using Arrow Keys](http://www.khanacademy.org/cs/move-point-with-arrow-keys/1180512140)
+
+[Multiple Sprites using Array](https://www.khanacademy.org/cs/multiple-sprites-using-array/1344826686)
+
+[Function](http://www.khanacademy.org/cs/function/1321507906)
 
 [Dot Many](https://www.khanacademy.org/cs/dot-many/1276126516)
 
@@ -49,3 +53,45 @@ There is also a step by step tutorial for making your own Pong / Breakout type g
 [Hitting Things with Projectiles](http://www.khanacademy.org/cs/hitting-things-with-projectiles-shooter/1151944770)
 
 [Movement using Polar Coordinates](http://www.khanacademy.org/cs/movement-using-polar-coordinates/1155845433)
+
+[Side Scroller - Neverending Background](http://www.khanacademy.org/cs/side-scroller-neverending-background/1168062609)
+
+[Tile Based Game Elements](https://github.com/musicalglass/AKA/wiki/Tile-Based-Game-Elements)
+
+[Tanks Everybody](http://www.khanacademy.org/cs/tanks-everybody/1345539418)
+
+[Collision Function](http://www.khanacademy.org/cs/collision-function/2183830944)
+
+[Obstacles Function](http://www.khanacademy.org/cs/obstacle-function/2363800910)
+
+[X Scroller](http://www.khanacademy.org/cs/x-scroller/2442743168)
+
+[Platform Function](http://www.khanacademy.org/cs/spin-off-of-platform-function/6489136286400512)
+
+[Gravity Jump](http://www.khanacademy.org/cs/gravity-jump/2513518847)
+
+[WASD / Arrows - 2 Player](http://www.khanacademy.org/cs/wasd-arrows-2-player/2852310414)
+
+[See Sprite](http://www.khanacademy.org/cs/see-sprite/1169892008)
+
+[Setup Image for Matrix Translations](http://www.khanacademy.org/cs/setup-image-for-matrix-transformations/1169357785)
+
+[Managing Game Assets](http://www.khanacademy.org/cs/managing-game-assets/1181632330)
+
+[Move Image with Keyboard](https://www.khanacademy.org/cs/move-image-with-keyboard/5431889487724544)
+
+[Move Image with Mouse](http://www.khanacademy.org/cs/move-image-with-mouse/1336281099)
+
+[Collision Functions](http://www.khanacademy.org/cs/collision-functions/1429923762)
+
+[Per Pixel Collision Detection](http://www.khanacademy.org/cs/per-pixel-collision-detection-using-graphics-buffer/6106971014955008)
+
+[Follow That Mouse](http://www.khanacademy.org/cs/follow-that-mouse/5737733335023616)
+
+[Random Numbers](http://www.khanacademy.org/cs/random-numbers/6541761799258112)
+
+[Shuffle an Array of "Cards"](http://www.khanacademy.org/cs/shuffle-an-array-of-cards/1138121134)
+
+[Split Screen 2 Player](https://www.khanacademy.org/cs/split-screen-2-player/5622488307335168)
+
+[Parallax Distance Scaling](http://www.khanacademy.org/cs/parallax-distance-scaling/2808587939)
