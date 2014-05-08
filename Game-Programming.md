@@ -46,6 +46,8 @@ There is also a step by step tutorial for making your own Pong / Breakout type g
 
 [Collision Detection using Radius](http://www.khanacademy.org/cs/collision-detection-using-radius/1154016718)
 
+[Ball Collision](https://www.khanacademy.org/cs/ball-collision/6306678734585856)
+
 [Collide with Things ( Gobble Game )](http://www.khanacademy.org/cs/collide-with-things-gobble-game/1139575442)
 
 [Fire Projectiles ( Spawning )](http://www.khanacademy.org/cs/fire-projectiles-spawning/1150777796)
