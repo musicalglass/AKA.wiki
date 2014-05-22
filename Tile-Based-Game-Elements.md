@@ -21,9 +21,13 @@
 
 [HexaTiles 3D](http://www.khanacademy.org/cs/hexatiles-3d/5290636525699072)
 
-**New** [Snap to 2 Dimensional Grid](http://www.khanacademy.org/cs/snap-to-2-dimensional-grid/1385380885)
+[Snap to 2 Dimensional Grid](http://www.khanacademy.org/cs/snap-to-2-dimensional-grid/1385380885)
 
-**New** [Print 2 Dim Array to Console](http://www.khanacademy.org/cs/print-2-dim-array-to-console/1386007323)
+[Print 2 Dim Array to Console](http://www.khanacademy.org/cs/print-2-dim-array-to-console/1386007323)
+
+**New** [Move 2D Tile Array with Keyboard](https://www.khanacademy.org/cs/move-2d-tile-array-with-keyboard/4948009333817344)
+
+**New** [Tile Collisions](https://www.khanacademy.org/cs/tile-collisions/6631184049111040)
 
 ***
 [Index](https://github.com/musicalglass/AKA/wiki/_pages)
