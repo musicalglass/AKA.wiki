@@ -6,6 +6,8 @@ First you want to be familiar with [Graphing 2D Coordinates](http://www.khanacad
 There is also a step by step tutorial for making your own Pong / Breakout type game here:<br>
 [Pop Dots Game](https://github.com/musicalglass/AKA/wiki/Pop-Dots-Game)
 
+***
+
 [See Dot](https://www.khanacademy.org/cs/see-dot/1405849397)
 
 [Move Point using Mouse](http://www.khanacademy.org/cs/move-point-using-mouse/1405947018)
