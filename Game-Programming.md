@@ -8,17 +8,15 @@ There is also a step by step tutorial for making your own Pong / Breakout type g
 
 ***
 
-[See Dot](https://www.khanacademy.org/cs/see-dot/1405849397)
+[See Dot](http://www.khanacademy.org/cs/see-dot/1138110677)
 
-[Move Point using Mouse](http://www.khanacademy.org/cs/move-point-using-mouse/1405947018)
-
-[See Dot Move](http://www.khanacademy.org/cs/see-dot-move/1406093326)
+[See Dot Move](http://www.khanacademy.org/cs/see-dot-move/1138067869)
 
 [Endless Screen (Asteroids Style)](http://www.khanacademy.org/cs/endless-screen-asteroids-style/1138290151)
 
-[See Dot Rebound](https://www.khanacademy.org/cs/see-dot-rebound/1406353478)
+[See Dot Rebound](http://www.khanacademy.org/cs/see-dot-rebound/1158091789)
 
-[Bouncing Off the Walls](http://www.khanacademy.org/cs/bouncing-off-the-walls/1411626793)
+[Bouncing Off the Walls](http://www.khanacademy.org/cs/bouncing-off-the-walls/1178085239)
 
 [Functions](http://www.khanacademy.org/cs/functions/1412010081)
 
