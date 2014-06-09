@@ -188,10 +188,10 @@
 ## Aman
 [ILLUSION](https://www.khanacademy.org/cs/illusion/6639067132329984)
 
-## y: ☯ℓⒹ K♕♫g C☢de ☠☣
+## ☯ℓⒹ K♕♫g C☢de ☠☣
 [TieDieEffect](https://www.khanacademy.org/cs/tiedieeffect/2129966212)
 
-##y: gessler.pd
+## gessler.pd
 [Organic Lines](https://www.khanacademy.org/cs/organic-lines/5176900306075648)
 
 ***
