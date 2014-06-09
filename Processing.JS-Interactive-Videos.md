@@ -1,4 +1,4 @@
-As of June 2014 Somebody at Khan Academy has disabled all of my video tutorials.
+As of June 2014 Somebody at Khan Academy has disabled all of my video tutorials. ☹
 Alternate versions of most programs can be found here:
 https://github.com/musicalglass/AKA/wiki/Processing-JS
 
