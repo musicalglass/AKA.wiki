@@ -18,7 +18,7 @@ There is also a step by step tutorial for making your own Pong / Breakout type g
 
 [Bouncing Off the Walls](http://www.khanacademy.org/cs/bouncing-off-the-walls/1178085239)
 
-[Functions](http://www.khanacademy.org/cs/functions/1412010081)
+[Function](https://www.khanacademy.org/cs/function/1321507906)
 
 [Sprite Array](http://www.khanacademy.org/cs/sprite-array/1414323894)
 
@@ -26,15 +26,13 @@ There is also a step by step tutorial for making your own Pong / Breakout type g
 
 [Splice Array Entry](http://www.khanacademy.org/cs/splice-array-entry/1419219652)
 
-[Switch & Case Levels](http://www.khanacademy.org/cs/switch-case-levels/1383281028)
+[State Machine (Levels) using Switch & Case](http://www.khanacademy.org/cs/state-machine-levels-using-switch-case/1147744306)
 
 [Game with Levels using Switch / Case](http://www.khanacademy.org/cs/game-with-levels-using-switch-case/1375144412)
 
 [Move Point using Arrow Keys](http://www.khanacademy.org/cs/move-point-with-arrow-keys/1180512140)
 
 [Multiple Sprites using Array](https://www.khanacademy.org/cs/multiple-sprites-using-array/1344826686)
-
-[Function](http://www.khanacademy.org/cs/function/1321507906)
 
 [Dot Many](https://www.khanacademy.org/cs/dot-many/1276126516)
 
