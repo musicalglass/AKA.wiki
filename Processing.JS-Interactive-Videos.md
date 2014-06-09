@@ -1,3 +1,7 @@
+As of June 2014 Somebody at Khan Academy has disabled all of my video tutorials.
+Alternate versions of most programs can be found here:
+https://github.com/musicalglass/AKA/wiki/Processing-JS
+
 [See Dot](https://www.khanacademy.org/cs/see-dot/1405849397)
 
 [Move Point using Mouse](http://www.khanacademy.org/cs/move-point-using-mouse/1405947018)
