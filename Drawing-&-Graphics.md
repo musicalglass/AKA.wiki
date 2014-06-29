@@ -90,6 +90,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Rounded Triangle Function](https://www.khanacademy.org/cs/rounded-triangle-function/1345770138)
 
+[Star Function](http://www.khanacademy.org/cs/star-function/5532133535776768)
+
 [Stacking Styles](https://www.khanacademy.org/cs/stacking-styles/4782859562778624)
 
 [Say Ya Want A Revolution?](https://www.khanacademy.org/cs/say-ya-want-a-revolution/1236166801)
