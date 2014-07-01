@@ -214,6 +214,9 @@ http://www.khanacademy.org/cs/revolve-text-around-radius/1387929011
 <p>Editable Input String - 
 <a href="https://www.khanacademy.org/cs/editable-input-string/1909413899">https://www.khanacademy.org/cs/editable-input-string/1909413899</a></p>
 
+<p>String Casting Methods - 
+<a href="https://www.khanacademy.org/cs/string-casting-methods/5637526834905088">https://www.khanacademy.org/cs/string-casting-methods/5637526834905088</a></p>
+
 <h2>Tools</h2>
 
 <p>Display Keycodes Mousclicks - 
