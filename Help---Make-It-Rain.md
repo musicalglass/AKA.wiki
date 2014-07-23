@@ -1,8 +1,8 @@
 This should tell you everything you need to know to complete the Make It Rain Project at Khan Academy.
 First let's draw a single drop:
 
-<code>noStroke();
-fill(0, 200, 255);
+<code>noStroke();<br>
+fill(0, 200, 255);<br>
 ellipse(200, 100, 10, 10);</code>
 
 Now we'll make our raindrop fall. 
