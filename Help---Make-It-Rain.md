@@ -2,37 +2,56 @@ This should tell you everything you need to know to complete the Make It Rain Pr
 First let's draw a single drop:
 
 ``noStroke();
+
 fill(0, 200, 255);
+
 ellipse(200, 100, 10, 10);``
 
 Now we'll make our raindrop fall. 
 First we'll want to put everything in a draw function:
 
 ``draw = function() {
+
 noStroke();
+
 fill(0, 200, 255);
+
 ellipse(200, 100, 10, 10);
+
 };``
 
 We want it to move down in the Y axis, so we'll replace the Y value with a Variable:
 
 ``var dropY = 100;
 
+
+
 draw = function() {
+
 noStroke();
+
 fill(0, 200, 255);
+
 ellipse(200, dropY, 10, 10);
+
 };``
 
 Now to animate it, we will update the Variable inside the draw function:
 
 ``var dropY = 100;
 
+
+
 draw = function() {
+
 noStroke();
+
 fill(0, 200, 255);
+
 dropY = dropY + 1;
+
 ellipse(200, dropY, 10, 10);
+
 };``
 
 This of course leaves a trail behind it, so we'll add a background color:
