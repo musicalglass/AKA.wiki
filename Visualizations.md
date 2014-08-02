@@ -200,6 +200,9 @@
 ## ◄▓▒░Aronne24 ░▒▓►
 [Magical Wave Line](https://www.khanacademy.org/cs/magical-wave-line/6509825480982528)
 
+## ryusho.7.16
+[New Program](https://www.khanacademy.org/cs/new-program/4845896598028288)
+
 ***
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
