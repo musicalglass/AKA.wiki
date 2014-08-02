@@ -197,6 +197,9 @@
 ## Jason
 [Ripple Effect](https://www.khanacademy.org/cs/rippleeffect/1928253425)
 
+## ◄▓▒░Aronne24 ░▒▓►
+[Magical Wave Line](https://www.khanacademy.org/cs/magical-wave-line/6509825480982528)
+
 ***
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
