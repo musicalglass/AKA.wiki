@@ -238,3 +238,5 @@ http://www.khanacademy.org/cs/3d-3-phosphoglyceric-acid-molecule/1173203040
 
 <p>Yet Another Infinite Restart Loop - 
 <a href="http://www.khanacademy.org/cs/yet-another-restart-infinite-loop/1319596114">http://www.khanacademy.org/cs/yet-another-restart-infinite-loop/1319596114</a></p>
+
+[Display Decimals in Text](https://www.khanacademy.org/cs/display-text-decimals/5462535932739584)
