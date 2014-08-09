@@ -98,7 +98,35 @@ for (var x = 0; x < 4; x++){ // Rows
     } 
 }
 ```
-
+### Using Keys For Movement
+```
+var x = 200;
+var y = 200;
+var keys=[];
+var keyPressed=function() {
+    keys[keyCode]=true;
+};
+var keyReleased=function(){
+    keys[keyCode]=false;
+};
+var draw= function() {
+    background(255);
+    ellipse(x,y,50,50);
+    if(keys[LEFT]) {
+        x--;
+    }
+    if(keys[RIGHT]) {
+        x++;
+    }
+    if(keys[UP]) {
+        y--;
+    }
+    if(keys[DOWN]) {
+        y++;
+    }
+};
+```
+### Ending A Program
 ```
 // programName by yourNameHere © 2013
 ```
