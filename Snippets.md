@@ -71,7 +71,7 @@ switch( gameState ) {
 }
 ```
 
-### Getting the current time
+### Getting The Current Time
 ```
 var h = hour();
 var m = minute();
@@ -102,18 +102,18 @@ for (var x = 0; x < 4; x++){ // Rows
 ```
 var x = 200;
 var y = 200;
-var keys=[];
+var keys=[]; // define a keys array
 var keyPressed=function() {
-    keys[keyCode]=true;
+    keys[keyCode]=true; // add the currently pressed key to the array
 };
 var keyReleased=function(){
-    keys[keyCode]=false;
+    keys[keyCode]=false; // remove the released key from the array
 };
-var draw= function() {
+draw = function() {
     background(255);
-    ellipse(x,y,50,50);
-    if(keys[LEFT]) {
-        x--;
+    ellipse(x,y,50,50); // draw an ellipse at x and y coordinates
+    if(keys[LEFT]) { // if the LEFT arrow key is in the keys array...
+        x--; // decrement x
     }
     if(keys[RIGHT]) {
         x++;
