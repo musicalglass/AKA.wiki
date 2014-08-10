@@ -62,6 +62,8 @@
 
 [Inverse Kinematics](https://www.khanacademy.org/cs/inverse-kinematics/1191743453)
 
+[Acceleration](https://www.khanacademy.org/cs/acceleration/2494874146)
+
 ## Programming Tools
 
 [lerp(value1, value2, amt)](https://www.khanacademy.org/cs/lerpvalue1-value2-amt/1232796877)
