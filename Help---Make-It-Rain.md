@@ -1,4 +1,4 @@
-This should tell you everything you need to know to complete the Make It Rain Project at Khan Academy.
+This should tell you everything you need to know to complete the Make It Rain Project at Khan Academy.<BR>We're not going to write all the code for you, just try to help you understand all the parts necessary to build it yourself.<BR>
 First let's draw a single drop:
 
 ***
@@ -79,7 +79,7 @@ noStroke();
 
 fill(0, 200, 255);
 
-dropY = dropY + 1;
+dropY += 1;
 
 ellipse(200, dropY, 10, 10);
 
@@ -90,7 +90,6 @@ Hit the Restart button to see your drop slowly falling.<BR>
 Now we want to make it so if the drop goes off the screen in Y, it get's reset back to the top:
 
 ***
-var speed = 4;
 
 var dropY = 100;
 
@@ -103,7 +102,7 @@ noStroke();
 
 fill(0, 200, 255);
 
-dropY += speed;
+dropY += 1;
 
 if(dropY > 400){ dropY = 0; }
 
@@ -231,4 +230,31 @@ dropsX.push(random(0,400));
 dropsY.push(random(0,400));
 
 }
+***
+## Mouse Interaction 
+We want to make it so it does something every time the mouse is clicked. We want it to do it one time instead of once every frame. For that we can create a mouseClicked function. The function must be declared outside of the draw function:
+***
+mouseClicked = function(){
+    
+};
+***
+Then make it so when you click the mouse it pushes more values to the X & Y position Arrays. You can also make it so it uses the mouseX & mouseY instead of random values.
+## Color Values 
+Let's store a color value in an Array:
+***
+var myColor = [color(255,0,0)];
+***
+Then we'll use that color value on an ellipse:
+***
+var myColor = [color(255, 0, 0)];
+
+noStroke();
+
+fill(myColor[0]);
+
+ellipse(100, 200, 10, 10);
+***
+Here is how we would push a random color onto our Array:
+***
+myColor.push(color(random(255), random(255), random(255)));
 ***
