@@ -1,26 +1,36 @@
 This should tell you everything you need to know to complete the Make It Rain Project at Khan Academy.
 First let's draw a single drop:
 
-# noStroke();
-# fill(0, 200, 255);
-# ellipse(200, 100, 10, 10);
+***
+
+noStroke();
+
+fill(0, 200, 255);
+
+
+ellipse(200, 100, 10, 10);
+
+***
 
 Now we'll make our raindrop fall. 
 First we'll want to put everything in a draw function:
 
-``draw = function() {
+***
+draw = function() {
 
-noStroke();
+<p>noStroke();
 
-fill(0, 200, 255);
+<p>fill(0, 200, 255);
 
-ellipse(200, 100, 10, 10);
+<p>ellipse(200, 100, 10, 10);
 
-};``
+};
+***
 
 We want it to move down in the Y axis, so we'll replace the Y value with a Variable:
 
-``var dropY = 100;
+***
+var dropY = 100;
 
 
 
@@ -32,11 +42,13 @@ fill(0, 200, 255);
 
 ellipse(200, dropY, 10, 10);
 
-};``
+};
+***
 
 Now to animate it, we will update the Variable inside the draw function:
 
-``var dropY = 100;
+***
+var dropY = 100;
 
 
 
@@ -50,30 +62,133 @@ dropY = dropY + 1;
 
 ellipse(200, dropY, 10, 10);
 
-};``
+};
+***
 
 This of course leaves a trail behind it, so we'll add a background color:
 
-``var dropY = 100;
-
-draw = function() {
-background(204, 247, 255);
-noStroke();
-fill(0, 200, 255);
-dropY = dropY + 1;
-ellipse(200, dropY, 10, 10);
-};``
-
-Hit the Restart button to see your drop slowly falling.
-So we maybe want to adjust the speed of our drop, but we don'y know by how much yet. We'll replace the 1 with a Variable for speed and put it at the top of our program:
-
-``var speed = 4;
+***
 var dropY = 100;
 
+
 draw = function() {
+
 background(204, 247, 255);
+
 noStroke();
+
 fill(0, 200, 255);
-dropY += speed;
+
+dropY = dropY + 1;
+
 ellipse(200, dropY, 10, 10);
-};``
+
+};
+***
+
+Hit the Restart button to see your drop slowly falling.<BR>
+Now we want to make it so if the drop goes off the screen in Y, it get's reset back to the top:
+
+***
+var speed = 4;
+
+var dropY = 100;
+
+
+draw = function() {
+
+background(204, 247, 255);
+
+noStroke();
+
+fill(0, 200, 255);
+
+dropY += speed;
+
+if(dropY > 400){ dropY = 0; }
+
+&nbsp;&nbsp;&nbsp;&nbsp;ellipse(200, dropY, 10, 10);
+
+};
+***
+## Understanding Arrays
+
+First let's draw a drop using a Variable for the X position:
+***
+var dropX = 100;
+
+
+draw = function() {
+
+background(204, 247, 255);
+
+noStroke();
+
+fill(0, 200, 255);
+
+
+
+ellipse(dropX, 200, 10, 10);
+
+};
+***
+Then we'll add a second drop the same way:
+***
+var drop1X = 100;
+
+var drop2X = 200;
+
+
+
+draw = function() {
+
+background(204, 247, 255);
+
+noStroke();
+
+fill(0, 200, 255);
+
+
+
+ellipse(drop1X, 200, 10, 10);
+
+ellipse(drop2X, 200, 10, 10);
+
+};
+***
+Now, instead of having separate Variables for each drop, we will store them in an Array:
+***
+var drops = [100,200];
+***
+Remembering that Array index numbers start at 0, we can access the values in the array by calling their index number:
+***
+ellipse(drops[0], 200, 10, 10);
+
+ellipse(drops[1], 200, 10, 10);
+***
+Now we could add more drops to the Array by adding more numbers:<BR>
+ var drops = [100,200,300,400];<BR>
+Or instead we could also push items onto the Array like this:
+***
+drops.push(300);
+
+drops.push(400);
+***
+Now we would have to add more lines of code to draw each newly added item in the Array:
+***
+ellipse(drops[0], 200, 10, 10);
+
+ellipse(drops[1], 200, 10, 10);
+
+ellipse(drops[2], 200, 10, 10);
+
+ellipse(drops[3], 200, 10, 10);
+***
+Or instead we can use a loop to access each item in the drops Array and draw it:
+***
+for(var each in drops){
+
+&nbsp;&nbsp;&nbsp;&nbsp;ellipse(drops[each], 200, 10, 10);
+
+}
+***
