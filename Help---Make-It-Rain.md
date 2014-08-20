@@ -201,7 +201,7 @@ And of course add the y values when you draw the ellipse:
 ***
 for(var each in dropsX){
 
-    ellipse(dropsX[each], dropsY[each], 10, 10);
+&nbsp;&nbsp;&nbsp;&nbsp;ellipse(dropsX[each], dropsY[each], 10, 10);
 
 }
 ***
@@ -221,7 +221,7 @@ dropsX.push(random(0,400));
 
 dropsY.push(random(0,400));
 ***
-Whenever you find yourself doing things over and over in Programming, let the computer do the work for you!<BR>Instead let's use a for loop to push as many random drops as we want onto the Arrays:
+Or, whenever you find yourself doing things over and over in Programming, let the computer do the work for you!<BR>Instead let's use a For Loop to Push as many random drops as we want onto the Arrays:
 ***
 for(var d = 0; d < 20; d++){
     
@@ -235,7 +235,9 @@ dropsY.push(random(0,400));
 We want to make it so it does something every time the mouse is clicked. We want it to do it one time instead of once every frame. For that we can create a mouseClicked function. The function must be declared outside of the draw function:
 ***
 mouseClicked = function(){
-    
+
+&nbsp;&nbsp;&nbsp;&nbsp; // Do stuff
+
 };
 ***
 Then make it so when you click the mouse it pushes more values to the X & Y position Arrays. You can also make it so it uses the mouseX & mouseY instead of random values.
