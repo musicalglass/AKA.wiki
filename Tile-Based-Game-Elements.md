@@ -25,9 +25,11 @@
 
 [Print 2 Dim Array to Console](http://www.khanacademy.org/cs/print-2-dim-array-to-console/1386007323)
 
-**New** [Move 2D Tile Array with Keyboard](https://www.khanacademy.org/cs/move-2d-tile-array-with-keyboard/4948009333817344)
+[Move 2D Tile Array with Keyboard](https://www.khanacademy.org/cs/move-2d-tile-array-with-keyboard/4948009333817344)
 
-**New** [Tile Collisions](https://www.khanacademy.org/cs/tile-collisions/6631184049111040)
+[Tile Collisions](https://www.khanacademy.org/cs/tile-collisions/6631184049111040)
+
+**New** [Noise Terrain in 2D Array](https://www.khanacademy.org/cs/noise-terrain-in-2d-array/5145881686310912)
 
 ***
 [Index](https://github.com/musicalglass/AKA/wiki/_pages)
