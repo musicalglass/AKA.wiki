@@ -1,6 +1,6 @@
 Index of Games written using Processing.js <br>
 [Games Index](http://www.khanacademy.org/cs/games-index/5256462402060288)
-Program has been disabled by Khan Academy. I will hopefully get around to redoing it. In the meantime all the links are still there in the code.
+ - Program has been disabled by Khan Academy. I will hopefully get around to redoing it. In the meantime all the links are still there in the code.
 
 First you want to be familiar with [Graphing 2D Coordinates](http://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732)
 
