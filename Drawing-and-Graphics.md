@@ -33,6 +33,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Bezier Drawing Tool](https://www.khanacademy.org/cs/bezier-drawing-tool/1241423617)
 
+[Curve Drawing Tool](https://www.khanacademy.org/cs/curve-drawing-tool/5092632927928320)
+
 [bezierVertex Drawing Tool](https://www.khanacademy.org/cs/beziervertex-drawing-tool/1248677350)
 
 [Polygon Layout Tool](https://www.khanacademy.org/cs/polygon-layout-tool/1339194264)
