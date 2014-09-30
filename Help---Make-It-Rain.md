@@ -161,36 +161,30 @@ So now, instead of having separate Variables for each drop, we will store them i
 ***
 var dropsX = [100,200];
 ***
-Remembering that Array index numbers start at 0, we can access the values in the array by calling their index number:
+Remembering that Array index numbers start at 0, we could access the values in the array by calling their index number:
 ***
 ellipse(dropsX[0], 200, 10, 10);
 
 ellipse(dropsX[1], 200, 10, 10);
 ***
-Now we could add more drops to the Array by adding more numbers:<BR>
+One way we could add more drops to the Array would be by adding more numbers:<BR>
  var drops = [100,200,300,400];<BR>
 Or instead we could also push items onto the Array like this:
 ***
 dropsX.push(300);
-
 dropsX.push(400);
 ***
 Now we would have to add more lines of code to draw each newly added item in the Array:
 ***
 ellipse(dropsX[0], 200, 10, 10);
-
 ellipse(dropsX[1], 200, 10, 10);
-
 ellipse(dropsX[2], 200, 10, 10);
-
 ellipse(dropsX[3], 200, 10, 10);
 ***
 Or instead we can use a loop to access each item in the drops Array and draw it:
 ***
 for(var each in drops){
-
 &nbsp;&nbsp;&nbsp;&nbsp;ellipse(drops[each], 200, 10, 10);
-
 }
 ***
 We want all of our drops to have different X and Y values so let's have an Array for both:
