@@ -3,11 +3,9 @@ First let's draw a single drop:
 
 ***
 
-noStroke();
-
-fill(0, 200, 255);
-
-
+noStroke();<BR>
+fill(0, 200, 255);<BR>
+<BR>
 ellipse(200, 100, 10, 10);
 
 ***
@@ -16,73 +14,49 @@ Now we'll make our raindrop fall.
 First we'll want to put everything in a draw function:
 
 ***
-draw = function() {
-
-<p>noStroke();
-
-<p>fill(0, 200, 255);
-
-<p>ellipse(200, 100, 10, 10);
-
+draw = function() {<BR>
+<p>noStroke();<BR>
+<p>fill(0, 200, 255);<BR>
+<p>ellipse(200, 100, 10, 10);<BR>
 };
 ***
 
 We want it to move down in the Y axis, so we'll replace the Y value with a Variable:
 
 ***
-var dropY = 100;
-
-
-
-draw = function() {
-
-noStroke();
-
-fill(0, 200, 255);
-
-ellipse(200, dropY, 10, 10);
-
+var dropY = 100;<BR>
+<BR>
+draw = function() {<BR>
+noStroke();<BR>
+fill(0, 200, 255);<BR>
+ellipse(200, dropY, 10, 10);<BR>
 };
 ***
 
 Now to animate it, we will update the Variable inside the draw function:
 
 ***
-var dropY = 100;
-
-
-
-draw = function() {
-
-noStroke();
-
-fill(0, 200, 255);
-
-dropY = dropY + 1;
-
-ellipse(200, dropY, 10, 10);
-
+var dropY = 100;<BR>
+<BR>
+draw = function() {<BR>
+noStroke();<BR>
+fill(0, 200, 255);<BR>
+dropY = dropY + 1;<BR>
+ellipse(200, dropY, 10, 10);<BR>
 };
 ***
 
 This of course leaves a trail behind it, so we'll add a background color:
 
 ***
-var dropY = 100;
-
-
-draw = function() {
-
-background(204, 247, 255);
-
-noStroke();
-
-fill(0, 200, 255);
-
-dropY += 1;
-
-ellipse(200, dropY, 10, 10);
-
+var dropY = 100;<BR>
+<BR>
+draw = function() {<BR>
+background(204, 247, 255);<BR>
+noStroke();<BR>
+fill(0, 200, 255);<BR>
+dropY += 1;<BR>
+ellipse(200, dropY, 10, 10);<BR>
 };
 ***
 
@@ -91,68 +65,43 @@ Now we want to make it so if the drop goes off the screen in Y, it get's reset b
 
 ***
 
-var dropY = 100;
-
-
-draw = function() {
-
-background(204, 247, 255);
-
-noStroke();
-
-fill(0, 200, 255);
-
-dropY += 1;
-
-if(dropY > 400){ dropY = 0; }
-
-&nbsp;&nbsp;&nbsp;&nbsp;ellipse(200, dropY, 10, 10);
-
+var dropY = 100;<BR>
+<BR>
+draw = function() {<BR>
+background(204, 247, 255);<BR>
+noStroke();<BR>
+fill(0, 200, 255);<BR>
+dropY += 1;<BR>
+if(dropY > 400){ dropY = 0; }<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;ellipse(200, dropY, 10, 10);<BR>
 };
 ***
 ## Understanding Arrays
 
 First let's draw a drop using a Variable for the X position:
 ***
-var dropX = 100;
-
-
-draw = function() {
-
-background(204, 247, 255);
-
-noStroke();
-
-fill(0, 200, 255);
-
-
-
-ellipse(dropX, 200, 10, 10);
-
+var dropX = 100;<BR>
+<BR>
+draw = function() {<BR>
+background(204, 247, 255);<BR>
+noStroke();<BR>
+fill(0, 200, 255);<BR>
+<BR>
+ellipse(dropX, 200, 10, 10);<BR>
 };
 ***
 Then we'll add a second drop the same way:
 ***
-var drop1X = 100;
-
-var drop2X = 200;
-
-
-
-draw = function() {
-
-background(204, 247, 255);
-
-noStroke();
-
-fill(0, 200, 255);
-
-
-
-ellipse(drop1X, 200, 10, 10);
-
-ellipse(drop2X, 200, 10, 10);
-
+var drop1X = 100;<BR>
+var drop2X = 200;<BR>
+<BR>
+draw = function() {<BR>
+background(204, 247, 255);<BR>
+noStroke();<BR>
+fill(0, 200, 255);<BR>
+<BR>
+ellipse(drop1X, 200, 10, 10);<BR>
+ellipse(drop2X, 200, 10, 10);<BR>
 };
 ***
 That can turn into a lot of Variables to manage if you want say 100 items in your Array.
@@ -168,25 +117,41 @@ ellipse(dropsX[1], 200, 10, 10);
 ***
 Or instead we can use a loop to access each item in the drops Array and draw it:
 ***
-for(var each in drops){
-&nbsp;&nbsp;&nbsp;&nbsp;ellipse(drops[each], 200, 10, 10);
+for(var each in drops){<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;ellipse(drops[each], 200, 10, 10);<BR>
 }
 ***
 One way we could add more drops to the Array would be by adding more numbers:
 
- var drops = [100,200,300,400];
+ var dropsX = [100,200,300,400];
 
 Or instead we could also push items onto the Array like this:
 ***
 dropsX.push(300);<BR>
 dropsX.push(400);
 ***
+
 Now we would have to add more lines of code to draw each newly added item in the Array:
 ***
 ellipse(dropsX[0], 200, 10, 10);<BR>
 ellipse(dropsX[1], 200, 10, 10);<BR>
 ellipse(dropsX[2], 200, 10, 10);<BR>
 ellipse(dropsX[3], 200, 10, 10);
+***
+or we can use a Loop to iterate through each item in the Array:
+***
+for(var each in dropsX){<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;ellipse(dropsX[each], 100, 10, 10);<BR>
+}
+***
+OK so I showed you a couple different ways to populate your Array. You can fill it with values:
+
+ var dropsX = [100,200,300,400];
+
+Or instead you could also push items onto the Array like this:
+***
+dropsX.push(300);<BR>
+dropsX.push(400);
 ***
 We want all of our drops to have different X and Y values so let's have an Array for both:
 ***
