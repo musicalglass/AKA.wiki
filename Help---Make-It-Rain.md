@@ -112,13 +112,17 @@ var dropsX = [100,200];
 ***
 Remembering that Array index numbers start at 0, we could access the values in the array by calling their index number:
 ***
+var dropsX = [100,200];<BR>
+<BR>
 ellipse(dropsX[0], 200, 10, 10);<BR>
 ellipse(dropsX[1], 200, 10, 10);
 ***
 Or instead we can use a loop to access each item in the drops Array and draw it:
 ***
-for(var each in drops){<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;ellipse(drops[each], 200, 10, 10);<BR>
+var dropsX = [100,200];<BR>
+<BR>
+for(var each in dropsX){<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;ellipse(dropsX[each], 200, 10, 10);<BR>
 }
 ***
 One way we could add more drops to the Array would be by adding more numbers:
@@ -131,7 +135,7 @@ dropsX.push(300);<BR>
 dropsX.push(400);
 ***
 
-Now we would have to add more lines of code to draw each newly added item in the Array:
+Now of course, we would have to add more lines of code to draw each newly added item in the Array:
 ***
 ellipse(dropsX[0], 200, 10, 10);<BR>
 ellipse(dropsX[1], 200, 10, 10);<BR>
@@ -143,26 +147,26 @@ or we can use a Loop to iterate through each item in the Array:
 for(var each in dropsX){<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;ellipse(dropsX[each], 100, 10, 10);<BR>
 }
-***
-OK so I showed you a couple different ways to populate your Array. You can fill it with values:
+
+OK, so we learned a couple different ways to populate our Array. We can fill it with values:
 
  var dropsX = [100,200,300,400];
 
-Or instead you could also push items onto the Array like this:
-***
+Or instead we could also push items onto the Array like this:
+
+dropsX.push(100);<BR>
+dropsX.push(200);<BR>
 dropsX.push(300);<BR>
 dropsX.push(400);
-***
-We want all of our drops to have different X and Y values so let's have an Array for both:
+
+Again, that can become a lot if you want 20 or more items in your array. In our case, we want all of our drops to have different X and Y values so let's have an Array for both:
 ***
 var dropsX = [];
-
 var dropsY = [];
 ***
 Then let's push some random values from 0 to 400 onto both our X and Y Arrays:
 ***
 dropsX.push(random(0,400));
-
 dropsY.push(random(0,400));
 ***
 Now to add more random values we could do the same thing again and again:
