@@ -159,17 +159,17 @@ dropsX.push(200);<BR>
 dropsX.push(300);<BR>
 dropsX.push(400);
 
-Again, that can become a lot if you want 20 or more items in your array. In our case, we want all of our drops to have different X and Y values so let's have an Array for both:
+Again, that can become a lot if you want 20 or more items in your array. In our case, we want all of our drops to have different X and Y values so let's start over with an empty Array for both:
 ***
-var dropsX = [];
+var dropsX = [];<BR>
 var dropsY = [];
 ***
-Then let's push some random values from 0 to 400 onto both our X and Y Arrays:
+Then we could push some random values from 0 to 400 onto both our X and Y Arrays:
 ***
-dropsX.push(random(0,400));
+dropsX.push(random(0,400));<BR>
 dropsY.push(random(0,400));
 ***
-Now to add more random values we could do the same thing again and again:
+and then to add more random values we could do the same thing again and again:
 ***
 dropsX.push(random(0,400));<BR>
 dropsY.push(random(0,400));<BR>
