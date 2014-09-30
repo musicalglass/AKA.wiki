@@ -155,7 +155,9 @@ ellipse(drop2X, 200, 10, 10);
 
 };
 ***
-Now, instead of having separate Variables for each drop, we will store them in an Array:
+That can turn into a lot of Variables to manage if you want say 100 items in your Array.
+
+So now, instead of having separate Variables for each drop, we will store them in an Array:
 ***
 var dropsX = [100,200];
 ***
@@ -197,14 +199,6 @@ var dropsX = [];
 
 var dropsY = [];
 ***
-And of course add the y values when you draw the ellipse:
-***
-for(var each in dropsX){
-
-&nbsp;&nbsp;&nbsp;&nbsp;ellipse(dropsX[each], dropsY[each], 10, 10);
-
-}
-***
 Then let's push some random values from 0 to 400 onto both our X and Y Arrays:
 ***
 dropsX.push(random(0,400));
@@ -228,6 +222,14 @@ for(var d = 0; d < 20; d++){
 dropsX.push(random(0,400));
 
 dropsY.push(random(0,400));
+
+}
+***
+And of course add the y values when you draw the ellipse:
+***
+for(var each in dropsX){
+
+&nbsp;&nbsp;&nbsp;&nbsp;ellipse(dropsX[each], dropsY[each], 10, 10);
 
 }
 ***
