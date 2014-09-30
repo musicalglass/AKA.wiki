@@ -163,9 +163,14 @@ var dropsX = [100,200];
 ***
 Remembering that Array index numbers start at 0, we could access the values in the array by calling their index number:
 ***
-ellipse(dropsX[0], 200, 10, 10);
-
+ellipse(dropsX[0], 200, 10, 10);<BR>
 ellipse(dropsX[1], 200, 10, 10);
+***
+Or instead we can use a loop to access each item in the drops Array and draw it:
+***
+for(var each in drops){
+&nbsp;&nbsp;&nbsp;&nbsp;ellipse(drops[each], 200, 10, 10);
+}
 ***
 One way we could add more drops to the Array would be by adding more numbers:
 
@@ -183,12 +188,6 @@ ellipse(dropsX[1], 200, 10, 10);<BR>
 ellipse(dropsX[2], 200, 10, 10);<BR>
 ellipse(dropsX[3], 200, 10, 10);
 ***
-Or instead we can use a loop to access each item in the drops Array and draw it:
-***
-for(var each in drops){
-&nbsp;&nbsp;&nbsp;&nbsp;ellipse(drops[each], 200, 10, 10);
-}
-***
 We want all of our drops to have different X and Y values so let's have an Array for both:
 ***
 var dropsX = [];
@@ -203,30 +202,22 @@ dropsY.push(random(0,400));
 ***
 Now to add more random values we could do the same thing again and again:
 ***
-dropsX.push(random(0,400));
-
-dropsY.push(random(0,400));
-
-dropsX.push(random(0,400));
-
+dropsX.push(random(0,400));<BR>
+dropsY.push(random(0,400));<BR>
+dropsX.push(random(0,400));<BR>
 dropsY.push(random(0,400));
 ***
 Or, whenever you find yourself doing things over and over in Programming, let the computer do the work for you!<BR>Instead let's use a For Loop to Push as many random drops as we want onto the Arrays:
 ***
-for(var d = 0; d < 20; d++){
-    
-dropsX.push(random(0,400));
-
-dropsY.push(random(0,400));
-
+for(var d = 0; d < 20; d++){<BR>
+dropsX.push(random(0,400));<BR>
+dropsY.push(random(0,400));<BR>
 }
 ***
 And of course add the y values when you draw the ellipse:
 ***
-for(var each in dropsX){
-
-&nbsp;&nbsp;&nbsp;&nbsp;ellipse(dropsX[each], dropsY[each], 10, 10);
-
+for(var each in dropsX){<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;ellipse(dropsX[each], dropsY[each], 10, 10);<BR>
 }
 ***
 ## Mouse Interaction 
