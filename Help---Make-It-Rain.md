@@ -167,18 +167,20 @@ ellipse(dropsX[0], 200, 10, 10);
 
 ellipse(dropsX[1], 200, 10, 10);
 ***
-One way we could add more drops to the Array would be by adding more numbers:<BR>
- var drops = [100,200,300,400];<BR>
+One way we could add more drops to the Array would be by adding more numbers:
+
+ var drops = [100,200,300,400];
+
 Or instead we could also push items onto the Array like this:
 ***
-dropsX.push(300);
+dropsX.push(300);<BR>
 dropsX.push(400);
 ***
 Now we would have to add more lines of code to draw each newly added item in the Array:
 ***
-ellipse(dropsX[0], 200, 10, 10);
-ellipse(dropsX[1], 200, 10, 10);
-ellipse(dropsX[2], 200, 10, 10);
+ellipse(dropsX[0], 200, 10, 10);<BR>
+ellipse(dropsX[1], 200, 10, 10);<BR>
+ellipse(dropsX[2], 200, 10, 10);<BR>
 ellipse(dropsX[3], 200, 10, 10);
 ***
 Or instead we can use a loop to access each item in the drops Array and draw it:
