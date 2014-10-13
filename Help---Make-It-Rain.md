@@ -183,6 +183,8 @@ for(var each in dropsX){<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;ellipse(dropsX[each], dropsY[each], 10, 10);<BR>
 }
 ***
+So now we are using a For / In Loop to iterate through the Array and draw each drop.
+If we want to animate each drop, inside the same loop we can update the position of each drop right before we draw it. Then add an if statement to set each drop back to 0 if it goes past the screen size.
 ## Mouse Interaction 
 We want to make it so it does something every time the mouse is clicked. We want it to do it one time instead of once every frame. For that we can create a mouseClicked function. The function must be declared outside of the draw function:
 ***
