@@ -140,6 +140,7 @@ or we can use a Loop to iterate through each item in the Array:
 for(var each in dropsX){<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;ellipse(dropsX[each], 100, 10, 10);<BR>
 }
+***
 
 OK, so we learned a couple different ways to populate our Array. We can fill it with values:
 
