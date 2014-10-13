@@ -71,9 +71,9 @@ draw = function() {<BR>
 background(204, 247, 255);<BR>
 noStroke();<BR>
 fill(0, 200, 255);<BR>
-dropY += 1;<BR>
-if(dropY > 400){ dropY = 0; }<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;ellipse(200, dropY, 10, 10);<BR>
+dropY += 1;<BR><BR>
+if(dropY > 400){ dropY = 0; }<BR><BR>
+ellipse(200, dropY, 10, 10);<BR>
 };
 ***
 ## Understanding Arrays
@@ -117,14 +117,7 @@ var dropsX = [100,200];<BR>
 ellipse(dropsX[0], 200, 10, 10);<BR>
 ellipse(dropsX[1], 200, 10, 10);
 ***
-Or instead we can use a loop to access each item in the drops Array and draw it:
-***
-var dropsX = [100,200];<BR>
-<BR>
-for(var each in dropsX){<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;ellipse(dropsX[each], 200, 10, 10);<BR>
-}
-***
+
 One way we could add more drops to the Array would be by adding more numbers:
 
  var dropsX = [100,200,300,400];
