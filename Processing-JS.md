@@ -125,8 +125,8 @@ http://www.khanacademy.org/cs/color-flip/1363081377
 <p>For Loop Exceptions - 
 <a href="http://www.khanacademy.org/cs/for-loop-exceptions/1171692008">http://www.khanacademy.org/cs/for-loop-exceptions/1171692008</a></p>
 
-<p>Conditional - 
-<a href="http://www.khanacademy.org/cs/conditional/1172244360">http://www.khanacademy.org/cs/conditional/1172244360</a></p>
+<p>Ternary Operator - 
+<a href="https://www.khanacademy.org/cs/ternary-operator/1172244360">https://www.khanacademy.org/cs/ternary-operator/1172244360</a></p>
 
 <p>Shuffle an Array of Cards -
 <a href="http://www.khanacademy.org/cs/shuffle-an-array-of-cards/1138121134">http://www.khanacademy.org/cs/shuffle-an-array-of-cards/1138121134</a></p>
