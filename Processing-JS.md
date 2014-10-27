@@ -112,6 +112,10 @@ http://www.khanacademy.org/cs/color-flip/1363081377
 <p>Concatenate A String - 
 <a href="http://www.khanacademy.org/cs/concatenate-a-string/1229716246">http://www.khanacademy.org/cs/concatenate-a-string/1229716246</a></p>
 
+
+<p>For Loop - 
+<a href="https://www.khanacademy.org/cs/for-loop/1246965504">https://www.khanacademy.org/cs/for-loop/1246965504</a></p>
+
 <p>For Loop Hexaflexagon - 
 <a href="http://www.khanacademy.org/cs/for-loop-hexaflexagon/1198591922">http://www.khanacademy.org/cs/for-loop-hexaflexagon/1198591922</a></p>
 
