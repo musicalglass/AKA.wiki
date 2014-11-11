@@ -209,6 +209,9 @@
 ## : Ω≈ßå∂ ßø¥≈Ω
 [COLORFUL FLOWER THAT SPINS](https://www.khanacademy.org/cs/colorful-flower-that-spins/6328052951023616)
 
+## Lanky F.
+[Your Fingerprints](https://www.khanacademy.org/computer-programming/your-fingerprints/6583256536580096)
+
 ***
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
