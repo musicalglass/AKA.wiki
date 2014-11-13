@@ -212,6 +212,9 @@
 ## Lanky F.
 [Your Fingerprints](https://www.khanacademy.org/computer-programming/your-fingerprints/6583256536580096)
 
+## Ben Burrill
+[Gravitational Spiral](https://www.khanacademy.org/computer-programming/gravitational-spiral/5529951485034496)
+
 ***
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
