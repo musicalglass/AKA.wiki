@@ -215,6 +215,9 @@
 ## Ben Burrill
 [Gravitational Spiral](https://www.khanacademy.org/computer-programming/gravitational-spiral/5529951485034496)
 
+## Seth W.
+[Colorful Spiral](https://www.khanacademy.org/computer-programming/colorful-spiral/6646371724820480)
+
 ***
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
