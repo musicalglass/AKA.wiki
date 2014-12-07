@@ -29,6 +29,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Triangle Drawing Tool](https://www.khanacademy.org/cs/triangle-drawing-tool/1248607003)
 
+[Rectangle Drawing Tool](https://www.khanacademy.org/computer-programming/rectangle-drawing-tool/6279796343701504)
+
 [Quadrilateral Drawing Tool](https://www.khanacademy.org/cs/quadrilateral-drawing-tool/1248803121)
 
 [Bezier Drawing Tool](https://www.khanacademy.org/cs/bezier-drawing-tool/1241423617)
