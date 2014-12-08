@@ -218,6 +218,9 @@
 ## Seth W.
 [Colorful Spiral](https://www.khanacademy.org/computer-programming/colorful-spiral/6646371724820480)
 
+## Paul Carlton
+[Galactic Warp Particles](https://www.khanacademy.org/computer-programming/galactic-warp-particles/5093959683801088)
+
 ***
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
