@@ -221,6 +221,9 @@
 ## Paul Carlton
 [Galactic Warp Particles](https://www.khanacademy.org/computer-programming/galactic-warp-particles/5093959683801088)
 
+## Bruce
+[Recursive sword storm](https://www.khanacademy.org/computer-programming/recursive-sword-storm/5500280576933888)
+
 ***
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
