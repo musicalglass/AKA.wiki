@@ -224,6 +224,9 @@
 ## Bruce
 [Recursive sword storm](https://www.khanacademy.org/computer-programming/recursive-sword-storm/5500280576933888)
 
+## johnny.dub08
+[Dancing Rainbow Triangle](https://www.khanacademy.org/computer-programming/dancing-rainbow-triangle/5059193232162816)
+
 ***
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
