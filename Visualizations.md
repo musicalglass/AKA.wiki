@@ -227,6 +227,9 @@
 ## johnny.dub08
 [Dancing Rainbow Triangle](https://www.khanacademy.org/computer-programming/dancing-rainbow-triangle/5059193232162816)
 
+## noahbrown
+[Colorful Hypnotizer](https://www.khanacademy.org/computer-programming/colorful-hypnotizer/6012903254392832)
+
 ***
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
