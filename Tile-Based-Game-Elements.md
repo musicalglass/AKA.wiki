@@ -15,7 +15,8 @@
 [2 Dimensional Tile Map](https://www.khanacademy.org/cs/2-dimensional-tile-map/1331061717)
 
 [Move Tile Background with Arrow Keys](https://www.khanacademy.org/cs/move-tile-background-with-arrow-keys/1331008049)
-[Hexagonal Tiles](http://www.khanacademy.org/cs/hexagonal-tiles/1351341034)
+
+[Move World Beyond Borders](https://www.khanacademy.org/computer-programming/move-world-beyond-borders/4602262253731840)
 
 [Hexagonal Tiles](http://www.khanacademy.org/cs/hexagonal-tiles/1351341034)
 
