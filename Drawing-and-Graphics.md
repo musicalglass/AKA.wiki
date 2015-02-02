@@ -33,6 +33,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [Quadrilateral Drawing Tool](https://www.khanacademy.org/cs/quadrilateral-drawing-tool/1248803121)
 
+[Vertex Shape Drawing Tool](https://www.khanacademy.org/computer-programming/vertex-shape-drawing-tool/5133831500988416)
+
 [Bezier Drawing Tool](https://www.khanacademy.org/cs/bezier-drawing-tool/1241423617)
 
 [Curve Drawing Tool](https://www.khanacademy.org/cs/curve-drawing-tool/5092632927928320)
