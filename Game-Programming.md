@@ -53,8 +53,7 @@ Index of Games written using Processing.js <br>
 
 [Hitting Things with Projectiles](http://www.khanacademy.org/cs/hitting-things-with-projectiles-shooter/1151944770)
 
-simultaneous keyboard input
-[Move Thingy With Arrow Keys](https://www.khanacademy.org/computer-programming/move-thingy-with-arrow-keys/4949843490635776)
+[Move Thingy With Arrow Keys](https://www.khanacademy.org/computer-programming/move-thingy-with-arrow-keys/4949843490635776) - simultaneous keyboard input
 
 [Movement using Polar Coordinates](http://www.khanacademy.org/cs/movement-using-polar-coordinates/1155845433)
 
