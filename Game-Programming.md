@@ -55,6 +55,10 @@ Index of Games written using Processing.js <br>
 
 [Movement using Polar Coordinates](http://www.khanacademy.org/cs/movement-using-polar-coordinates/1155845433)
 
+[Moving Background](https://www.khanacademy.org/computer-programming/moving-background/4789895841972224)
+
+[Move World Beyond Borders](https://www.khanacademy.org/computer-programming/move-world-beyond-borders/4602262253731840)
+
 [Side Scroller - Neverending Background](http://www.khanacademy.org/cs/side-scroller-neverending-background/1168062609)
 
 [Tile Based Game Elements](https://github.com/musicalglass/AKA/wiki/Tile-Based-Game-Elements)
