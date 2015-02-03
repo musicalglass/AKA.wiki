@@ -19,6 +19,8 @@ Index of Games written using Processing.js <br>
 
 [Bouncing Off the Walls](http://www.khanacademy.org/cs/bouncing-off-the-walls/1178085239)
 
+[Back and Forth](https://www.khanacademy.org/computer-programming/back-and-forth/6362758665469952)
+
 [Function](https://www.khanacademy.org/cs/function/1321507906)
 
 [Sprite Array](http://www.khanacademy.org/cs/sprite-array/1414323894)
@@ -71,9 +73,13 @@ Index of Games written using Processing.js <br>
 
 [Obstacles Function](http://www.khanacademy.org/cs/obstacle-function/2363800910)
 
+[Obstacle Function with Image](https://www.khanacademy.org/computer-programming/obstacle-function-with-image/5714556377890816)
+
 [X Scroller](http://www.khanacademy.org/cs/x-scroller/2442743168)
 
 [Platform Function](http://www.khanacademy.org/cs/spin-off-of-platform-function/6489136286400512)
+
+[Platforms with Images](https://www.khanacademy.org/computer-programming/platforms-with-images/6112735990120448)
 
 [Gravity Jump](http://www.khanacademy.org/cs/gravity-jump/2513518847)
 
@@ -88,6 +94,8 @@ Index of Games written using Processing.js <br>
 [Move Image with Keyboard](https://www.khanacademy.org/cs/move-image-with-keyboard/5431889487724544)
 
 [Move Image with Mouse](http://www.khanacademy.org/cs/move-image-with-mouse/1336281099)
+
+[Flip Moving Image](https://www.khanacademy.org/computer-programming/flip-moving-image/4680567057809408)
 
 [Collision Functions](http://www.khanacademy.org/cs/collision-functions/1429923762)
 
