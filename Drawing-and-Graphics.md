@@ -47,6 +47,8 @@ If you are new to the Coordinate Plane system, have a look at this first Program
 
 [curveVertex(x,y)](https://www.khanacademy.org/cs/curvevertexxy/4922655547326464)
 
+[Meta Object Editor](https://www.khanacademy.org/computer-programming/meta-object-editor/1727802136)
+
 [Comic Book Template](https://www.khanacademy.org/cs/comic-book-template/1311814705)
 
 [Animated Movie Template](https://www.khanacademy.org/cs/animated-movie-template/1344449513)
