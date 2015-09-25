@@ -231,7 +231,7 @@
 [Colorful Hypnotizer](https://www.khanacademy.org/computer-programming/colorful-hypnotizer/6012903254392832)
 
 ##  MacaroniMan 
-[COOL THING!](https://www.khanacademy.org/computer-programming/cool-thing/6640475661533184)
+[COOL THING!](https://www.khanacademy.org/computer-programming/cool-thing/5655977318809600)
 
 ***
 
