@@ -233,6 +233,9 @@
 ##  MacaroniMan 
 [COOL THING!](https://www.khanacademy.org/computer-programming/cool-thing/5655977318809600)
 
+##  Aramil Rey
+[Spirograph 2nd Try (Much better!! :D)](https://www.khanacademy.org/computer-programming/spirograph-2nd-try-much-better-d/6571887556165632)
+
 ***
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
