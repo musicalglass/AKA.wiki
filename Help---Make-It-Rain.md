@@ -104,7 +104,7 @@ ellipse(drop1X, 200, 10, 10);<BR>
 ellipse(drop2X, 200, 10, 10);<BR>
 };
 ***
-That can turn into a lot of Variables to manage if you want say 100 items in your Array.
+That can turn into a lot of Variables to manage if you want say 100 items in your program.
 
 So now, instead of having separate Variables for each drop, we will store them in an Array:
 ***
