@@ -1,3 +1,6 @@
+##  Christopher
+[Pattern](https://www.khanacademy.org/computer-programming/pattern/6295218292391936)
+
 ### timmydj13
 [Coloriver](https://www.khanacademy.org/cs/coloriver/1353362763)
 
@@ -235,7 +238,6 @@
 
 ##  Aramil Rey
 [Spirograph 2nd Try (Much better!! :D)](https://www.khanacademy.org/computer-programming/spirograph-2nd-try-much-better-d/6571887556165632)
-
 ***
 
 [Index of Pages](https://github.com/musicalglass/AKA/wiki/_pages)
