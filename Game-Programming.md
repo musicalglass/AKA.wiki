@@ -97,6 +97,8 @@ There is also a step by step tutorial for making your own Pong / Breakout type g
 
 [Collision Functions](http://www.khanacademy.org/cs/collision-functions/1429923762)
 
+[Color Collision](https://www.khanacademy.org/computer-programming/color-collision/5345283533307904)
+
 [Per Pixel Collision Detection](http://www.khanacademy.org/cs/per-pixel-collision-detection-using-graphics-buffer/6106971014955008)
 
 [Follow That Mouse](http://www.khanacademy.org/cs/follow-that-mouse/5737733335023616)
