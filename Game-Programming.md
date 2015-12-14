@@ -25,6 +25,10 @@ There is also a step by step tutorial for making your own Pong / Breakout type g
 
 [Splice Array Entry](http://www.khanacademy.org/cs/splice-array-entry/1419219652)
 
+[Switching Pages](https://www.khanacademy.org/computer-programming/switching-pages/5761338148913152)
+
+[Game Over](https://www.khanacademy.org/computer-programming/game-over/6423572463091712)
+
 [State Machine (Levels) using Switch & Case](http://www.khanacademy.org/cs/state-machine-levels-using-switch-case/1147744306)
 
 [Game with Levels using Switch / Case](http://www.khanacademy.org/cs/game-with-levels-using-switch-case/1375144412)
