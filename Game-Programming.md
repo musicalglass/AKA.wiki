@@ -3,10 +3,6 @@ First you want to be familiar with [Graphing 2D Coordinates](http://www.khanacad
 There is also a step by step tutorial for making your own Pong / Breakout type game here:<br>
 [Pop Dots Game](https://github.com/musicalglass/AKA/wiki/Pop-Dots-Game)
 
-Index of Games written using Processing.js <br>
-[Games Index](http://www.khanacademy.org/cs/games-index/5256462402060288)
- - Program has been disabled by Khan Academy. I will hopefully get around to redoing it. In the meantime all the links are still there in the code.
-
 ***
 
 [See Dot](http://www.khanacademy.org/cs/see-dot/1138110677)
@@ -112,3 +108,10 @@ Index of Games written using Processing.js <br>
 [Split Screen 2 Player](https://www.khanacademy.org/cs/split-screen-2-player/5622488307335168)
 
 [Parallax Distance Scaling](http://www.khanacademy.org/cs/parallax-distance-scaling/2808587939)
+
+***
+
+Index of Games written using Processing.js <br>
+[Games Index](http://www.khanacademy.org/cs/games-index/5256462402060288)
+ - Program has been disabled by Khan Academy. I will hopefully get around to redoing it. In the meantime all the links are still there in the code.
+
