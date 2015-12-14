@@ -47,7 +47,9 @@ Index of Games written using Processing.js <br>
 
 [Collision Detection using Radius](http://www.khanacademy.org/cs/collision-detection-using-radius/1154016718)
 
-[Ball Collision](https://www.khanacademy.org/cs/ball-collision/6306678734585856)
+[Collision Between 2 Circles](https://www.khanacademy.org/computer-programming/collision-between-2-circles/5064019815301120)
+
+[Ball Deflection](https://www.khanacademy.org/cs/ball-collision/6306678734585856)
 
 [Collide with Things ( Gobble Game )](http://www.khanacademy.org/cs/collide-with-things-gobble-game/1139575442)
 
