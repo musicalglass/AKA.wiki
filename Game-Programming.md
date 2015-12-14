@@ -43,6 +43,8 @@ There is also a step by step tutorial for making your own Pong / Breakout type g
 
 [Collision Between 2 Rectangles](http://www.khanacademy.org/cs/collision-between-2-rectangles/1153995342)
 
+[Collision Function](http://www.khanacademy.org/cs/collision-function/2183830944)
+
 [Getting Hit ( Catch Things / Dodge Enemies )](http://www.khanacademy.org/cs/getting-hit-catch-things-dodge-enemies/1154138736)
 
 [Collision Detection using Radius](http://www.khanacademy.org/cs/collision-detection-using-radius/1154016718)
@@ -70,8 +72,6 @@ There is also a step by step tutorial for making your own Pong / Breakout type g
 [Tile Based Game Elements](https://github.com/musicalglass/AKA/wiki/Tile-Based-Game-Elements)
 
 [Tanks Everybody](http://www.khanacademy.org/cs/tanks-everybody/1345539418)
-
-[Collision Function](http://www.khanacademy.org/cs/collision-function/2183830944)
 
 [Obstacles Function](http://www.khanacademy.org/cs/obstacle-function/2363800910)
 
