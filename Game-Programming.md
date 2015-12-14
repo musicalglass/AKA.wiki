@@ -79,11 +79,11 @@ There is also a step by step tutorial for making your own Pong / Breakout type g
 
 [X Scroller](http://www.khanacademy.org/cs/x-scroller/2442743168)
 
+[Gravity Jump](http://www.khanacademy.org/cs/gravity-jump/2513518847)
+
 [Platform Function](http://www.khanacademy.org/cs/spin-off-of-platform-function/6489136286400512)
 
 [Platforms with Images](https://www.khanacademy.org/computer-programming/platforms-with-images/6112735990120448)
-
-[Gravity Jump](http://www.khanacademy.org/cs/gravity-jump/2513518847)
 
 [WASD / Arrows - 2 Player](http://www.khanacademy.org/cs/wasd-arrows-2-player/2852310414)
 
