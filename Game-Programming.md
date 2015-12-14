@@ -47,7 +47,7 @@ There is also a step by step tutorial for making your own Pong / Breakout type g
 
 [Collision Detection using Radius](http://www.khanacademy.org/cs/collision-detection-using-radius/1154016718)
 
-[Collision Between 2 Circles](https://www.khanacademy.org/computer-programming/collision-between-2-circles/5064019815301120)
+[Collision Between 2 Circles](https://www.khanacademy.org/computer-programming/collision-between-2-circles/6288619264016384)
 
 [Ball Deflection](https://www.khanacademy.org/cs/ball-collision/6306678734585856)
 
