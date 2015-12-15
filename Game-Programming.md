@@ -81,7 +81,7 @@ There is also a step by step tutorial for making your own Pong / Breakout type g
 
 [Gravity Jump](http://www.khanacademy.org/cs/gravity-jump/2513518847)
 
-[Platform Function](http://www.khanacademy.org/cs/spin-off-of-platform-function/6489136286400512)
+[Platform Function](https://www.khanacademy.org/computer-programming/platform-function/6489136286400512)
 
 [Platforms with Images](https://www.khanacademy.org/computer-programming/platforms-with-images/6112735990120448)
 
