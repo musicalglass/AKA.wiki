@@ -5,7 +5,7 @@
 <p>Display Mouse Coordinates Onscreen - 
 <a href="http://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732">http://www.khanacademy.org/cs/display-mouse-coordinates-onscreen/1137234732</a></p>
 
-If you are interested in doing **Artwork** First, check out [Drawing & Graphics](https://github.com/musicalglass/AKA/wiki/Drawing-&-Graphics)
+If you are interested in doing **Artwork** First, check out [Drawing & Graphics](https://github.com/musicalglass/AKA/wiki/Drawing-and-Graphics)
 
 If you are looking for a little more info about the Programming Language or how the Khan Forum and the Khan Web Based Programming editor work, check out the [Getting Started](https://github.com/musicalglass/AKA/wiki/Getting-Started) page.
 
