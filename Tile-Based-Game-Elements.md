@@ -34,7 +34,9 @@
 
 [Tile Collisions](https://www.khanacademy.org/cs/tile-collisions/6631184049111040)
 
-**New** [Noise Terrain in 2D Array](https://www.khanacademy.org/cs/noise-terrain-in-2d-array/5145881686310912)
+[Noise Terrain in 2D Array](https://www.khanacademy.org/cs/noise-terrain-in-2d-array/5145881686310912)
+
+**New** [2 Dimensional Array with Levels](https://www.khanacademy.org/computer-programming/2-dimensional-array-with-levels/5233751757488128)
 
 ***
 [Index](https://github.com/musicalglass/AKA/wiki/_pages)
